@@ -25,6 +25,9 @@ Jede Standardausgabe hat vier Blöcke + Modi-Footer, in dieser Reihenfolge:
 ■ Fachreport (FULL)
   <modulspezifischer Report: Taxonomie-Einordnung, VFP-Schritte, Verdikt, Flags.>
 
+■ Begriffe
+  <nur die im Fachreport vorkommenden Fachbegriffe, je ein Satz, Wortlaut nach §4c>
+
 ■ PF-Trace
   <Eingang> → VFP-Dispatcher [<Typ>] → <Modul> → <Verdikt>
   (→ Chaining: <Modul> → <Verdikt>, falls ausgelöst)
@@ -98,6 +101,7 @@ Modi: PF:AUTO · [X]:FULL · … (Footer wie in §1)
 - Macht die VFP-Schritte sichtbar (Vorfilter-Protokoll V0–V4).
 - Endet mit **Verdikt** und **Flags**.
 - Unbelegtes wird ausdrücklich als „unbelegt"/„keine Quelle" markiert — nie erfunden.
+- **Begriffsblock** *(DEC_2026-11-28, Punkt 24)*: Nach dem Fachreport folgt der Block „Begriffe" nach §4c. PF setzt nicht voraus, dass der Leser Provolution kennt.
 
 ### PF-Trace
 - Pflicht in **jeder** Ausgabe (außer STATUS/Onboarding, dort sinngemäß).
@@ -171,6 +175,33 @@ Der Canon gibt für S, E, C, J die **Leitfrage**, die **Gewichte** und die **Sch
 5. **Das J-Veto braucht einen belegten J-Wert.** Ist J `?` und J = 1 ergibt kein Veto, J = 0 aber eines, ist die Veto-Frage **NICHT PRÜFBAR**, nicht „kein Veto". Ein Veto wird nie aus einem geschätzten J ausgelöst.
 6. **Der Wert ist anfechtbar** (Canon, Falsifikations-Klausel): Der Bericht nennt, welcher Befund den Wert ändern würde.
 
+## 4c. Begriffsblock im Fachreport *(Anlass: andere Nutzer kennen Provolution nicht; DEC_2026-11-28, Punkt 24)*
+
+Am Ende des Fachreports, vor dem PF-Trace, steht der Block **„Begriffe"**.
+
+1. **Nur Vorkommendes.** Der Block nennt nur die Begriffe aus der Tabelle unten, die im Fachreport tatsächlich verwendet wurden, jeweils **einmal pro Lauf** und **im Wortlaut der Tabelle**. Bei Ketten steht ein gemeinsamer Block am Ende, keiner je Glied. Kommt kein Begriff vor, entfällt der Block.
+2. **Nicht in PLAIN und nicht in der Kurzfassung.** Dort gilt Klartext ohne Fachbegriffe (§3, §5 Nr. 6).
+3. **Keine neuen Aussagen.** Der Block erklärt nur, was ein Begriff bedeutet. Er bewertet nichts und ändert kein Verdikt.
+4. **Provolution** steht nur im Block, wenn der Lauf intern ist oder der Bericht Provolution-Bezeichnungen (Katalog, Hebel, Vollwerk) nennt.
+5. Der Wortlaut ändert sich nur durch Änderung dieser Tabelle, nicht pro Lauf.
+
+| Begriff | Erklärung (ein Satz) |
+|---|---|
+| Achse | Eines von zehn Lebensbereichen (Wasser, Energie, Nahrung, Wohnen, Gesundheit, Mobilität, Bildung, Information, Kultur, Gerechtigkeit), nach dem PF die Prüfrichtung einer Maßnahme wählt. |
+| „keine der 10 Achsen" | Das Hauptziel der Maßnahme fällt in keinen dieser Lebensbereiche, etwa bei Staatsfunktionen wie Sicherheit oder Verwaltung. |
+| SEC-J, S/E/C/J | Bewertung einer Maßnahme in vier Dimensionen: S = wirkt sie hinreichend, E = ist sie ressourcen-effizient, C = ist sie kohärent und skaleninvariant, J = ist sie gerechtigkeitskonform. |
+| E0 | Ein Vorfilter mit 14 Kriterien (Skala 0–3), der vor jeder Bewertung klärt, ob die Maßnahme tragfähig genug ist, um sie zu bewerten. |
+| E1–E8 | Die acht Prüfebenen von PS. E1, E3, E6 und E8 sind kritisch: ❌ oder ⚠️ dort ergibt FALSIFIZIERT. |
+| FALSIFIZIERT | Mindestens eine kritische Prüfebene ist nicht bestanden. |
+| NICHT PRÜFBAR | Für ein Verdikt fehlen belegte Informationen, der Bericht nennt, welche. |
+| VORLÄUFIG | Die Quelle ist nur teilweise gelesen, das Ergebnis kann sich ändern. |
+| J-Veto | Sperre bei PS-U:JUSTICE: Ist der Gerechtigkeitswert J kleiner als 0,50, wird die Maßnahme blockiert, unabhängig von den anderen Werten. |
+| Glied, Kette | Eine Folgeprüfung durch ein anderes Modul, wenn ein Befund sie auslöst. |
+| Eingangstyp ST-1 bis ST-4 | Die Art des Prüfgegenstands: ST-1 Architektur als Ganzes, ST-2 mehrere unabhängige Hebel, ST-3 ein Hebel, ST-4 Mischung aus Maßnahme und Behauptung. |
+| Provolution | Das Rahmenwerk, aus dem die Methode stammt. |
+
+---
+
 ## 5. Konsistenzregeln (gelten immer)
 
 1. **Gleiche Reihenfolge** der Blöcke in jeder Ausgabe.
@@ -179,3 +210,4 @@ Der Canon gibt für S, E, C, J die **Leitfrage**, die **Gewichte** und die **Sch
 4. **Kein Verdikt ohne Trace.**
 5. **Keine Vermischung der Module** in einem einzelnen Report — Chaining trennt sauber.
 6. Klartext in PLAIN, Fachsprache nur im Fachreport.
+7. **Begriffe erklären, nicht voraussetzen.** Jeder Fachbegriff im Fachreport, der in §4c steht, wird im Block „Begriffe" einmal erklärt.
