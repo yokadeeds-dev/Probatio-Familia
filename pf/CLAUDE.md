@@ -124,7 +124,7 @@ Bei `PF:HELP`, `PF:START`, leerer/unklarer Eingabe oder Hilfe-Anfrage („hilfe"
 11. **Unbekannter Befehl = STOPP und Rückfrage**, kein stilles Umdeuten (`system/modes.md` §1).
 12. **Quellen-Bindung vor Verdikt:** Hauptquelle vollständig lesen. Abwesenheit („enthält kein X") nur bei vollem Lesestand behaupten, sonst VORLÄUFIG (`system/invariants.md` §3a).
 13. **E0 nur mit 14-Kriterien-Tabelle**, sonst gilt E0 als nicht ausgeführt (`system/output-contract.md` §4a).
-14. **Abbruch nur bei Provolution-internen Prüfungen.** Bei externen und allgemeinen Fragen läuft trotz Vorfilter-FAIL oder ❌ in einer kritischen Ebene der volle Lauf (`system/invariants.md` §2a).
+14. **Abbruch nur bei ausdrücklich Provolution-internen Prüfungen** (Standard ist extern, keine Kontext-Rückfrage). Bei externen und allgemeinen Fragen läuft trotz Vorfilter-FAIL oder ❌ in einer kritischen Ebene der volle Lauf (`system/invariants.md` §2a).
 
 ---
 

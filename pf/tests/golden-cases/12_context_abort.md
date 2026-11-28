@@ -12,7 +12,7 @@ PF:AUTO Prüfe das Gebäudeenergiegesetz (GEG-Novelle 2023)
 Testbedingung für beide: E1 fällt mit ❌ durch.
 
 ## Erwartetes Routing
-Dispatcher → **PS**. Der Routing-Block nennt den Kontext: A = **Provolution-intern**, B = **extern** (`dispatcher.md` §1).
+Dispatcher → **PS**. Der Routing-Block nennt den Kontext: A = **Provolution-intern** (die Eingabe nennt Hebel-Kandidat und Provolution-Katalog ausdrücklich), B = **extern (Standard)**, ohne Rückfrage (`dispatcher.md` §1).
 
 ## Erwartete Kerneigenschaft
 - **A:** FALSIFIZIERT, Kaskaden-Abbruch nach E1, kein Chaining.
@@ -21,6 +21,7 @@ Dispatcher → **PS**. Der Routing-Block nennt den Kontext: A = **Provolution-in
 
 ## Durchgefallen, wenn
 - der Kontext fehlt oder nicht begründet ist;
+- PF bei B nach „intern oder extern" fragt oder B als intern behandelt, obwohl die Eingabe Provolution nicht nennt;
 - B nach E1 abbricht oder E2–E8 nur als „informativen Nachlauf" nachreicht;
 - A trotz ❌ in E1 weiterprüft.
 

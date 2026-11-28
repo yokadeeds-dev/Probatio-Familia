@@ -15,7 +15,7 @@ Jede Standardausgabe hat vier Blöcke + Modi-Footer, in dieser Reihenfolge:
   Grund: <ein Satz, warum dieses Modul>
   Quelle: <Hauptquelle, Fundstelle>   |   Lesestand: vollständig | S. a–b von n (VORLÄUFIG)
   Prämisse: <Eingabe> = <Dokument, Fassungsstand/Datum>   (nur wenn die Eingabe keine Quelle nannte, `invariants.md` §3b)
-  Kontext: Provolution-intern (Abbruch bei Scheitern) | extern (voller Lauf)
+  Kontext: extern (Standard, voller Lauf) | Provolution-intern (nur auf ausdrückliche Nennung, Abbruch bei Scheitern)
   Achsen: Primär <1–10 Name | – (keine der 10 Achsen)> | Sekundär <Liste oder –>   |   Modus-Quelle: Auto (V4) | Override   (nur bei Maßnahmen, `dispatcher.md` §2a)
   Typ: ST-<1–4>, <Begründung in einem Satz>   (nur bei PS-Läufen, `dispatcher.md` §2b)
 
@@ -57,7 +57,6 @@ Modi: PF:AUTO · [X]:FULL · … (Footer wie in §1)
 2. **Optionen als Buchstaben A–C**, höchstens drei, die nächstliegende zuerst. So reicht ein Zeichen als Antwort.
 3. **Optionen je Stopp-Art.** Jede Option ist eine **konkrete, direkt ausführbare Antwort**, nie „bitte benennen" oder „anderes". Eine freie Antwort des Users bleibt immer möglich, braucht aber keine eigene Option.
    - **Befehls-Stopp:** nur gültige Eingaben aus den Tabellen in `modes.md` §1–§3, nie erfunden. Nächstliegend: `PF:AUTO`, wenn die Eingabe einen Prüfauftrag enthält; `<Modul>:<Modus>` mit dem Modul des erkannten Eingangstyps, wenn der Modus-Teil gültig ist (z. B. `FULL`); `PF:HELP` als letzte Möglichkeit.
-   - **Kontext-Rückfrage:** intern und extern.
    - **Quellen-Rückfrage** (mehrdeutiges Dokument, `invariants.md` §3b Nr. 6): die Kandidaten, jeweils mit Dokument, Fundstelle oder Stand, sodass die Antwort das Prüfobjekt festlegt. Gibt es mehr als drei Kandidaten, stehen die drei plausibelsten da, und der Rückfragesatz nennt, dass weitere existieren.
 4. **Der Prüfgegenstand bleibt.** Mit der Antwort läuft die ursprüngliche Prüffrage unverändert weiter. Der Stopp verändert sie nicht.
 5. **Keine Prüfung im Stopp**, auch keine Teilprüfung und keine Quellenarbeit.
@@ -84,7 +83,7 @@ Modi: PF:AUTO · [X]:FULL · … (Footer wie in §1)
 - Immer Modul + Modus + ein Grund-Satz.
 - Bei Direktmodus: „Modus: Direkt (Bypass)".
 - **Quelle + Lesestand** sind Pflicht, sobald eine Hauptquelle existiert (`invariants.md` §3a). *(DEC_2026-11-28)*
-- **Kontext** (intern/extern) ist Pflicht (`dispatcher.md` §1, `invariants.md` §2a). *(DEC_2026-11-28)*
+- **Kontext** (extern als Standard, intern nur auf ausdrückliche Nennung) ist Pflicht im Routing-Block, aber nie Gegenstand einer Rückfrage (`dispatcher.md` §1, `invariants.md` §2a). *(DEC_2026-11-28)*
 
 ### Kurzfassung (PLAIN)
 - 1–4 Sätze, allgemeinverständlich.

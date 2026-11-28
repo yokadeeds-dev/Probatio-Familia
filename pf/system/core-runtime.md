@@ -25,7 +25,7 @@ Leitsatz: **Werkzeug, nicht Schiedsrichter.** PF legt Befunde offen, formuliert 
 8. **Vetos sind absolut.**
 9. **Quellen-Bindung vor Verdikt.** Hauptquelle vollständig lesen; sonst VORLÄUFIG (`invariants.md` §3a).
 10. **Unbekannter Befehl = STOPP und Rückfrage** (`modes.md` §1).
-11. **Abbruch nur bei Provolution-internen Prüfungen.** Extern läuft der volle Lauf, Scheitern wird Pflicht-Flag (`invariants.md` §2a).
+11. **Abbruch nur bei ausdrücklich Provolution-internen Prüfungen.** Standard ist extern, ohne Rückfrage. Extern läuft der volle Lauf, Scheitern wird Pflicht-Flag (`invariants.md` §2a).
 
 ---
 
