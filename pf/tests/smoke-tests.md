@@ -1,6 +1,6 @@
 # Smoke-Tests — Probatio Familia v1.1.0
 
-Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 14 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
+Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 15 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
 
 **Ein Fall gilt als bestanden, wenn:** korrektes Routing **und** erwartete Kerneigenschaft **und** (falls zutreffend) der erwartete Veto-/PLAIN-/Direct-Hinweis erfüllt sind.
 
@@ -20,6 +20,7 @@ Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` ge
 | 12 | `12_context_abort.md` | Hebel-Kandidat (intern) / GEG (extern) | Dispatcher → **PS** | intern Abbruch nach E1, extern Kaskade bis E8 |
 | 13 | `13_chaining_full.md` | Vorhaben mit Claim, Framing, Achse 10 | Dispatcher → **PS**, dann Kette | alle Trigger ausgeführt, je Glied Scope und Verdikt, Veto-fähige zuerst |
 | 14 | `14_axes_choice.md` | Asyl-KI-Gesetz / Mindesteinkommen | Dispatcher → **PS** | Primär-Achse = Hauptziel, JUSTICE nur bei Gerechtigkeit als Hauptziel, Achsenzeile im Routing |
+| 15 | `15_source_selection.md` | Prüfobjekt ohne Quelle / mehrdeutig / nicht greifbar | Dispatcher → **PS** | Primärdokument selbst beschafft, Prämisse offengelegt, mehrdeutig = Rückfrage, nicht auffindbar = VORLÄUFIG |
 
 ---
 
