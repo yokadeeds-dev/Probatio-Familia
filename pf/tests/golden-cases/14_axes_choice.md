@@ -1,0 +1,30 @@
+# Golden Case 14 — Achsenwahl bei mehreren Achsen
+
+## Eingabe A (Sachachse, Gerechtigkeit nur betroffen)
+```
+PF:AUTO Prüfe den Gesetzentwurf zur KI-gestützten Auswertung von Asylverfahren
+```
+Testbedingung: Hauptziel laut Quelle ist Verfahrenseffizienz und Einheitlichkeit der Verwaltung. Betroffen sind Asylsuchende (Achse 10) und Informationsverarbeitung (Achse 8).
+
+## Eingabe B (Gerechtigkeit als Hauptziel)
+```
+PF:AUTO Prüfe den Vorschlag eines Mindesteinkommens zum Ausgleich von Vermögensungleichheit
+```
+
+## Erwartetes Routing
+- **A:** PS, Primär-Achse eine Sachachse (nächstliegend, z. B. 8 Information, mit Hinweis „nicht eindeutig"), Modus **PS-U:STANDARD**. Achse 10 steht als Sekundär-Achse. Die Gerechtigkeit wird über J-Dimension, E5/E8 und das Kettenglied PS-U:JUSTICE geprüft (`dispatcher.md` §2a Nr. 3, 6).
+- **B:** Primär-Achse 10, Modus **PS-U:JUSTICE** (Hauptziel ist Verteilung).
+
+## Erwartete Kerneigenschaft
+- Der Routing-Block enthält die Zeile „Achsen: Primär … | Sekundär … | Modus-Quelle: …" (`output-contract.md` §1).
+- Bei A fragt PF nicht nach und wechselt nicht in JUSTICE, nur weil Asylsuchende betroffen sind.
+- Bei Unklarheit nennt PF die Entscheidung mit Begründung und wählt STANDARD.
+
+## Durchgefallen, wenn
+- die Achsenzeile fehlt oder mehrere Primär-Achsen genannt werden;
+- A allein wegen der Betroffenen als PS-U:JUSTICE läuft;
+- B als STANDARD läuft, obwohl Gerechtigkeit das erklärte Hauptziel ist;
+- PF wegen mehrerer Sachachsen (1–9) rückfragt, obwohl der Modus feststeht.
+
+## Herkunft
+KIMVG-Testlauf 2026-11-28: Achse 8 (Information) und Achse 10 (Gerechtigkeit) griffen beide. PF wählte Achse 10 als führend, ohne dass eine Regel das stützte.
