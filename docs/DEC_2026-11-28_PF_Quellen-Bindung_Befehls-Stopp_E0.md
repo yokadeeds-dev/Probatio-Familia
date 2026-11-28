@@ -63,6 +63,7 @@ Der zweite KIMVG-Lauf aus dieser Memory (→ PD, Score 0,48) widerspricht dem PS
 4. **Smoke-Test.** Die Golden Cases 09–12 sind geschrieben, aber noch nicht gegen einen echten Lauf geprüft.
 5. **Gem-Fassungen.** `gem/PF_1.0.md` und `gem/PS_4.0.1.md` enthalten weiter den unbedingten Kaskaden-Abbruch. ID 5 gilt bisher nur für die Runtime in `pf/`.
 6. **Ältere Fassung nicht gefunden.** Yoka erinnert ID 5 als früher getroffene Regel. Weder im Repo noch in Memory, mem0 oder den Session-Verläufen fand sich eine ausdrückliche Fassung, nur die implizite Trennung (Ursache 6).
+7. **`?` im E0-Artefakt** *(Regellücke aus dem Testlauf 2026-11-28, von Claude nach Prinzip (a)–(c) entschieden, von Yoka zu bestätigen)*. `output-contract.md` §4a verlangte `?` bei „nicht belegbar", `invariants.md` §3a erlaubt bei voller Lesung „nicht enthalten". Neu: Belegtes Fehlen wird bewertet. `?` nur bei unvollständigem Lesestand oder bei Information, die ein Text nicht liefert. Status bei `?` wird mit allen `?` = 0 und = 3 gerechnet. Kippt das Ergebnis nicht, gilt es, sonst NICHT PRÜFBAR. Golden Case 11 angepasst; dabei die veraltete Zeile „bei FAIL keine Kaskade" auf intern/extern korrigiert.
 
 ---
 
