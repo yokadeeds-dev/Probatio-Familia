@@ -24,6 +24,7 @@ VFP-V4 erkennt Primär-Achse 10 → **auto JUSTICE**. Manueller Override: `PS-U:
 SEC-J(m, justice) = 0,25·S + 0,15·E + 0,20·C + 0,40·J     (J dominant)
 ```
 Begründung J-Dominanz: bei Achse-10-Maßnahmen ist Gerechtigkeit **Zweck**, nicht Eigenschaft (analog PN, J=0,40).
+Werte S/E/C/J: Beleg, `?` und Entscheidbarkeit nach `system/output-contract.md` §4b. Das J-Veto braucht einen belegten J-Wert.
 
 ## Verdicts
 | Score | Verdict | Plain |

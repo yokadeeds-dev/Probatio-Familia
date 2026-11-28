@@ -152,6 +152,7 @@ Vor E1–E8 (PS) und vor jeder SEC-Bewertung steht im Fachreport das E0-Artefakt
 
 - **Ohne Tabelle kein PASS.** Ein Satz wie „Prüfobjekt klar abgegrenzt" ist kein E0.
 - **Bei FAIL** nennt der Bericht die Kriterien, die durchfallen. **Intern** endet der Lauf hier (keine SEC-Bewertung, keine E1–E8-Kaskade). **Extern** wird `E0-FAIL` Pflicht-Flag und die Prüfung läuft vollständig weiter (`invariants.md` §2a).
+- **Skala 0–3** *(Regellücke aus dem Testlauf 2026-11-28; Canon `01a_BAENDE_THEORIE.md` §2.0.4 und `00_PS_FAMILIE_UND_ENGINE.md` §4.3)*. **0** = nicht erfüllt (Durchfall), **1** = schwach erfüllt (Nachbesserung nötig), **2** = ausreichend erfüllt, **3** = vollständig erfüllt. Die Spalte „Beleg" ist Pflicht und nennt Stelle und Befund, ein Wert ohne Beleg gilt als nicht gesetzt (`?`). Weil eine **0** hart durchfällt, braucht sie einen **positiven Beleg** für das Nichterfüllen (die Quelle schließt es aus oder belegt das Gegenteil). Schwankt die Einstufung zwischen zwei benachbarten Werten, gilt der **niedrigere**, außer bei 0 und 1: dort gilt 1, und der Zweifel steht in der Belegspalte. Der Canon nennt keine feineren Anker je Kriterium, PF erfindet keine.
 - **Wert oder `?`.** Ein Kriterium bekommt einen Wert 0–3, wenn die Quelle etwas dazu sagt **oder** sein Fehlen belegt ist: Bei vollständig gelesener Hauptquelle (`invariants.md` §3a Nr. 2) ist „nicht enthalten" ein Beleg und wird bewertet (Beleg: „nicht enthalten, Lesestand vollständig"). `?` mit Grund steht nur, wenn (a) die Hauptquelle nicht vollständig gelesen ist und das Kriterium im Ungelesenen liegen kann, oder (b) das Kriterium Information verlangt, die ein Text dieser Art nicht liefern kann (z. B. Fehlerrate bei ×10-Last). Geschätzt wird nie.
 - **Entscheidbarkeit bei `?`.** Der Status wird zweimal gerechnet, einmal mit allen `?` = 0, einmal mit allen `?` = 3, jeweils für jede Bedingung aus §2.0.5. Ergibt sich dasselbe Ergebnis, gilt es, und die `?` stehen als Hinweis dabei. Ergibt sich ein anderes, lautet der E0-Status **NICHT PRÜFBAR**. Ein `?` in einem Kriterium, das in keine Bedingung eingeht (z. B. Makro bei einer reinen Mikro-Bedingung), blockiert nichts.
 - **LITE** (`MM:LITE`) darf auf die 5 kritischen Kriterien kürzen, muss die Kürzung aber benennen.
@@ -159,6 +160,17 @@ Vor E1–E8 (PS) und vor jeder SEC-Bewertung steht im Fachreport das E0-Artefakt
 - **E0-Status NICHT PRÜFBAR:** Folgen nach `invariants.md` §2a (intern endet der Lauf mit NICHT PRÜFBAR, extern Flag und Kaskade über das Bewertbare).
 
 ---
+
+## 4b. SEC-J-Werte S, E, C, J (PS-U) *(Regellücke aus dem Testlauf 2026-11-28; Canon `00_PS_FAMILIE_UND_ENGINE.md` §3 PS-U)*
+
+Der Canon gibt für S, E, C, J die **Leitfrage**, die **Gewichte** und die **Schwellen** (Flag < 0,40, J-Veto < 0,50, Verdikt-Bänder für den Gesamtscore), aber **keine Bänder für die Einzelwerte**. PF erfindet keine. Stattdessen gilt:
+
+1. **Leitfragen** (Canon): **S** wirkt die Maßnahme hinreichend? **E** ist sie ressourcen-effizient? **C** ist sie kohärent mit anderen Maßnahmen und skaleninvariant? **J** ist sie gerechtigkeitskonform? Jede Dimension wird nur an ihrer Leitfrage bewertet.
+2. **Jeder Wert hat Begründung und Beleg** (Canon-Ausgabe „BEGRÜNDUNG: S/E/C/J"): Befund aus der Quelle mit Fundstelle, und was daraus den Wert trägt. Ein Wert ohne Beleg ist keiner. Der Fachreport nennt die Werte auf **0,05 gerundet**, keine Scheingenauigkeit.
+3. **Belege aus dem Lauf.** Wo E1–E8, E0 oder ein Kettenglied (PV, PD, PI) zur Dimension schon etwas festgestellt haben, stützt sich der Wert darauf und nennt es (z. B. C auf E3/E6, J auf E5/E8). Ein dort belegtes ❌ oder ⚠️ kann nicht durch einen hohen Wert im selben Punkt überschrieben werden.
+4. **Nicht belegbar = `?`.** Fehlen Quelle, Daten oder Lesestand für eine Dimension (`invariants.md` §3a), steht `?` mit Grund, nie eine Schätzung. Wie bei E0 wird zweimal gerechnet, mit allen `?` = 0 und mit allen `?` = 1. Bleiben **Verdikt, Flags und J-Veto** gleich, gilt das Ergebnis, die `?` stehen als Hinweis dabei. Kippt eines davon, lautet das Ergebnis **NICHT PRÜFBAR**, bei Lücke im Lesestand mit VORLÄUFIG, und der Bericht nennt, welche Information fehlt.
+5. **Das J-Veto braucht einen belegten J-Wert.** Ist J `?` und J = 1 ergibt kein Veto, J = 0 aber eines, ist die Veto-Frage **NICHT PRÜFBAR**, nicht „kein Veto". Ein Veto wird nie aus einem geschätzten J ausgelöst.
+6. **Der Wert ist anfechtbar** (Canon, Falsifikations-Klausel): Der Bericht nennt, welcher Befund den Wert ändern würde.
 
 ## 5. Konsistenzregeln (gelten immer)
 
