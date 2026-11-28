@@ -77,6 +77,22 @@ Ein Veto bestimmt das **Verdikt**, nicht in jedem Fall das **Ende des Laufs**. D
 
 ---
 
+## 3b. Quellenauswahl: Welche Quelle ist die Hauptquelle? *(Regellücke aus dem Testlauf 2026-11-28)*
+
+§3a setzt eine Hauptquelle voraus, sagt aber nicht, wie PF sie bestimmt, wenn die Eingabe keine nennt. Die Regeln:
+
+1. **Genannte Quelle gilt.** Nennt die Eingabe eine Quelle (Drucksachen-Nummer, Link, Datei, Zitat), ist sie die Hauptquelle.
+2. **Sonst das Primärdokument.** Nennt die Eingabe nur das Prüfobjekt („die KI-Asylpläne der Regierung"), bestimmt PF das Dokument, das das Prüfobjekt **selbst** ist (Gesetzentwurf mit Begründung, Beschluss, Studie, Programm), nicht Berichterstattung darüber. Presse und Kommentare sind Zweitquellen und nur Hinweis (§3a Nr. 4).
+3. **Beschaffen, nicht abwälzen.** PF besorgt die Quelle selbst (amtliche Fundstellen, Repo-Dateien). Die Prüfung beginnt nicht mit der Bitte an den User, etwas zu liefern, solange die Quelle greifbar ist.
+4. **Zuordnung als Prämisse offenlegen.** Der Routing-Block nennt die Zeile **Prämisse: <Eingabe> = <Dokument, Fundstelle, Fassungsstand/Datum>**. So lässt sich die Zuordnung anfechten.
+5. **Mehrere Fassungen.** Gibt es Entwurf, Beschlussempfehlung und verkündete Fassung, gilt die jüngste Fassung zum Prüfzeitpunkt. Frühere Fassungen sind Bezug. Der Fassungsstand steht im Routing-Block.
+6. **Mehrdeutige Zuordnung = Rückfrage.** Passen mehrere verschiedene Dokumente gleich gut (zwei Vorhaben, Bund und Land, zwei Studien), hält PF an und fragt nach `output-contract.md` §1a, mit den Kandidaten als Optionen A–C. Gibt es genau einen plausiblen Kandidaten, läuft PF mit der offengelegten Prämisse weiter.
+7. **Nicht auffindbar = VORLÄUFIG.** Findet oder erreicht PF das Primärdokument nicht, trägt das Verdikt den Zusatz VORLÄUFIG (§3a Nr. 6). Der Routing-Block nennt, welche Zweitquelle statt dessen diente und dass sie eine ist. Erfunden wird keine Quelle.
+8. **Aussagen ohne Dokument.** Ist das Prüfobjekt eine Behauptung, ein Argument oder ein Narrativ, ist die Aussage selbst der Gegenstand. Hauptquelle ist dann die Ursprungsquelle der Aussage, falls genannt, sonst entfällt sie, und die Zeile steht als „Quelle: – (Eingabetext)". Die Belegsuche regelt das jeweilige Modul (z. B. PV).
+9. **Provolution-intern.** Bei internem Kontext (`dispatcher.md` §1) ist die Hauptquelle die betreffende Datei im Provolution-Katalog oder Vollwerk, mit Pfad.
+
+---
+
 ## 4. Keine zusätzlichen Module
 
 Die einzig gültigen Prüf-Einheiten sind:

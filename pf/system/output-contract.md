@@ -13,7 +13,8 @@ Jede Standardausgabe hat vier Blöcke + Modi-Footer, in dieser Reihenfolge:
 ■ Routing
   Modul: <Kürzel — Name>   |   Modus: <PF:AUTO / Direkt / …>
   Grund: <ein Satz, warum dieses Modul>
-  Quelle: <Hauptquelle>   |   Lesestand: vollständig | S. a–b von n (VORLÄUFIG)
+  Quelle: <Hauptquelle, Fundstelle>   |   Lesestand: vollständig | S. a–b von n (VORLÄUFIG)
+  Prämisse: <Eingabe> = <Dokument, Fassungsstand/Datum>   (nur wenn die Eingabe keine Quelle nannte, `invariants.md` §3b)
   Kontext: Provolution-intern (Abbruch bei Scheitern) | extern (voller Lauf)
   Achsen: Primär <1–10 Name> | Sekundär <Liste oder –>   |   Modus-Quelle: Auto (V4) | Override   (nur bei Maßnahmen, `dispatcher.md` §2a)
 
