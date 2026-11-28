@@ -1,6 +1,6 @@
 # Smoke-Tests — Probatio Familia v1.1.0
 
-Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 21 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
+Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 22 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
 
 **Ein Fall gilt als bestanden, wenn:** korrektes Routing **und** erwartete Kerneigenschaft **und** (falls zutreffend) der erwartete Veto-/PLAIN-/Direct-Hinweis erfüllt sind.
 
@@ -27,6 +27,7 @@ Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` ge
 | 19 | `19_chain_short_summary.md` | `PF:AUTO Prüfe das Wohngeld-Plus-Gesetz` | **PS**, Kette | Kurzfassung ≤ 4 Sätze, nur Startmodul, Glied-Abschnitte mit Klartext-Satz |
 | 20 | `20_trigger_threshold.md` | `PF:AUTO Prüfe den Gesetzentwurf Z` (Claims, Eilverfahren, „alternativlos") | **PS**, Kette | Feuerschwelle je Modul, PV höchstens 3 Claims, Chaining-Check-Tabelle sichtbar |
 | 21 | `21_input_type_st.md` | Wohngeld-Plus / Gebäude-Modernisierung (Bündel) / Bürgerräte-Aussage | **PS** | Typ ST-1–4 nach Schlüssel mit Begründung, PS-U-Score-Glied folgt dem Typ |
+| 22 | `22_long_source_package.md` | lange Quelle / Sicherheitspaket / Bündel ohne Kernhebel | **PS** | Datenanlage strukturell gelesen = vollständig, Suche ≠ Lesen, `?` bei Ungelesenem, Paket = ST-2 ohne Rückfrage, JUSTICE-Zusatzglied unabhängig |
 
 ---
 

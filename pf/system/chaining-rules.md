@@ -23,6 +23,7 @@ Chaining = **sequenzieller Modulwechsel**. Nach jedem Modul-Durchlauf läuft ein
 7. **PS-U ist das Score-Glied der Einzelmaßnahme** *(Regellücke aus dem Testlauf 2026-11-28)*. PS bewertet die Kaskade, die SEC-J-Score-Bewertung leistet PS-U (`ps.md`, Kopf). Ist das Prüfobjekt oder ein abgrenzbarer Teil davon eine Einzelmaßnahme (ST-3), läuft der in V4 bestimmte PS-U-Modus **einmal** als Glied mit dem Scope „Maßnahme als Ganzes":
    - Primär-Achse 1–9 → **PS-U:STANDARD** als Score-Glied. **PS-U:JUSTICE** läuft nur zusätzlich, wenn Achse 10 als Sekundär-Achse ernsthaft berührt ist (`dispatcher.md` §2a Nr. 3), dann mit dem Scope „Achse 10".
    - Primär-Achse 10 → **PS-U:JUSTICE** als Score-Glied. STANDARD läuft dann nicht zusätzlich.
+   - **PS-U:JUSTICE als Zusatzglied hängt nicht am Score-Glied.** Es feuert nach §2a, wenn ein benennbarer, tragender Gegenstand Achse 10 ernsthaft berührt, und trägt dessen Scope („Achse 10: Regelung X"). Es kann deshalb auch laufen, wenn das Score-Glied entfällt (ST-1, Bündel ohne Kernhebel). Ohne benennbaren Gegenstand läuft es nicht, Achse 10 wird dann über E5 (R16) und E8 (R17) geprüft.
    - Welcher Typ vorliegt, bestimmt `dispatcher.md` §2b. Bei **ST-3** läuft das Score-Glied. Bei **ST-2** (und dem Maßnahmenanteil eines ST-4) läuft es nur für einen **Kernhebel**, der das Bündel trägt, mit Scope „Kernhebel". Bei **ST-1** und bei einem Bündel ohne Kernhebel entfällt es. Die übrigen Trigger laufen wie gewohnt.
    - Es läuft **nach dem PS-Verdikt, auch nach FALSIFIZIERT**, wenn der Kontext extern ist. Intern entfällt es nach einem Abbruch (§1a Nr. 6). Ein Glied, das PS-U selbst nicht berechnen kann, steht mit NICHT PRÜFBAR und Grund da (Nr. 1).
 8. **Quellen je Glied** *(Regellücke aus dem Testlauf 2026-11-28: PN scheiterte an der Mindestquellenzahl, obwohl Zweitquellen greifbar waren)*.
@@ -81,6 +82,7 @@ Je Modul:
 | **PI** | neues Organ, Befugniserweiterung, fehlende Aufsicht, Zuständigkeitsfrage, ⚠️/❌ in E8 mit Machtbezug | Zuständigkeit klar und unverändert |
 | **PN** | Rahmung als Argument („alternativlos", Sprecherzuschreibung „sagen die Befürworter"), ⚠️/❌ in E3 durch Framing | bloße Berichterstattung über das Vorhaben ohne Rahmungsbefund |
 | **PP** | ausdrücklicher Wertkonflikt oder normative Rechtfertigung („unverzichtbar"), die das Verdikt trägt | reine Sachfrage |
+| **PS-U:JUSTICE** (Zusatz, §1a Nr. 7) | Verteilungs-, Zugangs- oder Gleichbehandlungswirkung einer benennbaren Regelung auf eine abgrenzbare Gruppe | bloße Betroffenheit ohne Verteilungswirkung |
 | **PT** | Drift-Trigger der Tabelle in §2 | kein Drift-Befund |
 
 **Auswahl bei PV:** Gibt es viele tragende Claims, läuft **ein PV-Glied je Claim, höchstens drei**, gereiht nach (a) trägt eine kritische Ebene, (b) steht in Titel, Ziel oder Begründung, (c) Reihenfolge der Quelle. Die übrigen stehen als Liste „nicht geprüft (Auswahl)" im Chaining-Abschnitt, nie stillschweigend weggelassen.
