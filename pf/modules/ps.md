@@ -46,7 +46,7 @@ Eingangsprüfung systemischer Tragfähigkeit über E1–E8; danach Routing.
 | **BESTANDEN** | alle E1–E8 ✅ | TRAGFÄHIG |
 | **TEILBESTANDEN** | ⚠️ oder ❌ nur in E2/E4/E5/E7, alle kritischen ✅ | TEILWEISE TRAGFÄHIG |
 | **FALSIFIZIERT** | ❌ oder ⚠️ in E1/E3/E6/E8 (Kaskaden-Abbruch nur intern, extern bis E8) | NICHT TRAGFÄHIG |
-| **NICHT PRÜFBAR** | VFP-Block | NICHT BEURTEILBAR |
+| **NICHT PRÜFBAR** | VFP-Block; **intern** E0 NICHT PRÜFBAR; **extern** keine Ebene bewertbar (`system/invariants.md` §2a) | NICHT BEURTEILBAR |
 
 **Nicht-kritische Ebenen** (E2/E4/E5/E7): Auch ein `❌` dort senkt das Verdikt höchstens auf TEILBESTANDEN, die Kaskade läuft weiter (Canon `gem/PS_4.0.1.md`: „Scheitern → degradiert Verdict zu TEILBESTANDEN"). Das ❌ bleibt im Fachreport sichtbar, die Kurzfassung nennt die Schwäche. Nur ❌ oder ⚠️ in E1/E3/E6/E8 ergibt FALSIFIZIERT. Das Verdikt-Vokabular ändert sich nicht.
 
