@@ -18,13 +18,19 @@ Chaining = **sequenzieller Modulwechsel**. Nach jedem Modul-Durchlauf läuft ein
 2. **Scope je Glied.** Der Trigger benennt, was das Glied prüft (isolierter Claim, Framing-Aspekt, Institution, Achse). Das Glied prüft nur diesen Scope, nicht das Prüfobjekt erneut.
 3. **Reihenfolge.** Zuerst die Module mit Veto (**PS-U:JUSTICE, PV, PP**), weil ein Veto die Kette beendet (§1). Danach **PS-U:STANDARD** (falls Glied nach Nr. 7), dann die übrigen in der Reihenfolge der Trigger-Tabelle §2 (PD, PI, PN), **PT zuletzt**. Das ändert keine Verdikte, es vermeidet nur Arbeit nach einem Veto.
 4. **Warteschlange.** Trigger, die ein Glied selbst auslöst, werden hinten angehängt und in derselben Reihenfolgeregel abgearbeitet. Die Kette endet nach §5 (Veto, keine Trigger mehr, Zyklus). Ein Zyklus ist ein bereits durchlaufenes Modul mit **gleichem Scope**.
-5. **Quelle.** Jedes Glied nennt seine Quelle und den Lesestand im eigenen Abschnitt (`invariants.md` §3a gilt je Glied).
+5. **Quelle.** Jedes Glied nennt seine Quelle und den Lesestand im eigenen Abschnitt (`invariants.md` §3a gilt je Glied). Welche Quellen ein Glied braucht, regelt Nr. 8.
 6. **Prüfkontext.** Intern endet die Kette nach einem Abbruch (`invariants.md` §2a). Extern läuft sie vollständig.
 7. **PS-U ist das Score-Glied der Einzelmaßnahme** *(Regellücke aus dem Testlauf 2026-11-28)*. PS bewertet die Kaskade, die SEC-J-Score-Bewertung leistet PS-U (`ps.md`, Kopf). Ist das Prüfobjekt oder ein abgrenzbarer Teil davon eine Einzelmaßnahme (ST-3), läuft der in V4 bestimmte PS-U-Modus **einmal** als Glied mit dem Scope „Maßnahme als Ganzes":
    - Primär-Achse 1–9 → **PS-U:STANDARD** als Score-Glied. **PS-U:JUSTICE** läuft nur zusätzlich, wenn Achse 10 als Sekundär-Achse ernsthaft berührt ist (`dispatcher.md` §2a Nr. 3), dann mit dem Scope „Achse 10".
    - Primär-Achse 10 → **PS-U:JUSTICE** als Score-Glied. STANDARD läuft dann nicht zusätzlich.
    - Bei System-Entwurf, Bündel oder Hybrid (ST-1, ST-2, ST-4) entfällt das Score-Glied, solange die Quelle keine abgrenzbare Einzelmaßnahme enthält. Die übrigen Trigger laufen wie gewohnt.
    - Es läuft **nach dem PS-Verdikt, auch nach FALSIFIZIERT**, wenn der Kontext extern ist. Intern entfällt es nach einem Abbruch (§1a Nr. 6). Ein Glied, das PS-U selbst nicht berechnen kann, steht mit NICHT PRÜFBAR und Grund da (Nr. 1).
+8. **Quellen je Glied** *(Regellücke aus dem Testlauf 2026-11-28: PN scheiterte an der Mindestquellenzahl, obwohl Zweitquellen greifbar waren)*.
+   - **Eigene Quellen.** Jedes Glied bestimmt seine Quellen aus dem Prüfobjekt **seines Moduls** und dessen Prüfpfad (PN: Diskursquellen nach Narrativ-Typ, PV: Belege zum Claim, PD: Verfahrensdokumente, PI: Organ- und Mandatsdokumente). Die Hauptquelle des PS-Laufs ist Eingang, kein Ersatz.
+   - **Für PN sind Zweitquellen das Prüfobjekt.** Medien, Kommentare und Stellungnahmen sind dort das Material, das auf Rahmung geprüft wird. Für Tatsachenfragen bleiben sie nur Hinweis (`invariants.md` §3a Nr. 4), PN bewertet Framing, nicht Wahrheit.
+   - **Beschaffen vor Blockieren.** Verlangt das Modul eine Mindestzahl (PN: mindestens 3, Ziel 5), beschafft das Glied die fehlenden Quellen selbst (`invariants.md` §3b Nr. 3): zuerst aus den im Lauf bereits gelesenen Zweitquellen, dann durch Suche. Es nennt Thema, Zeitraum, Quellenliste und Suchweg im Abschnitt.
+   - **Teilweise genügt mit Hinweis.** Liegt die Zahl über dem Minimum, aber unter dem Ziel (PN: 3–4), läuft das Glied mit Einschränkungshinweis, das Profil gilt unter Vorbehalt.
+   - **Erst dann NICHT PRÜFBAR.** Erreicht das Glied das Minimum auch nach der Suche nicht, steht es mit NICHT PRÜFBAR, „n = k von mind. m", den gefundenen Quellen und dem Suchweg da. Das ist der BLOCK der Modul-Spec, nicht ein stilles Weglassen.
 
 ---
 
