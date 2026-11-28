@@ -8,9 +8,18 @@ Chaining = **sequenzieller Modulwechsel**. Nach jedem Modul-Durchlauf läuft ein
 ## 1. Grundregel
 
 - **Sequenziell, nie parallel.** Modul A muss seinen Durchlauf (inkl. Verdikt) abschließen, bevor Modul B startet.
-- **Ein Trigger → ein nächstes Modul.** Mehrere Trigger werden **nacheinander** abgearbeitet (A→B→C), nicht gebündelt.
+- **Ein Trigger → ein nächstes Modul.** Mehrere Trigger werden **nacheinander** abgearbeitet (A→B→C), nicht gebündelt. Abarbeiten heißt **ausführen**, nicht auflisten (§1a).
 - **PT orchestriert.** PT kann Modulwechsel **empfehlen**, prüft aber selbst nie als Primärinstanz und entscheidet nie das Sach-Verdikt.
 - **Abbruch bei Veto.** Greift in irgendeinem Glied ein Veto, endet die Kette dort; das Veto dominiert die Gesamtausgabe.
+
+## 1a. Umfang und Reihenfolge der Kette *(Regellücke aus dem Testlauf 2026-11-28)*
+
+1. **Alle ausgelösten Trigger laufen.** Jeder Trigger, der im Chaining-Check feuert, wird als eigenes Glied ausgeführt. „Trigger: …, nicht ausgeführt" oder eine Rückfrage „soll ich die Kette ausführen?" ersetzt das nicht. Kann ein Glied nicht laufen (Quelle nicht greifbar, Modul-VFP scheitert), steht es trotzdem im Bericht, mit VORLÄUFIG (`invariants.md` §3a Nr. 6) oder NICHT PRÜFBAR und Grund.
+2. **Scope je Glied.** Der Trigger benennt, was das Glied prüft (isolierter Claim, Framing-Aspekt, Institution, Achse). Das Glied prüft nur diesen Scope, nicht das Prüfobjekt erneut.
+3. **Reihenfolge.** Zuerst die Module mit Veto (**PS-U:JUSTICE, PV, PP**), weil ein Veto die Kette beendet (§1). Danach die übrigen in der Reihenfolge der Trigger-Tabelle §2 (PD, PI, PN), **PT zuletzt**. Das ändert keine Verdikte, es vermeidet nur Arbeit nach einem Veto.
+4. **Warteschlange.** Trigger, die ein Glied selbst auslöst, werden hinten angehängt und in derselben Reihenfolgeregel abgearbeitet. Die Kette endet nach §5 (Veto, keine Trigger mehr, Zyklus). Ein Zyklus ist ein bereits durchlaufenes Modul mit **gleichem Scope**.
+5. **Quelle.** Jedes Glied nennt seine Quelle und den Lesestand im eigenen Abschnitt (`invariants.md` §3a gilt je Glied).
+6. **Prüfkontext.** Intern endet die Kette nach einem Abbruch (`invariants.md` §2a). Extern läuft sie vollständig.
 
 ---
 
