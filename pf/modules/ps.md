@@ -48,7 +48,7 @@ Eingangsprüfung systemischer Tragfähigkeit über E1–E8; danach Routing.
 | **FALSIFIZIERT** | ❌ oder ⚠️ in E1/E3/E6/E8 (Kaskaden-Abbruch nur intern, extern bis E8) | NICHT TRAGFÄHIG |
 | **NICHT PRÜFBAR** | VFP-Block | NICHT BEURTEILBAR |
 
-Nach (Teil-)Bestehen: Routing/Chaining in das zuständige Sub-/Fachmodul (`system/chaining-rules.md`).
+Chaining in die zuständigen Sub-/Fachmodule (`system/chaining-rules.md`): **intern** nach (Teil-)Bestehen, **extern** nach jedem Verdikt außer NICHT PRÜFBAR (`system/invariants.md` §2a). PS-U als Score-Glied: `chaining-rules.md` §1a Nr. 7.
 
 ## Flags
 `E1-unklar` · `E3-annahme-implizit` · `E6-kein-failsafe` · `E8-machtkonzentration` · `E5-rebound` · `E7-skalenrisiko`
