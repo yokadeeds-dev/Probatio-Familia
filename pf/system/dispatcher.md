@@ -55,6 +55,23 @@ Eine Maßnahme berührt oft mehrere Achsen. V4 braucht **genau eine Primär-Achs
 5. **Manueller Override** (`PS-U:STANDARD`, `PS-U:JUSTICE`) hat Vorrang vor der Auto-Erkennung. Die Modus-Quelle steht im Routing-Block.
 6. **Keine Achse passt** (z. B. reine Verwaltungsabläufe): Die nächstliegende Sachachse wird als Primär genannt, mit dem Hinweis „nächstliegend, nicht eindeutig". Kein Abbruch.
 
+### 2b. Eingangstyp ST-1 bis ST-4: Entscheidungsschlüssel *(Regellücke aus dem Testlauf 2026-11-28)*
+
+Der Canon (`gem/PS_4.0.1.md`, Claim-Taxonomie) nennt die Typen mit je einem Beispiel, aber keinen Schlüssel. Die Typen und ihre Folge:
+
+| Typ | Kennzeichen | PS-U-Score-Glied (`chaining-rules.md` §1a Nr. 7) |
+|---|---|---|
+| **ST-3** Einzelmaßnahme | **ein Hebel** (eine Leistung, eine Abgabe, eine Pflicht, ein Verfahren, eine Anwendung), auch mit mehreren Parametern, Folgeänderungen und Übergangsregeln | ja, Scope „Maßnahme als Ganzes" |
+| **ST-2** Maßnahmen-Bündel | **mehrere voneinander unabhängige Hebel** (Artikelgesetz mit getrennten Sachregelungen, mehrstufiger Plan) | nur für einen **Kernhebel**, der das Bündel trägt, mit Scope „Kernhebel"; ohne Kernhebel entfällt es |
+| **ST-1** System-Entwurf | Architektur oder neues Gefüge als Ganzes (neues Organ samt Infrastruktur, Regelwerk-Neuaufbau) | entfällt |
+| **ST-4** Hybrid | die **Eingabe selbst** verbindet Maßnahme oder System mit einer eigenständigen Faktenbehauptung oder Politikfrage („Bürgerräte sind das richtige Werkzeug") | wie der Maßnahmenanteil (ST-3 oder ST-2), der Rest läuft über Chaining |
+
+**Schlüssel:**
+1. Zählt die Quelle die Hebel: Ein Instrument mit Nebenregelungen ist **ein** Hebel (ST-3). Mehrere Instrumente, die einzeln beschlossen oder gestrichen werden könnten, sind ein Bündel (ST-2).
+2. **Zweifel = ST-2.** Das ist der Canon-Default (volle Kaskade) und der konservative Fall. Die Einstufung steht mit Begründung im Routing-Block (Zeile „Achsen", Feld „Typ").
+3. Ein Gesetzentwurf wird nicht allein wegen seiner Form (Artikelgesetz, mehrere geänderte Gesetze) zum Bündel: Dient alles **einem** Instrument, bleibt es ST-3.
+4. Ein Faktenclaim in der **Quelle** macht den Eingang nicht zum ST-4. Er löst Chaining aus (`chaining-rules.md` §2a). ST-4 setzt voraus, dass die **Eingabe** das Gemischte vorgibt.
+
 ---
 
 ## 3. Direktmodus-Bypass
