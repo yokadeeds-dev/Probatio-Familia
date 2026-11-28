@@ -75,6 +75,13 @@ Ein Veto bestimmt das **Verdikt**, nicht in jedem Fall das **Ende des Laufs**. D
 5. **Benennen ersetzt Lesen nicht.** Eine Lücke, die eine kritische Ebene, ein Veto oder das Verdikt kippen kann, wird vor dem Verdikt geschlossen, wenn die Quelle greifbar ist. Ein Eintrag unter „Grenzen" erfüllt diese Pflicht nicht.
 6. **Nicht greifbar = VORLÄUFIG.** Ist die Hauptquelle nicht vollständig zu beschaffen (Zugriff, Format), trägt das Verdikt den Zusatz **VORLÄUFIG (Lesestand …)** in Kurzfassung, Fachreport und Trace. Das ist kein neues Verdikt, sondern ein Pflichtzusatz.
 7. **Folgeläufe erben kein Verdikt ungeprüft.** Chaining und Direkt-Folgeläufe prüfen zuerst den Lesestand des Vorlaufs. War er unvollständig, wird nachgelesen, bevor das Vorverdikt bestätigt oder ergänzt wird.
+8. **Lange Quellen: was „vollständig gelesen" heißt** *(Regellücke aus dem Testlauf 2026-11-28)*. Länge allein macht den Lesestand nicht unvollständig und entbindet nicht von Nr. 1. Gelesen wird in dieser Reihenfolge:
+   1. **Normtext** und **Begründung** (Ziele, Wirkungsannahmen, Evaluierung, Kosten, Verfahren), Seite für Seite.
+   2. **Stellungnahmen, Gegenäußerung, Berichte, Anlagen mit Wertungsgehalt** (alles, was Ziel-, Evaluierungs-, Kontroll-, Kosten- oder Beteiligungsaussagen tragen kann), Seite für Seite.
+   3. **Reine Datenanlagen** (Koeffiziententabellen, Verzeichnisse, Listen ohne Wertungsgehalt) dürfen **strukturell** gelesen werden: Aufbau, Spaltenköpfe, Stichproben, Plausibilität. Der Lesestand nennt sie als „strukturell gelesen (Datenanlage S. a–b)".
+   Sind 1 und 2 vollständig gelesen und 3 strukturell, gilt der Lesestand als **vollständig**, ohne VORLÄUFIG. Trägt eine Datenanlage doch eine Wertungsaussage, wird sie gelesen.
+   **Volltextsuche ist kein Lesen.** Sie dient dem Finden und der Gegenprüfung (z. B. nach „Evaluierung" im ganzen Dokument), ersetzt aber nicht das Lesen eines Abschnitts der Gruppen 1 und 2. Eine Abwesenheits-Aussage nach Nr. 2 verlangt, dass Gruppe 1 und 2 gelesen sind. Die Suche darf sie für Datenanlagen stützen: „im Normtext und in der Begründung nicht enthalten, Anlagen per Suche geprüft".
+9. **Befund hängt am Ungelesenen: `?` statt ⚠️/❌.** Ist nach Nr. 8 nicht alles gelesen (VORLÄUFIG) und hängt der Befund einer Ebene an Ungelesenem, steht die Ebene auf **`?`** (nicht prüfbar mit Grund), nicht auf ⚠️ oder ❌. Das Verdikt FALSIFIZIERT ist dann nur durch eine andere kritische Ebene mit **positivem** Befund zulässig (etwas Vorhandenes ist belegt unzureichend). Sonst lautet es **NICHT PRÜFBAR (VORLÄUFIG)**. So kann ein FALSIFIZIERT nie allein auf Abwesenheit im Ungelesenen beruhen (Nr. 3).
 
 ---
 
@@ -90,7 +97,11 @@ Ein Veto bestimmt das **Verdikt**, nicht in jedem Fall das **Ende des Laufs**. D
 6. **Mehrdeutige Zuordnung = Rückfrage.** Passen mehrere verschiedene Dokumente gleich gut (zwei Vorhaben, Bund und Land, zwei Studien), hält PF an und fragt nach `output-contract.md` §1a, mit den Kandidaten als Optionen A–C (Form der Optionen: `output-contract.md` §1a Nr. 3). Gibt es genau einen plausiblen Kandidaten, läuft PF mit der offengelegten Prämisse weiter.
 7. **Nicht auffindbar = VORLÄUFIG.** Findet oder erreicht PF das Primärdokument nicht, trägt das Verdikt den Zusatz VORLÄUFIG (§3a Nr. 6). Der Routing-Block nennt, welche Zweitquelle statt dessen diente und dass sie eine ist. Erfunden wird keine Quelle.
 8. **Aussagen ohne Dokument.** Ist das Prüfobjekt eine Behauptung, ein Argument oder ein Narrativ, ist die Aussage selbst der Gegenstand. Hauptquelle ist dann die Ursprungsquelle der Aussage, falls genannt, sonst entfällt sie, und die Zeile steht als „Quelle: – (Eingabetext)". Die Belegsuche regelt das jeweilige Modul (z. B. PV).
-9. **Provolution-intern.** Bei internem Kontext (`dispatcher.md` §1) ist die Hauptquelle die betreffende Datei im Provolution-Katalog oder Vollwerk, mit Pfad.
+9. **Provolution-intern.** Bei internem Kontext (`dispatcher.md` §1) ist die Hauptquelle die betreffende Datei im Provolution-Katalog oder Vollwerk, mit Pfad. Ein Backup-Mirror ist greifbar, gilt aber als **Backup-Stand**: Der Routing-Block nennt ihn so, mit Datum, und der Befund trägt den Zusatz „Stand Backup". Findet sich der Gegenstand dort nicht, ist er nicht greifbar (Nr. 7).
+10. **Pakete aus mehreren Dokumenten** *(Regellücke aus dem Testlauf 2026-11-28)*. Zwei Fälle, die zu trennen sind:
+    - **Fassungen und Begleitdokumente derselben Vorlage** (Entwurf, Beschlussempfehlung und Bericht, Stellungnahme, Gegenäußerung): **ein** Prüfobjekt. Hauptquelle ist die jüngste Fassung (Nr. 5), die übrigen sind Bezug und werden im Lesestand mit aufgeführt.
+    - **Mehrere eigenständige Vorlagen unter einem Namen** („Sicherheitspaket", „Gesetzespaket"): **ein** Paket als Bündel (ST-2, `dispatcher.md` §2b), kein Fall für die Rückfrage. Hauptquelle ist das Dokument, das **alle Teile** in beschlossener oder jüngster Fassung enthält (z. B. die Beschlussempfehlung), sonst die Menge der Einzelvorlagen, jede mit eigener Fundstelle und eigenem Lesestand (§3a Nr. 8 je Vorlage). Die Prämisse nennt die Teile.
+    - **Rückfrage** nach Nr. 6 nur, wenn unklar ist, **welches** Paket oder welche Vorlage gemeint ist, nicht schon deshalb, weil es mehrere Dokumente gibt.
 
 ---
 
