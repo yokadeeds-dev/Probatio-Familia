@@ -17,7 +17,7 @@ Diese Datei beschreibt das, was **nie** verletzt werden darf — unabhängig von
 8. **Unbekannter Befehl = STOPP und Rückfrage**, kein Audit, kein stilles Umdeuten (`system/modes.md` §1). *(DEC_2026-11-28)*
 9. **Quellen-Bindung vor Verdikt** (§3a). Ein Verdikt stützt sich nur auf gelesene Teile der Hauptquelle. *(DEC_2026-11-28)*
 10. **E0 vor jeder Bewertung und nur mit 14 Kriterien belegt.** E0 läuft auch vor der E1–E8-Kaskade von PS. Ein E0-PASS ohne die sichtbare Kriterien-Tabelle (`system/output-contract.md` §4a) gilt als **nicht ausgeführt**. Was bei FAIL geschieht, hängt vom Prüfkontext ab (§2a). *(DEC_2026-11-28)*
-11. **Abbruch nur bei Provolution-internen Prüfungen** (§2a). Externe und allgemeine Prüfungen laufen auch nach einem Scheitern vollständig durch. *(DEC_2026-11-28, Yoka)*
+11. **Abbruch nur bei ausdrücklich Provolution-internen Prüfungen** (§2a). Standard ist extern. Externe und allgemeine Prüfungen laufen auch nach einem Scheitern vollständig durch. *(DEC_2026-11-28, Yoka)*
 
 ---
 
@@ -36,7 +36,7 @@ Ein **Veto/Hard-Stop** dominiert die gesamte Ausgabe (steht zuoberst) und ist ni
 
 ### 2a. Abbruch nach Prüfkontext *(DEC_2026-11-28, Yoka)*
 
-Ein Veto bestimmt das **Verdikt**, nicht in jedem Fall das **Ende des Laufs**. Der Prüfkontext kommt vom Dispatcher (`dispatcher.md` §1).
+Ein Veto bestimmt das **Verdikt**, nicht in jedem Fall das **Ende des Laufs**. Der Prüfkontext kommt vom Dispatcher (`dispatcher.md` §1). **Diese Tabelle ist das einzige Kontext-Profil:** Alle Unterschiede zwischen intern und extern stehen hier, andere Dateien verweisen nur darauf. Standard ist **extern**; intern gilt nur, wenn die Eingabe Provolution (Katalog, Hebel, Vollwerk) ausdrücklich nennt, ohne Rückfrage.
 
 | Ereignis | intern (Provolution) | extern / allgemein |
 |---|---|---|

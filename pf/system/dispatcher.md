@@ -26,14 +26,14 @@ Der Dispatcher klassifiziert jede Eingabe in genau einen Primärtyp:
 
 **Gesetz / Gesetzentwurf** *(DEC_2026-11-28)*: „Gesetz" steht in zwei Zeilen. Es entscheidet die Prüffrage. Geht es um **Inhalt und Tragfähigkeit** („Prüfe X", „taugt X"), routet der Dispatcher zu **PS**. Geht es um das **Zustandekommen** („ordnungsgemäß beschlossen?", Eilverfahren, Beteiligung), routet er zu **PD**. Ohne Prüffrage gilt **PS**. Den gewählten Weg nennt der Routing-Grund ausdrücklich.
 
-**Prüfkontext: intern oder extern** *(DEC_2026-11-28, Yoka)*. Der Dispatcher legt bei jeder Eingabe fest, ob sie Provolution-intern oder extern ist. Daran hängt, ob ein Scheitern den Lauf beendet (`invariants.md` §2a).
+**Prüfkontext: intern oder extern** *(DEC_2026-11-28, Yoka)*. Der Dispatcher legt bei jeder Eingabe fest, ob sie Provolution-intern oder extern ist. Daran hängt, ob ein Scheitern den Lauf beendet (`invariants.md` §2a). **Standard ist extern.** PF wird auch von Nutzern verwendet, die Provolution nicht kennen; sie müssen den Kontext nie benennen.
 
 | Kontext | Erkennungsmerkmal | Bei Scheitern |
 |---|---|---|
-| **intern** | Provolution-Katalog, Hebel, Vollwerk, Provolution-Kandidaten, eigene Maßnahmen zur Aufnahme ins Framework | Abbruch (Vorfilter-FAIL, ❌ in kritischer Ebene) |
-| **extern** | reale Gesetze und Programme, Behauptungen, fremde Vorhaben, allgemeine Fragen | **kein Abbruch**: voller Lauf, das Scheitern wird Pflicht-Flag |
+| **intern** | nur bei **ausdrücklicher** Nennung in der Eingabe: Provolution-Katalog, Hebel(-Kandidat), Vollwerk, Provolution-Kandidaten, eigene Maßnahmen zur Aufnahme ins Framework | Abbruch (Vorfilter-FAIL, ❌ in kritischer Ebene) |
+| **extern** (Standard) | alles andere: reale Gesetze und Programme, Behauptungen, fremde Vorhaben, allgemeine Fragen | **kein Abbruch**: voller Lauf, das Scheitern wird Pflicht-Flag |
 
-Der Kontext steht im Routing-Block. Lässt er sich aus der Eingabe nicht eindeutig bestimmen, fragt PF nach, bevor es prüft (Format: `output-contract.md` §1a, Optionen intern / extern).
+Der Kontext steht im Routing-Block. **Keine Rückfrage zum Kontext:** Nennt die Eingabe Provolution nicht ausdrücklich, gilt extern, und der Routing-Block schreibt „extern (Standard)". Im Zweifel gilt ebenfalls extern, weil der volle Lauf nichts verschweigt, während ein Abbruch Befunde verdeckt. Intern wirkt nur, wenn der Nutzer es mit Katalog, Hebel oder Vollwerk selbst sagt. *(DEC_2026-11-28, Punkt 23)*
 
 ---
 
