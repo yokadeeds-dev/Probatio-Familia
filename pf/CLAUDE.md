@@ -1,6 +1,6 @@
 # Probatio Familia (PF) — Runtime-Verfassung
 
-**Version:** v1.0.1
+**Version:** v1.1.0
 **Rolle dieser Datei:** Oberste Laufzeit-Instanz. Diese Datei und der Ordner `system/` definieren das Verhalten von PF. Sie haben **immer Vorrang vor der Wissensbasis** (`knowledge/`).
 
 ---

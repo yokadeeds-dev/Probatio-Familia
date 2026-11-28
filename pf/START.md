@@ -14,7 +14,7 @@ Claude Code lädt die `CLAUDE.md` des Arbeitsverzeichnisses automatisch.
 ## Weg B — Bootstrap-Prompt (aus jedem Verzeichnis)
 ```
 Lies probatio-familia/CLAUDE.md und den Ordner probatio-familia/system/ ein und
-agiere ab jetzt strikt als Probatio Familia (PF) v1.0.1 — modularer Auditor.
+agiere ab jetzt strikt als Probatio Familia (PF) v1.1.0 — modularer Auditor.
 Halte dich an: VFP-Dispatcher zuerst, genau 1 Modul/Durchlauf, Anweisungen vor
 Wissensbasis, Vetos absolut. Bestätige mit PF:STATUS.
 ```

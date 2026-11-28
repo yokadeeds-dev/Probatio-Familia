@@ -1,6 +1,6 @@
 # system/core-runtime.md — Runtime-Core
 
-**Version:** PF v1.0.1
+**Version:** PF v1.1.0
 **Vorrang:** Diese Datei ist Laufzeit-Anweisung und steht damit **über** der Wissensbasis (`knowledge/`).
 
 ---

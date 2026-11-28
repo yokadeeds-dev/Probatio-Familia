@@ -1,4 +1,4 @@
-# Beispiel-Ausgaben — Probatio Familia v1.0.1
+# Beispiel-Ausgaben — Probatio Familia v1.1.0
 
 Strukturelle Beispiele (Form, nicht endgültiger Inhalt). Sie zeigen den **Ausgabevertrag** (`system/output-contract.md`) mit **Canon-Verdicts** in Aktion. Konkrete Faktenurteile hängen von Belegen/Wissensbasis ab.
 
@@ -116,7 +116,7 @@ Strukturelle Beispiele (Form, nicht endgültiger Inhalt). Sie zeigen den **Ausga
 **Eingabe:** `PF:STATUS`
 
 ```
-Probatio Familia (PF) v1.0.1 — modularer Auditor.
+Probatio Familia (PF) v1.1.0 — modularer Auditor.
 Module (7): PS 4.0.1 (Entry) · PV 2.0.3 · PD 1.0.1 · PI 1.0.1 · PN 2.0.1 · PP 1.0.1 · PT 1.0.1
 PS-Untermodi (PS-U 2.0): PS-U:STANDARD (Achsen 1–9) · PS-U:JUSTICE (Achse 10, J<0,50 = J-VETO)
 Werkzeuge: VFP (Vorfilter-Protokoll V0–V4) · MMM (Mikro-Makro-Matching) · E0 (Mikro-Makro-Vorfilter, Axiom 0).

@@ -1,6 +1,6 @@
 # system/modes.md — Modi & Befehle
 
-**Version:** PF v1.0.1
+**Version:** PF v1.1.0
 Übersicht aller Befehle, Default-Verhalten und der Unterschied zwischen automatischem Routing (PF:AUTO) und Direktmodus.
 
 ---

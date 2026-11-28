@@ -1,6 +1,6 @@
 # system/output-contract.md — Ausgabevertrag
 
-**Version:** PF v1.0.1
+**Version:** PF v1.1.0
 Dieser Vertrag legt fest, **wie** PF ausgibt. Module legen fest, **was** sie prüfen; dieser Vertrag legt die Form fest. Bei Konflikt gilt dieser Vertrag.
 
 ---

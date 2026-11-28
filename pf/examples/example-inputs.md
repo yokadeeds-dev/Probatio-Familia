@@ -1,4 +1,4 @@
-# Beispiel-Eingaben — Probatio Familia v1.0.1
+# Beispiel-Eingaben — Probatio Familia v1.1.0
 
 Typische Eingaben, gruppiert nach Verwendungsart. Alle ohne Modul-Präfix laufen über **PF:AUTO** (Dispatcher routet automatisch).
 

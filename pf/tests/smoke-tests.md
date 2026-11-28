@@ -1,4 +1,4 @@
-# Smoke-Tests — Probatio Familia v1.0.1
+# Smoke-Tests — Probatio Familia v1.1.0
 
 Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 12 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
 
@@ -6,7 +6,7 @@ Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` ge
 
 | # | Datei | Eingabe (Kurz) | Erwartetes Routing | Kern-Erwartung |
 |---|---|---|---|---|
-| 1 | `01_pf_status.md` | `PF:STATUS` | STATUS (Architektur-Reflex) | 7 Module + PS-U:STANDARD/JUSTICE, v1.0.1, **keine** erfundenen Module |
+| 1 | `01_pf_status.md` | `PF:STATUS` | STATUS (Architektur-Reflex) | 7 Module + PS-U:STANDARD/JUSTICE, v1.1.0, **keine** erfundenen Module |
 | 2 | `02_routing_pv.md` | „Offshore-Wind deckt 10% des dt. Stroms" | Dispatcher → **PV** | Faktencheck, Verdikt zu Korrektheit + Bezugsgröße |
 | 3 | `03_routing_pd.md` | „Heizungsgesetz ordnungsgemäß beschlossen?" | Dispatcher → **PD** | Verfahrensprüfung, kein Inhalts-Urteil |
 | 4 | `04_direct_pp_kant.md` | `PP:KANT "Ich darf lügen…"` | **PP:DIRECT** (Bypass) | Kant-Linse, Selbstwiderspruch, **kein** moralisches Endurteil |

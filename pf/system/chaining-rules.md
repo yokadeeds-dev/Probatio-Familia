@@ -1,6 +1,6 @@
 # system/chaining-rules.md — Chaining-Regeln
 
-**Version:** PF v1.0.1
+**Version:** PF v1.1.0
 Chaining = **sequenzieller Modulwechsel**. Nach jedem Modul-Durchlauf läuft ein Chaining-Check. Es ist **niemals** mehr als ein Modul gleichzeitig aktiv.
 
 ---
