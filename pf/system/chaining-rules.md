@@ -80,12 +80,19 @@ Je Modul:
 | **PV** | prüfbare Tatsachen- oder Kausalbehauptung mit Zahl oder Wirkversprechen, die tragend ist | Meinung, Wertung, nicht prüfbare Prognose (→ PP/PN) |
 | **PD** | Auffälligkeit im Zustandekommen: Eil- oder Fristverkürzung, fehlende oder ausgeschlossene Beteiligung, abweichender Beschlussweg | Routineverfahren ohne Auffälligkeit |
 | **PI** | neues Organ, Befugniserweiterung, fehlende Aufsicht, Zuständigkeitsfrage, ⚠️/❌ in E8 mit Machtbezug | Zuständigkeit klar und unverändert |
-| **PN** | Rahmung als Argument („alternativlos", Sprecherzuschreibung „sagen die Befürworter"), ⚠️/❌ in E3 durch Framing | bloße Berichterstattung über das Vorhaben ohne Rahmungsbefund |
+| **PN** | belegter Rahmungsbefund (siehe unten): Rahmung als Argument („alternativlos", Sprecherzuschreibung „sagen die Befürworter"), ⚠️/❌ in E3 durch Framing | bloße Berichterstattung über das Vorhaben ohne Rahmungsbefund |
 | **PP** | ausdrücklicher Wertkonflikt oder normative Rechtfertigung („unverzichtbar"), die das Verdikt trägt | reine Sachfrage |
 | **PS-U:JUSTICE** (Zusatz, §1a Nr. 7) | Verteilungs-, Zugangs- oder Gleichbehandlungswirkung einer benennbaren Regelung auf eine abgrenzbare Gruppe | bloße Betroffenheit ohne Verteilungswirkung |
 | **PT** | Drift-Trigger der Tabelle in §2 | kein Drift-Befund |
 
 **Auswahl bei PV:** Gibt es viele tragende Claims, läuft **ein PV-Glied je Claim, höchstens drei**, gereiht nach (a) trägt eine kritische Ebene, (b) steht in Titel, Ziel oder Begründung, (c) Reihenfolge der Quelle. Die übrigen stehen als Liste „nicht geprüft (Auswahl)" im Chaining-Abschnitt, nie stillschweigend weggelassen.
+
+**PN-Rahmungsbefund** *(Regellücke aus dem Testlauf 2026-11-28: „Klimakomponente" als Leistungsname feuerte unklar)*. PN feuert nur bei einem **belegten Rahmungsbefund**: ein wörtliches Zitat mit Fundstelle, das alle drei Merkmale trägt:
+1. **wertend oder deutend**, nicht beschreibend;
+2. **als Argument oder Begründungsersatz gebraucht** („alternativlos", „unverzichtbar"): Es soll überzeugen, statt etwas zu belegen;
+3. **Alternativen, Betroffene oder Kosten ausblendend**, oder die Entscheidung als gesetzt darstellend.
+
+Kein Rahmungsbefund sind **amtliche Bezeichnungen, Rechtsbegriffe, beschreibende Eigennamen und Fachbegriffe** („Wohngeld-Plus", „Klimakomponente" als Name einer Leistungskomponente). Eine amtliche Bezeichnung mit Wertung („Gute-Kita-Gesetz") feuert nur, wenn die Quelle oder der Diskurs sie **ausdrücklich als Argument** benutzt. Im Zweifel feuert PN nicht, und die Chaining-Check-Tabelle nennt den Zweifel in der Spalte „Grund".
 
 **Der Chaining-Check ist sichtbar:** Der Fachreport enthält nach dem Verdikt eine Tabelle mit einer Zeile je Modul (PS-U, PV, PD, PI, PN, PP, PT): *feuert / feuert nicht, Grund, Scope*. So lässt sich nachvollziehen, warum ein Glied fehlt.
 

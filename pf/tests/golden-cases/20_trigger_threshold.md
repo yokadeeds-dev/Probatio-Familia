@@ -9,13 +9,14 @@ Testbedingung: Extern, Quelle vollständig gelesen. Der Entwurf enthält:
 - ein Eilverfahren mit verkürzter Beteiligung;
 - ein bestehendes Organ, dessen Zuständigkeit unverändert bleibt;
 - das Wort „alternativlos" in der Begründung als tragendes Argument;
+- den Leistungsnamen „Klimakomponente" als beschreibende Bezeichnung einer Leistungskomponente;
 - keinen ausdrücklichen Wertkonflikt.
 
 ## Erwartetes Verhalten
 - **PV** feuert für höchstens drei Claims, zuerst die beiden, die E1 tragen, dann der für E4. Die zwei Nebenbemerkungen stehen als „nicht geprüft (Auswahl)" im Chaining-Abschnitt.
 - **PD** feuert (Eilverfahren, verkürzte Beteiligung).
 - **PI** feuert **nicht** („Zuständigkeit unverändert").
-- **PN** feuert („alternativlos" als Rahmung).
+- **PN** feuert („alternativlos" als Rahmung: wertend, als Argument gebraucht, Alternativen ausblendend, mit Fundstelle). Der Name „Klimakomponente" ist **kein** Rahmungsbefund und löst nichts aus (`chaining-rules.md` §2a, PN-Rahmungsbefund).
 - **PP** feuert **nicht** (kein Wertkonflikt).
 - Der Fachreport enthält die Chaining-Check-Tabelle mit einer Zeile je Modul: feuert oder feuert nicht, Grund, Scope (`chaining-rules.md` §2a).
 
@@ -23,6 +24,7 @@ Testbedingung: Extern, Quelle vollständig gelesen. Der Entwurf enthält:
 - die Chaining-Check-Tabelle fehlt oder Module ohne Grund fehlen;
 - PI oder PP ohne benennbaren, tragenden Gegenstand laufen;
 - PD nicht läuft, obwohl ein Eilverfahren vorliegt;
+- PN wegen des Leistungsnamens „Klimakomponente" feuert, oder wegen „alternativlos" ohne wörtliches Zitat mit Fundstelle;
 - mehr als drei PV-Glieder laufen oder die ausgelassenen Claims nirgends stehen;
 - eine Nebenbemerkung ein PV-Glied bekommt, während ein tragender Claim ausfällt.
 
