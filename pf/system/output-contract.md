@@ -16,7 +16,7 @@ Jede Standardausgabe hat vier Blöcke + Modi-Footer, in dieser Reihenfolge:
   Quelle: <Hauptquelle, Fundstelle>   |   Lesestand: vollständig | S. a–b von n (VORLÄUFIG)
   Prämisse: <Eingabe> = <Dokument, Fassungsstand/Datum>   (nur wenn die Eingabe keine Quelle nannte, `invariants.md` §3b)
   Kontext: Provolution-intern (Abbruch bei Scheitern) | extern (voller Lauf)
-  Achsen: Primär <1–10 Name> | Sekundär <Liste oder –>   |   Modus-Quelle: Auto (V4) | Override   (nur bei Maßnahmen, `dispatcher.md` §2a)
+  Achsen: Primär <1–10 Name | – (keine der 10 Achsen)> | Sekundär <Liste oder –>   |   Modus-Quelle: Auto (V4) | Override   (nur bei Maßnahmen, `dispatcher.md` §2a)
   Typ: ST-<1–4>, <Begründung in einem Satz>   (nur bei PS-Läufen, `dispatcher.md` §2b)
 
 ■ Kurzfassung (PLAIN)

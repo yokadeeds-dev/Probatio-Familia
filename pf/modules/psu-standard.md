@@ -24,7 +24,7 @@ Maßnahme / System auf Achsen 1–9.
 | **III · Wissen & Bedeutung** | 7 Bildung · 8 Information · 9 Kultur |
 | **IV · Soziales Substrat** | **10 Gerechtigkeit → PS-U:JUSTICE** |
 
-Primär-Achse 1–9 → **STANDARD** (auto). Manueller Override: `PS-U:STANDARD`.
+Primär-Achse 1–9 → **STANDARD** (auto). Passt keine der zehn Achsen (Staatsfunktionen wie Sicherheit, Verwaltung), gilt ebenfalls **STANDARD** als Default (`system/dispatcher.md` §2a Nr. 6). Manueller Override: `PS-U:STANDARD`.
 
 ## SEC-J-Formel (STANDARD)
 ```
