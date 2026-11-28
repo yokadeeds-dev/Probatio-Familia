@@ -1,6 +1,6 @@
 # DEC_2026-11-28: PF-Runtime — Befehls-Stopp, Quellen-Bindung, E0-Artefakt, Gesetz-Routing, Abbruch nach Prüfkontext
 
-**Status:** 🟡 PROPOSED (Branch `pf/quellen-bindung-befehls-stopp`, nicht gemergt). ID 5 von Yoka am 2026-11-28 entschieden.
+**Status:** ✅ ACCEPTED (2026-11-28, Yoka; gemergt mit PR 1, Version PF v1.1.0). ID 5 von Yoka am 2026-11-28 entschieden.
 **Erstellt:** 2026-11-28, Analyse des KIMVG-Laufs vom 2026-11-27
 **Betrifft:** `pf/CLAUDE.md`, `pf/system/{modes,invariants,output-contract,core-runtime,dispatcher}.md`, `pf/modules/ps.md`, `pf/tests/`
 
@@ -33,7 +33,7 @@ Der Lauf war **regelkonform und trotzdem falsch**. Die Runtime ließ jeden der F
 
 Verstärkend: Die Session lief nicht in `pf/`, `pf/CLAUDE.md` und `core-runtime.md` wurden nicht gelesen, `00_PS_FAMILIE_UND_ENGINE.md` nur per Grep-Ausschnitt.
 
-## Entscheidung (vorgeschlagen)
+## Entscheidung (angenommen)
 
 | ID | Änderung | Ort | schließt |
 |---|---|---|---|
@@ -58,7 +58,7 @@ Der zweite KIMVG-Lauf aus dieser Memory (→ PD, Score 0,48) widerspricht dem PS
 ## Offen (nicht in diesem Branch)
 
 1. **⚠️ in kritischer Ebene.** Yoka hat am 2026-11-27 entschieden: ⚠️ in E1/E3/E6/E8 gilt als nicht bestanden (→ FALSIFIZIERT). *(2026-11-28: in der Runtime umgesetzt, `modules/ps.md` und `system/invariants.md` §2, §2a, Golden Case 10. Der Testlauf hatte die Lücke gezeigt: `ps.md` kannte dort nur ✅/❌.)* **Noch offen:** `canon/` und `pf/knowledge/shared/00_PS_FAMILIE_UND_ENGINE.md` nennen weiter nur ❌ (Zeilen „kritische Ebenen … bei ❌ sofort FALSIFIZIERT"). Die Runtime weicht damit bewusst vom Kanon ab, bis die Regel im Provolution-Repo (`canon/de/`) steht und hierher abgeglichen ist (Runtime hat Vorrang, `pf/CLAUDE.md` §3.5).
-2. **Version.** Bei Annahme: PF v1.0.1 → **v1.1.0** in allen `pf/`-Dateien, die eine Versionszeile haben, plus `README.md`, `START.md`, Smoke-Tests.
+2. **Version.** *(erledigt 2026-11-28)* PF v1.0.1 → **v1.1.0** in `pf/`-Verfassung, `pf/system/`, README (Wurzel und `pf/`), START, Smoke-Tests, Golden Case 01 und Beispielen. Nicht geändert: Modul-Canon-Versionen, `gem/` und `pf/runs/` (historische Läufe).
 3. **MiMaMa/PF:REAL-Anbindung.** Ob die Runtime für reale Gesetze auf `pf-real` verweisen soll, ist nicht entschieden. Mit §3a ist die Quellen-Bindung jetzt auch ohne Agenten in der Runtime.
 4. **Smoke-Test.** Die Golden Cases 09–12 sind geschrieben, aber noch nicht gegen einen echten Lauf geprüft.
 5. **Gem-Fassungen.** `gem/PF_1.0.md` und `gem/PS_4.0.1.md` enthalten weiter den unbedingten Kaskaden-Abbruch. ID 5 gilt bisher nur für die Runtime in `pf/`.

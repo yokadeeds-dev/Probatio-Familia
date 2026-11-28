@@ -1,6 +1,6 @@
 # system/dispatcher.md — VFP-Dispatcher
 
-**Version:** PF v1.0.1
+**Version:** PF v1.1.0
 Der VFP-Dispatcher ist die **Eingangsstufe** von PF — realisiert durch **PS als Entry-Instanz** (PS 4.0.1), die das **VFP (Vorfilter-Protokoll)** ausführt. Er kommt **immer zuerst** — außer bei explizitem Direktmodus. Die Modulwahl ist der **V0-Zuständigkeits-Check** des VFP; die Modus-/Achsenwahl der **V4-Schritt**.
 
 ---

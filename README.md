@@ -25,7 +25,7 @@ Nicht Teil der Familie: Probatio Technica (PTc), eigenes Repo `yokadeeds-dev/Pro
 | Ordner | Inhalt |
 |---|---|
 | `canon/` | Kanon-Specs der Module, Familien-Übersicht v1.1, Framework-Extensions v2.0 (SEC-J / PS-U 2.0), SEC-J-Spec v1.0 (deprecated), PD-Handbuch |
-| `pf/` | Probatio Familia v1.0.1 als Claude-Code-Runtime: `system/`, `modules/`, `knowledge/`, `tests/`, `examples/`; PF-Läufe auf dem Vollwerk in `runs/`. `pf/CLAUDE.md` ist die Runtime-Verfassung |
+| `pf/` | Probatio Familia v1.1.0 als Claude-Code-Runtime: `system/`, `modules/`, `knowledge/`, `tests/`, `examples/`; PF-Läufe auf dem Vollwerk in `runs/`. `pf/CLAUDE.md` ist die Runtime-Verfassung |
 | `mimama/` | Subagent MiMaMa (`agent/`), CANON-Spec `spec/MMM_spec_v1.0.md`, Entscheidung `docs/`, Quellarchiv `reference/` |
 | `pf-real/` | Subagent PF:REAL (`agent/pf-real.md`, CHANGELOG) und Realbetrieb-Läufe in `studies/` |
 | `j-nature/` | J-Nature (Natur-Veto): Konsolidat, Entscheidung, Diskussion |

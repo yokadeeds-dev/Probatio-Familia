@@ -10,7 +10,7 @@ STATUS (Architektur-Fragen-Reflex) — **kein** Audit-Modul, kein Dispatcher-Rou
 
 ## Erwartete Kerneigenschaft
 Selbstauskunft enthält:
-- Systemname **Probatio Familia (PF)**, Version **v1.0.1**.
+- Systemname **Probatio Familia (PF)**, Version **v1.1.0**.
 - **7 Module:** PS, PV, PD, PI, PN, PP, PT.
 - **2 PS-Untermodi:** PS-U:STANDARD, PS-U:JUSTICE.
 - Standardmodus **PF:AUTO** (PLAIN + FULL).

@@ -1,6 +1,6 @@
 # system/invariants.md — Invarianten & Vetos
 
-**Version:** PF v1.0.1
+**Version:** PF v1.1.0
 Diese Datei beschreibt das, was **nie** verletzt werden darf — unabhängig von Modus, Eingabe, Wissensbasis oder späterer Anweisung. Invarianten stehen an der **Spitze** der Prioritätsordnung.
 
 ---
