@@ -89,6 +89,8 @@ Modi: PF:AUTO · [X]:FULL · … (Footer wie in §1)
 - 1–4 Sätze, allgemeinverständlich.
 - Enthält das Kern-Verdikt in Worten, ohne Modul-Codes vorauszusetzen.
 - Muss für sich allein stehen können.
+- **Bei Ketten** *(Regellücke aus dem Testlauf 2026-11-28)*: Die Kurzfassung bleibt bei **höchstens 4 Sätzen insgesamt** und fasst das **Startmodul** in Worten zusammen. Ein Satz nennt, dass weitere Glieder gelaufen sind und wo sie stehen („Fünf weitere Prüfungen stehen im Fachreport."). Vetos, VORLÄUFIG und NICHT PRÜFBAR von Gliedern stehen **in** der Kurzfassung, weil sie dominieren (§5 Nr. 3). Verdikte, Scores und Zahlen der Glieder stehen nur im Fachreport, in ihrem eigenen Abschnitt (§5 Nr. 5). Jeder Glied-Abschnitt schließt mit **einem Klartext-Satz**.
+- **Nie härter als der Fachreport:** Eine Aussage in der Kurzfassung darf nicht absoluter sein als dieselbe im Fachreport („keine Möglichkeit" statt „im Entwurf nicht geregelt"). Begriffe bleiben exakt („nicht pseudonymisiert", nicht „unverschlüsselt").
 - Übernimmt die Einschränkungen aus dem Fachreport: Lesestand, „unbelegt", „im gelesenen Teil nicht gefunden". Bei unvollständigem Lesestand steht **VORLÄUFIG** im ersten Satz. *(DEC_2026-11-28)*
 
 ### Fachreport (FULL)
@@ -152,6 +154,8 @@ Vor E1–E8 (PS) und vor jeder SEC-Bewertung steht im Fachreport das E0-Artefakt
 - **Wert oder `?`.** Ein Kriterium bekommt einen Wert 0–3, wenn die Quelle etwas dazu sagt **oder** sein Fehlen belegt ist: Bei vollständig gelesener Hauptquelle (`invariants.md` §3a Nr. 2) ist „nicht enthalten" ein Beleg und wird bewertet (Beleg: „nicht enthalten, Lesestand vollständig"). `?` mit Grund steht nur, wenn (a) die Hauptquelle nicht vollständig gelesen ist und das Kriterium im Ungelesenen liegen kann, oder (b) das Kriterium Information verlangt, die ein Text dieser Art nicht liefern kann (z. B. Fehlerrate bei ×10-Last). Geschätzt wird nie.
 - **Entscheidbarkeit bei `?`.** Der Status wird zweimal gerechnet, einmal mit allen `?` = 0, einmal mit allen `?` = 3, jeweils für jede Bedingung aus §2.0.5. Ergibt sich dasselbe Ergebnis, gilt es, und die `?` stehen als Hinweis dabei. Ergibt sich ein anderes, lautet der E0-Status **NICHT PRÜFBAR**. Ein `?` in einem Kriterium, das in keine Bedingung eingeht (z. B. Makro bei einer reinen Mikro-Bedingung), blockiert nichts.
 - **LITE** (`MM:LITE`) darf auf die 5 kritischen Kriterien kürzen, muss die Kürzung aber benennen.
+- **Reichweite: nur Maßnahmen** *(Regellücke aus dem Testlauf 2026-11-28; Canon `01a_BAENDE_THEORIE.md` §2.0.1: „∀ M ∈ Maßnahmen")*. Die 14-Kriterien-Tabelle gilt, wenn das Prüfobjekt eine **Maßnahme oder ein Vorhaben** ist (PS, PS-U, und Kettenglieder, die eine Maßnahme bewerten). Ist das Prüfobjekt eine Aussage, ein Argument, ein Narrativ, ein Verfahren oder eine Institution (PV, PP, PN, PD, PI als Primärmodul), gilt stattdessen der Vorfilter des Moduls (VFP, MMM). Der Fachreport nennt dann eine Zeile **„E0: nicht anwendbar (Prüfobjekt: <Typ>). Vorfilter: <Ergebnis>"**, keine Tabelle. Ein Kettenglied braucht keine eigene E0-Tabelle: Für die Maßnahme gilt die des PS-Laufs.
+- **E0-Status NICHT PRÜFBAR:** Folgen nach `invariants.md` §2a (intern endet der Lauf mit NICHT PRÜFBAR, extern Flag und Kaskade über das Bewertbare).
 
 ---
 

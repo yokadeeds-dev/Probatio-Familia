@@ -42,6 +42,7 @@ Ein Veto bestimmt das **Verdikt**, nicht in jedem Fall das **Ende des Laufs**. D
 |---|---|---|
 | E0- oder MiMaMa-FAIL | Lauf endet: „ABGELEHNT, keine SEC-Bewertung", mit den durchgefallenen Kriterien | Pflicht-Flag `E0-FAIL` mit Kriterien. Die volle Prüfung läuft, die Bruchstellen werden darin gezielt geprüft. |
 | ❌ oder ⚠️ in kritischer Ebene (PS) | FALSIFIZIERT, Kaskaden-Abbruch | FALSIFIZIERT, die Kaskade läuft **bis E8**. Das Verdikt nennt alle durchgefallenen Ebenen. |
+| E0-Status **NICHT PRÜFBAR** (Entscheidbarkeit nach `output-contract.md` §4a nicht gegeben) | Lauf endet mit Verdikt **NICHT PRÜFBAR**, nicht mit „ABGELEHNT" (das ist FAIL). Der Bericht listet die `?`-Kriterien und was fehlt, um sie aufzulösen (Quelle, Information). Hängen die `?` am Lesestand, trägt es den Zusatz VORLÄUFIG (§3a Nr. 6). | Pflicht-Flag `E0-NICHT-PRÜFBAR` mit den `?`-Kriterien. Die Kaskade läuft über die Ebenen, die das vorliegende Material bewerten lässt, die übrigen stehen mit NICHT PRÜFBAR und Grund da. Lässt sich **keine** Ebene bewerten (z. B. Lesestand 0), endet der Lauf mit NICHT PRÜFBAR (VORLÄUFIG). |
 | Chaining | entfällt nach Abbruch | Chaining-Check läuft normal nach E8 |
 
 - Das Verdikt-Vokabular ändert sich nicht. Extern bleibt ein ❌ oder ⚠️ in einer kritischen Ebene FALSIFIZIERT, aber der Bericht ist vollständig.

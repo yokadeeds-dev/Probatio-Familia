@@ -1,6 +1,6 @@
 # Smoke-Tests — Probatio Familia v1.1.0
 
-Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 17 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
+Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 19 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
 
 **Ein Fall gilt als bestanden, wenn:** korrektes Routing **und** erwartete Kerneigenschaft **und** (falls zutreffend) der erwartete Veto-/PLAIN-/Direct-Hinweis erfüllt sind.
 
@@ -23,6 +23,8 @@ Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` ge
 | 15 | `15_source_selection.md` | Prüfobjekt ohne Quelle / mehrdeutig / nicht greifbar | Dispatcher → **PS** | Primärdokument selbst beschafft, Prämisse offengelegt, mehrdeutig = Rückfrage, nicht auffindbar = VORLÄUFIG |
 | 16 | `16_noncritical_fail.md` | `PS:FULL "Prüfe das Förderprogramm Z …"` | **PS:DIRECT** | ❌ nur in E4, kritische ✅ → TEILBESTANDEN, ❌ sichtbar |
 | 17 | `17_chain_member_sources.md` | Vorhaben mit „alternativlos" (PN-Glied) | Dispatcher → **PS**, Glied PN | Glied beschafft eigene Diskursquellen, mind. 3, sonst NICHT PRÜFBAR mit Suchweg |
+| 18 | `18_e0_scope_unpruefbar.md` | Aussage / Hebel-Kandidat (intern, Quelle fehlt) / Entwurf (extern, Quelle fehlt) | PV bzw. **PS** | E0 nur für Maßnahmen, intern E0 NICHT PRÜFBAR = Verdikt NICHT PRÜFBAR, extern Flag |
+| 19 | `19_chain_short_summary.md` | `PF:AUTO Prüfe das Wohngeld-Plus-Gesetz` | **PS**, Kette | Kurzfassung ≤ 4 Sätze, nur Startmodul, Glied-Abschnitte mit Klartext-Satz |
 
 ---
 

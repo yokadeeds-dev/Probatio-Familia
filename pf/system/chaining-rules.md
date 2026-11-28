@@ -78,7 +78,7 @@ PF-Trace: <Eingang> → VFP-Dispatcher [Maßnahme, Achse 2] → PS-U:STANDARD �
           → Chaining[→PN]: <Framing-Aspekt> → EINSEITIG
 ```
 
-Im Fachreport bekommt jedes verkettete Modul einen **eigenen abgeschlossenen Abschnitt** mit eigenem Verdikt. Keine Vermischung.
+Im Fachreport bekommt jedes verkettete Modul einen **eigenen abgeschlossenen Abschnitt** mit eigenem Verdikt, der mit einem Klartext-Satz schließt. Keine Vermischung. Die Kurzfassung bei Ketten regelt `output-contract.md` §1.
 
 ---
 
