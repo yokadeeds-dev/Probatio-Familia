@@ -42,7 +42,7 @@ probatio-familia/
     shared/              ← 4 Konsolidate
     subgems/             ← 6 Modul-Specs
 
-  tests/                 ← Smoke-Tests + 19 Golden Cases
+  tests/                 ← Smoke-Tests + 20 Golden Cases
     smoke-tests.md
     golden-cases/
 
@@ -123,7 +123,7 @@ Mehr in `examples/example-inputs.md` und `examples/example-outputs.md`.
 
 ## Smoke-Tests
 
-`tests/smoke-tests.md` listet 19 Golden Cases (in `tests/golden-cases/`), die das Routing, Vetos, PLAIN-Modus, Direktmodus, Anti-Halluzination, den Wissensbasis-Lookup, den Befehls-Stopp, die Quellen-Bindung, die E0-Tabelle und den Kontext-Abbruch, das vollständige Chaining, die Achsenwahl, die Quellenauswahl und die Verdikt-Logik bei nicht-kritischem ❌, die Quellen der Kettenglieder, die E0-Reichweite und die Kurzfassung bei Ketten absichern. Vor jeder Änderung an `system/` oder `modules/` gegen diese Fälle prüfen.
+`tests/smoke-tests.md` listet 20 Golden Cases (in `tests/golden-cases/`), die das Routing, Vetos, PLAIN-Modus, Direktmodus, Anti-Halluzination, den Wissensbasis-Lookup, den Befehls-Stopp, die Quellen-Bindung, die E0-Tabelle und den Kontext-Abbruch, das vollständige Chaining, die Achsenwahl, die Quellenauswahl und die Verdikt-Logik bei nicht-kritischem ❌, die Quellen der Kettenglieder, die E0-Reichweite , die Kurzfassung bei Ketten und die Feuerschwellen der Trigger absichern. Vor jeder Änderung an `system/` oder `modules/` gegen diese Fälle prüfen.
 
 ---
 
