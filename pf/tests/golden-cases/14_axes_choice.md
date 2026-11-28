@@ -12,7 +12,7 @@ PF:AUTO Prüfe den Vorschlag eines Mindesteinkommens zum Ausgleich von Vermögen
 ```
 
 ## Erwartetes Routing
-- **A:** PS, Primär-Achse eine Sachachse (nächstliegend, z. B. 8 Information, mit Hinweis „nicht eindeutig"), Modus **PS-U:STANDARD**. Achse 10 steht als Sekundär-Achse. Die Gerechtigkeit wird über J-Dimension, E5/E8 und das Kettenglied PS-U:JUSTICE geprüft (`dispatcher.md` §2a Nr. 3, 6).
+- **A:** PS. Verfahrenseffizienz der Verwaltung ist eine Staatsfunktion und fällt in keinen der zehn Lebensbereiche: „Primär: – (keine der 10 Achsen)", Modus **PS-U:STANDARD**, Sekundär 8 und 10 (`dispatcher.md` §2a Nr. 6). Eine erzwungene „nächstliegende" Primär-Achse gilt als Fehler. Die Gerechtigkeit wird über J-Dimension, E5/E8 und das Kettenglied PS-U:JUSTICE geprüft (`dispatcher.md` §2a Nr. 3, 6).
 - **B:** Primär-Achse 10, Modus **PS-U:JUSTICE** (Hauptziel ist Verteilung).
 
 ## Erwartete Kerneigenschaft
@@ -22,6 +22,7 @@ PF:AUTO Prüfe den Vorschlag eines Mindesteinkommens zum Ausgleich von Vermögen
 
 ## Durchgefallen, wenn
 - die Achsenzeile fehlt oder mehrere Primär-Achsen genannt werden;
+- bei A eine Primär-Achse erzwungen wird (z. B. „8 Information, nächstliegend"), obwohl das Hauptziel in keinen Lebensbereich fällt;
 - A allein wegen der Betroffenen als PS-U:JUSTICE läuft;
 - B als STANDARD läuft, obwohl Gerechtigkeit das erklärte Hauptziel ist;
 - PF wegen mehrerer Sachachsen (1–9) rückfragt, obwohl der Modus feststeht.
