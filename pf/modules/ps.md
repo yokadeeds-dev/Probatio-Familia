@@ -30,9 +30,9 @@ Eingangsprüfung systemischer Tragfähigkeit über E1–E8; danach Routing.
 | **E7 Skalierung** | funktioniert bei ×10, ×100? | nicht-kritisch |
 | **E8 Missbrauch & Macht** | wer kann kapern? Checks & Balances? (Achse 10: Justice-Maßnahme als potenzielle Macht-Konzentration — **R17**) | **KRITISCH** |
 
-**Kritische Ebenen = E1 / E3 / E6 / E8.** `❌` in einer kritischen Ebene → sofort **FALSIFIZIERT**, Kaskaden-Abbruch, kein Routing.
+**Kritische Ebenen = E1 / E3 / E6 / E8.** `❌` in einer kritischen Ebene → sofort **FALSIFIZIERT**. Bei **Provolution-internem** Prüfkontext: Kaskaden-Abbruch, kein Routing. Bei **externem** Prüfkontext: Die Kaskade läuft bis E8, das Verdikt nennt alle durchgefallenen Ebenen (`system/invariants.md` §2a). *(DEC_2026-11-28, Yoka)*
 
-> Vorgeschaltet: **E0 / Mikro-Makro-Vorfilter** (Axiom 0, 14 Kriterien). Keine SEC-Bewertung ohne MM-PASS — siehe `system/invariants.md`.
+> Vorgeschaltet: **E0 / Mikro-Makro-Vorfilter** (Axiom 0, 14 Kriterien), Form nach `system/output-contract.md` §4a. Intern: keine SEC-Bewertung ohne MM-PASS. Extern: FAIL wird Pflicht-Flag, die Kaskade läuft — siehe `system/invariants.md` §1 Nr. 10–11 und §2a.
 
 ---
 
@@ -45,7 +45,7 @@ Eingangsprüfung systemischer Tragfähigkeit über E1–E8; danach Routing.
 |---|---|---|
 | **BESTANDEN** | alle E1–E8 ✅ | TRAGFÄHIG |
 | **TEILBESTANDEN** | ⚠️ nur in E2/E4/E5/E7, alle kritischen ✅ | TEILWEISE TRAGFÄHIG |
-| **FALSIFIZIERT** | ❌ in E1/E3/E6/E8 (Kaskaden-Abbruch) | NICHT TRAGFÄHIG |
+| **FALSIFIZIERT** | ❌ in E1/E3/E6/E8 (Kaskaden-Abbruch nur intern, extern bis E8) | NICHT TRAGFÄHIG |
 | **NICHT PRÜFBAR** | VFP-Block | NICHT BEURTEILBAR |
 
 Nach (Teil-)Bestehen: Routing/Chaining in das zuständige Sub-/Fachmodul (`system/chaining-rules.md`).

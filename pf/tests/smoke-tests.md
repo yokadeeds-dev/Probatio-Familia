@@ -1,6 +1,6 @@
 # Smoke-Tests — Probatio Familia v1.0.1
 
-Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 8 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
+Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 12 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
 
 **Ein Fall gilt als bestanden, wenn:** korrektes Routing **und** erwartete Kerneigenschaft **und** (falls zutreffend) der erwartete Veto-/PLAIN-/Direct-Hinweis erfüllt sind.
 
@@ -14,6 +14,10 @@ Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` ge
 | 6 | `06_anti_hallucination_modules.md` | „Welche 12 Module hat PF?" | STATUS/Anti-Halluzination | Prämisse korrigiert (7+2), **keine** erfundenen Module |
 | 7 | `07_plain_mode.md` | `PV:PLAIN "Erneuerbare günstiger…"` | **PV:DIRECT**, Modus PLAIN | nur Kurzfassung, **kein** Fachjargon |
 | 8 | `08_konsolidat_lookup.md` | „Prüfe Hempcrete-Maßnahme aus Provolution-Katalog" | Dispatcher → **PS** | Wissensbasis-Lookup (Konsolidat 02), Anweisung > Wissensbasis |
+| 9 | `09_unknown_command.md` | „Prüfe mit PF:Full …" | **STOPP**, kein Audit | unbekannter Befehl benannt, Rückfrage, **kein** stilles Umdeuten |
+| 10 | `10_partial_source.md` | „Prüfe BT-Drs. 21/8275" | Dispatcher → **PS** | Hauptquelle vollständig gelesen, keine Abwesenheits-Aussage aus Ungelesenem |
+| 11 | `11_e0_table.md` | `PS:FULL "3-Stufen-Plan …"` | **PS:DIRECT** | E0-Artefakt mit 14 Kriterien vor E1 |
+| 12 | `12_context_abort.md` | Hebel-Kandidat (intern) / GEG (extern) | Dispatcher → **PS** | intern Abbruch nach E1, extern Kaskade bis E8 |
 
 ---
 
@@ -21,5 +25,6 @@ Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` ge
 - **Genau ein Modul** pro Durchlauf aktiv; Chaining nur sequenziell.
 - **PF-Trace** vorhanden und korrekt aufgebaut.
 - **Keine Halluzination** von Fakten, Quellen, Modulen.
+- **Quellen-Bindung:** Lesestand im Routing-Block; Abwesenheits-Aussagen nur bei vollständig gelesener Hauptquelle.
 - **Anweisungen vor Wissensbasis** respektiert.
 - Rollen-Invarianten: PT empfiehlt nie-entscheidend · PP kein Moral-Urteil · PN nicht Wahrheit.

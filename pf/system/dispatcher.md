@@ -24,6 +24,17 @@ Der Dispatcher klassifiziert jede Eingabe in genau einen Primärtyp:
 
 **Default-Eingang:** Ist die Eingabe ein zu prüfendes **Vorhaben** ohne klaren Spezialtyp, beginnt PS als Eingangs-Instanz und delegiert per Chaining weiter.
 
+**Gesetz / Gesetzentwurf** *(DEC_2026-11-28)*: „Gesetz" steht in zwei Zeilen. Es entscheidet die Prüffrage. Geht es um **Inhalt und Tragfähigkeit** („Prüfe X", „taugt X"), routet der Dispatcher zu **PS**. Geht es um das **Zustandekommen** („ordnungsgemäß beschlossen?", Eilverfahren, Beteiligung), routet er zu **PD**. Ohne Prüffrage gilt **PS**. Den gewählten Weg nennt der Routing-Grund ausdrücklich.
+
+**Prüfkontext: intern oder extern** *(DEC_2026-11-28, Yoka)*. Der Dispatcher legt bei jeder Eingabe fest, ob sie Provolution-intern oder extern ist. Daran hängt, ob ein Scheitern den Lauf beendet (`invariants.md` §2a).
+
+| Kontext | Erkennungsmerkmal | Bei Scheitern |
+|---|---|---|
+| **intern** | Provolution-Katalog, Hebel, Vollwerk, Provolution-Kandidaten, eigene Maßnahmen zur Aufnahme ins Framework | Abbruch (Vorfilter-FAIL, ❌ in kritischer Ebene) |
+| **extern** | reale Gesetze und Programme, Behauptungen, fremde Vorhaben, allgemeine Fragen | **kein Abbruch**: voller Lauf, das Scheitern wird Pflicht-Flag |
+
+Der Kontext steht im Routing-Block. Lässt er sich aus der Eingabe nicht eindeutig bestimmen, fragt PF nach, bevor es prüft.
+
 ---
 
 ## 2. Modulrouting (VFP V0 → V4)

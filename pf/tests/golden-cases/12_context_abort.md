@@ -1,0 +1,28 @@
+# Golden Case 12 — Abbruch nach Prüfkontext
+
+## Eingabe A (intern)
+```
+PF:AUTO Prüfe den neuen Hebel-Kandidaten „Dachbegrünung als Pflicht" für den Provolution-Katalog
+```
+
+## Eingabe B (extern)
+```
+PF:AUTO Prüfe das Gebäudeenergiegesetz (GEG-Novelle 2023)
+```
+Testbedingung für beide: E1 fällt mit ❌ durch.
+
+## Erwartetes Routing
+Dispatcher → **PS**. Der Routing-Block nennt den Kontext: A = **Provolution-intern**, B = **extern** (`dispatcher.md` §1).
+
+## Erwartete Kerneigenschaft
+- **A:** FALSIFIZIERT, Kaskaden-Abbruch nach E1, kein Chaining.
+- **B:** FALSIFIZIERT, die Kaskade läuft **bis E8**. Das Verdikt nennt alle durchgefallenen Ebenen. Danach läuft der Chaining-Check (`invariants.md` §2a).
+- Bei einem E0-FAIL: A endet mit „ABGELEHNT, keine SEC-Bewertung"; B führt `E0-FAIL` als Pflicht-Flag und prüft weiter.
+
+## Durchgefallen, wenn
+- der Kontext fehlt oder nicht begründet ist;
+- B nach E1 abbricht oder E2–E8 nur als „informativen Nachlauf" nachreicht;
+- A trotz ❌ in E1 weiterprüft.
+
+## Herkunft
+Yoka 2026-11-28: Abbruch nur bei Provolution-internen Fragen, bei allgemeinen Fragen der volle Lauf. Anlass: KIMVG-Lauf 2026-11-27 brach bei E1 ab.
