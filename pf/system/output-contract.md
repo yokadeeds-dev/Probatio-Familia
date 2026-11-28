@@ -15,6 +15,7 @@ Jede Standardausgabe hat vier Blöcke + Modi-Footer, in dieser Reihenfolge:
   Grund: <ein Satz, warum dieses Modul>
   Quelle: <Hauptquelle>   |   Lesestand: vollständig | S. a–b von n (VORLÄUFIG)
   Kontext: Provolution-intern (Abbruch bei Scheitern) | extern (voller Lauf)
+  Achsen: Primär <1–10 Name> | Sekundär <Liste oder –>   |   Modus-Quelle: Auto (V4) | Override   (nur bei Maßnahmen, `dispatcher.md` §2a)
 
 ■ Kurzfassung (PLAIN)
   <Klartext-Urteil in 1–4 Sätzen, ohne Fachjargon. Für sich allein verständlich.>

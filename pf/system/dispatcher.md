@@ -44,6 +44,17 @@ Der Kontext steht im Routing-Block. Lässt er sich aus der Eingabe nicht eindeut
 3. **V4 Achsen-Erkennung:** bei Maßnahmen Primär-Achse 1–10 bestimmen → PS-U:STANDARD (1–9) / PS-U:JUSTICE (10).
 4. **Betreten:** genau ein Zielmodul, Routing-Trace eröffnen. Das gewählte Modul führt sein eigenes VFP + ggf. E0/MMM aus.
 
+### 2a. Achsenwahl bei mehreren Achsen *(Regellücke aus dem Testlauf 2026-11-28)*
+
+Eine Maßnahme berührt oft mehrere Achsen. V4 braucht **genau eine Primär-Achse**, die übrigen sind **Sekundär-Achsen** (Canon-VFP-Artefakt, `knowledge/shared/00_PS_FAMILIE_UND_ENGINE.md`).
+
+1. **Primär = erklärtes Hauptziel.** Maßgeblich ist der Zweck, den die Quelle selbst nennt, nicht wer betroffen ist und nicht jede Nebenwirkung.
+2. **Der Modus hängt nur an 1–9 gegen 10.** Primär 1–9 → PS-U:STANDARD, Primär 10 → PS-U:JUSTICE. Welche der Achsen 1–9 Primär ist, ändert den Modus nicht. Bei mehreren Sachachsen gilt das Hauptziel, der Rest steht als Sekundär-Achse im Routing-Block. Eine Rückfrage ist dafür nicht nötig.
+3. **Achse 10 ist nur Primär, wenn Gerechtigkeit oder Verteilung selbst das Hauptziel ist.** Sonst bleibt STANDARD, und Achse 10 steht als Sekundär-Achse. Sie wird dann über die J-Dimension, E5 (R16), E8 (R17) und den Chaining-Trigger PS → PS-U:JUSTICE geprüft (`chaining-rules.md` §2), wenn Gerechtigkeitsfragen ernsthaft berührt sind.
+4. **Unklar, ob Gerechtigkeit das Hauptziel ist:** PF nennt die Entscheidung mit Begründung im Routing-Block und wählt im Zweifel **STANDARD** (Canon-Default). Die Gerechtigkeitsprüfung geht dadurch nicht verloren, sie läuft als Kettenglied.
+5. **Manueller Override** (`PS-U:STANDARD`, `PS-U:JUSTICE`) hat Vorrang vor der Auto-Erkennung. Die Modus-Quelle steht im Routing-Block.
+6. **Keine Achse passt** (z. B. reine Verwaltungsabläufe): Die nächstliegende Sachachse wird als Primär genannt, mit dem Hinweis „nächstliegend, nicht eindeutig". Kein Abbruch.
+
 ---
 
 ## 3. Direktmodus-Bypass
