@@ -120,7 +120,8 @@ Vor E1–E8 (PS) und vor jeder SEC-Bewertung steht im Fachreport das E0-Artefakt
 
 - **Ohne Tabelle kein PASS.** Ein Satz wie „Prüfobjekt klar abgegrenzt" ist kein E0.
 - **Bei FAIL** nennt der Bericht die Kriterien, die durchfallen. **Intern** endet der Lauf hier (keine SEC-Bewertung, keine E1–E8-Kaskade). **Extern** wird `E0-FAIL` Pflicht-Flag und die Prüfung läuft vollständig weiter (`invariants.md` §2a).
-- Ein Kriterium, das sich aus der Quelle nicht belegen lässt, bekommt keinen geschätzten Wert, sondern `?` mit Grund. Hängt PASS oder FAIL an einem `?`, lautet der E0-Status **NICHT PRÜFBAR**.
+- **Wert oder `?`.** Ein Kriterium bekommt einen Wert 0–3, wenn die Quelle etwas dazu sagt **oder** sein Fehlen belegt ist: Bei vollständig gelesener Hauptquelle (`invariants.md` §3a Nr. 2) ist „nicht enthalten" ein Beleg und wird bewertet (Beleg: „nicht enthalten, Lesestand vollständig"). `?` mit Grund steht nur, wenn (a) die Hauptquelle nicht vollständig gelesen ist und das Kriterium im Ungelesenen liegen kann, oder (b) das Kriterium Information verlangt, die ein Text dieser Art nicht liefern kann (z. B. Fehlerrate bei ×10-Last). Geschätzt wird nie.
+- **Entscheidbarkeit bei `?`.** Der Status wird zweimal gerechnet, einmal mit allen `?` = 0, einmal mit allen `?` = 3, jeweils für jede Bedingung aus §2.0.5. Ergibt sich dasselbe Ergebnis, gilt es, und die `?` stehen als Hinweis dabei. Ergibt sich ein anderes, lautet der E0-Status **NICHT PRÜFBAR**. Ein `?` in einem Kriterium, das in keine Bedingung eingeht (z. B. Makro bei einer reinen Mikro-Bedingung), blockiert nichts.
 - **LITE** (`MM:LITE`) darf auf die 5 kritischen Kriterien kürzen, muss die Kürzung aber benennen.
 
 ---
