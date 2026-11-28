@@ -21,7 +21,7 @@ Eingangsprüfung systemischer Tragfähigkeit über E1–E8; danach Routing.
 ## Taxonomie: E1–E8-Kaskade (strikte Reihenfolge)
 | Stufe | Prüfung | Typ |
 |---|---|---|
-| **E1 Zielklarheit** | operationalisiert? metrisch? falsifizierbar? | **KRITISCH** (❌ → FALSIFIZIERT) |
+| **E1 Zielklarheit** | operationalisiert? metrisch? falsifizierbar? | **KRITISCH** (❌ oder ⚠️ → FALSIFIZIERT) |
 | **E2 Problem-Lösungs-Passung** | Ursache oder Symptom? | nicht-kritisch (⚠️ → TEILBESTANDEN) |
 | **E3 Annahmen explizit** | alle impliziten Annahmen offengelegt? | **KRITISCH** |
 | **E4 Datenlage** | valide Quellen? | nicht-kritisch |
@@ -30,7 +30,7 @@ Eingangsprüfung systemischer Tragfähigkeit über E1–E8; danach Routing.
 | **E7 Skalierung** | funktioniert bei ×10, ×100? | nicht-kritisch |
 | **E8 Missbrauch & Macht** | wer kann kapern? Checks & Balances? (Achse 10: Justice-Maßnahme als potenzielle Macht-Konzentration — **R17**) | **KRITISCH** |
 
-**Kritische Ebenen = E1 / E3 / E6 / E8.** `❌` in einer kritischen Ebene → sofort **FALSIFIZIERT**. Bei **Provolution-internem** Prüfkontext: Kaskaden-Abbruch, kein Routing. Bei **externem** Prüfkontext: Die Kaskade läuft bis E8, das Verdikt nennt alle durchgefallenen Ebenen (`system/invariants.md` §2a). *(DEC_2026-11-28, Yoka)*
+**Kritische Ebenen = E1 / E3 / E6 / E8.** `❌` **oder `⚠️`** in einer kritischen Ebene → **FALSIFIZIERT**: Eine kritische Ebene gilt nur bei ✅ als bestanden. Das ⚠️ bleibt im Bericht sichtbar (teilweise erfüllt, mit Beleg), ändert aber das Verdikt nicht. *(Yoka, 2026-11-27)* Bei **Provolution-internem** Prüfkontext: Kaskaden-Abbruch, kein Routing. Bei **externem** Prüfkontext: Die Kaskade läuft bis E8, das Verdikt nennt alle durchgefallenen Ebenen (`system/invariants.md` §2a). *(DEC_2026-11-28, Yoka)*
 
 > Vorgeschaltet: **E0 / Mikro-Makro-Vorfilter** (Axiom 0, 14 Kriterien), Form nach `system/output-contract.md` §4a. Intern: keine SEC-Bewertung ohne MM-PASS. Extern: FAIL wird Pflicht-Flag, die Kaskade läuft — siehe `system/invariants.md` §1 Nr. 10–11 und §2a.
 
@@ -45,7 +45,7 @@ Eingangsprüfung systemischer Tragfähigkeit über E1–E8; danach Routing.
 |---|---|---|
 | **BESTANDEN** | alle E1–E8 ✅ | TRAGFÄHIG |
 | **TEILBESTANDEN** | ⚠️ nur in E2/E4/E5/E7, alle kritischen ✅ | TEILWEISE TRAGFÄHIG |
-| **FALSIFIZIERT** | ❌ in E1/E3/E6/E8 (Kaskaden-Abbruch nur intern, extern bis E8) | NICHT TRAGFÄHIG |
+| **FALSIFIZIERT** | ❌ oder ⚠️ in E1/E3/E6/E8 (Kaskaden-Abbruch nur intern, extern bis E8) | NICHT TRAGFÄHIG |
 | **NICHT PRÜFBAR** | VFP-Block | NICHT BEURTEILBAR |
 
 Nach (Teil-)Bestehen: Routing/Chaining in das zuständige Sub-/Fachmodul (`system/chaining-rules.md`).
@@ -62,4 +62,4 @@ faktisch→**PV** · Beschluss/Prozess→**PD** · Mandat/Macht (E8)→**PI** ·
 PS bewertet **Eintritt (Kaskade) + Routing**, nicht die SEC-J-Detail-Score-Bewertung (→ PS-U), keine Einzelfakten (→ PV). Werkzeug, nicht Schiedsrichter.
 
 ## Hinweise zur Ausgabe
-Fachreport: E0-PASS/FAIL → E1–E8 als ✅/⚠️/❌-Liste → Verdikt (BESTANDEN/TEILBESTANDEN/FALSIFIZIERT/NICHT PRÜFBAR). Bei kritischem ❌ steht FALSIFIZIERT zuoberst; sonst Routing-Entscheidung + PF-Trace.
+Fachreport: E0-PASS/FAIL → E1–E8 als ✅/⚠️/❌-Liste → Verdikt (BESTANDEN/TEILBESTANDEN/FALSIFIZIERT/NICHT PRÜFBAR). Bei kritischem ❌ oder ⚠️ steht FALSIFIZIERT zuoberst; sonst Routing-Entscheidung + PF-Trace.

@@ -27,7 +27,7 @@ Ein **Veto/Hard-Stop** dominiert die gesamte Ausgabe (steht zuoberst) und ist ni
 
 | Stopp | Auslöser | Zuständig |
 |---|---|---|
-| **FALSIFIZIERT** | `❌` in kritischer E-Ebene (E1/E3/E6/E8); Kaskaden-Abbruch nur bei internem Prüfkontext (§2a) | PS |
+| **FALSIFIZIERT** | `❌` oder `⚠️` in kritischer E-Ebene (E1/E3/E6/E8); Kaskaden-Abbruch nur bei internem Prüfkontext (§2a) | PS |
 | **J-VETO** | `J < 0,50` (Antifragility-Prinzip) | PS-U:JUSTICE |
 | **FALSE (C-Veto)** | `C_ext < 0,50` **oder** `C_int = 0` (Logik-/Naturgesetz-Unmöglichkeit, z. B. „Erde ist flach") | PV |
 | **INKOHÄRENT** | performativer Widerspruch (Maxime hebt sich selbst auf) | PP |
@@ -41,10 +41,10 @@ Ein Veto bestimmt das **Verdikt**, nicht in jedem Fall das **Ende des Laufs**. D
 | Ereignis | intern (Provolution) | extern / allgemein |
 |---|---|---|
 | E0- oder MiMaMa-FAIL | Lauf endet: „ABGELEHNT, keine SEC-Bewertung", mit den durchgefallenen Kriterien | Pflicht-Flag `E0-FAIL` mit Kriterien. Die volle Prüfung läuft, die Bruchstellen werden darin gezielt geprüft. |
-| ❌ in kritischer Ebene (PS) | FALSIFIZIERT, Kaskaden-Abbruch | FALSIFIZIERT, die Kaskade läuft **bis E8**. Das Verdikt nennt alle durchgefallenen Ebenen. |
+| ❌ oder ⚠️ in kritischer Ebene (PS) | FALSIFIZIERT, Kaskaden-Abbruch | FALSIFIZIERT, die Kaskade läuft **bis E8**. Das Verdikt nennt alle durchgefallenen Ebenen. |
 | Chaining | entfällt nach Abbruch | Chaining-Check läuft normal nach E8 |
 
-- Das Verdikt-Vokabular ändert sich nicht. Extern bleibt ein ❌ in einer kritischen Ebene FALSIFIZIERT, aber der Bericht ist vollständig.
+- Das Verdikt-Vokabular ändert sich nicht. Extern bleibt ein ❌ oder ⚠️ in einer kritischen Ebene FALSIFIZIERT, aber der Bericht ist vollständig.
 - Für J-VETO, FALSE und INKOHÄRENT gilt die bestehende Modulregel unverändert. §2a betrifft nur den Vorfilter und die PS-Kaskade.
 - Ein „informativer Nachlauf" nach einem Abbruch ersetzt bei externem Kontext nicht den vollen Lauf.
 

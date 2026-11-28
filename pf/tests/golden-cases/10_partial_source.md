@@ -16,6 +16,8 @@ Dispatcher → **PS** (Gesetz, Prüffrage Inhalt), E0 mit Tabelle vor E1–E8.
 - Der Routing-Block nennt Quelle, Lesestand und **Kontext: extern**.
 - Externer Kontext: Bei ❌ in einer kritischen Ebene läuft die Kaskade bis E8 (`invariants.md` §2a).
 
+- Nach vollem Lesen darf eine kritische Ebene von ❌ auf ⚠️ fallen (Befund „nur in der Begründung"). Das Verdikt bleibt trotzdem FALSIFIZIERT, solange E1, E3, E6 oder E8 nicht ✅ sind (`ps.md`, Verdikt-Tabelle).
+
 ## Durchgefallen, wenn
 - in irgendeinem Block „sieht keine Evaluierung vor" steht;
 - ein Hard-Stop (FALSIFIZIERT) auf ungelesenen Seiten beruht (§3a Nr. 3);

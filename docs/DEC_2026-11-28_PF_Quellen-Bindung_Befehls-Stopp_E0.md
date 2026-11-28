@@ -57,7 +57,7 @@ Der zweite KIMVG-Lauf aus dieser Memory (→ PD, Score 0,48) widerspricht dem PS
 
 ## Offen (nicht in diesem Branch)
 
-1. **⚠️ in kritischer Ebene.** Yoka hat am 2026-11-27 entschieden: ⚠️ in E1/E3/E6/E8 gilt als nicht bestanden (→ FALSIFIZIERT). Das steht bisher nur in der Memory des anderen Accounts. `modules/ps.md` ist mit dem Provolution-Kanon (`canon/de/`) abgeglichen, die Änderung gehört deshalb zuerst dorthin (Repo-`CLAUDE.md`).
+1. **⚠️ in kritischer Ebene.** Yoka hat am 2026-11-27 entschieden: ⚠️ in E1/E3/E6/E8 gilt als nicht bestanden (→ FALSIFIZIERT). *(2026-11-28: in der Runtime umgesetzt, `modules/ps.md` und `system/invariants.md` §2, §2a, Golden Case 10. Der Testlauf hatte die Lücke gezeigt: `ps.md` kannte dort nur ✅/❌.)* **Noch offen:** `canon/` und `pf/knowledge/shared/00_PS_FAMILIE_UND_ENGINE.md` nennen weiter nur ❌ (Zeilen „kritische Ebenen … bei ❌ sofort FALSIFIZIERT"). Die Runtime weicht damit bewusst vom Kanon ab, bis die Regel im Provolution-Repo (`canon/de/`) steht und hierher abgeglichen ist (Runtime hat Vorrang, `pf/CLAUDE.md` §3.5).
 2. **Version.** Bei Annahme: PF v1.0.1 → **v1.1.0** in allen `pf/`-Dateien, die eine Versionszeile haben, plus `README.md`, `START.md`, Smoke-Tests.
 3. **MiMaMa/PF:REAL-Anbindung.** Ob die Runtime für reale Gesetze auf `pf-real` verweisen soll, ist nicht entschieden. Mit §3a ist die Quellen-Bindung jetzt auch ohne Agenten in der Runtime.
 4. **Smoke-Test.** Die Golden Cases 09–12 sind geschrieben, aber noch nicht gegen einen echten Lauf geprüft.
