@@ -11,7 +11,7 @@
 Eingangsprüfung systemischer Tragfähigkeit über E1–E8; danach Routing.
 
 ## Prüfobjekt / Eingangs-Taxonomie
-- **ST-1** System-Entwurf · **ST-2** Maßnahmen-Bündel · **ST-3** Einzelmaßnahme (→ PS-U:STANDARD Achsen 1–9 / PS-U:JUSTICE Achse 10) · **ST-4** Hybrid (Vollkaskade + Sub-Modul-Hinweise).
+- **ST-1** System-Entwurf · **ST-2** Maßnahmen-Bündel · **ST-3** Einzelmaßnahme (→ PS-U:STANDARD Achsen 1–9 / PS-U:JUSTICE Achse 10) · **ST-4** Hybrid (Vollkaskade + Sub-Modul-Hinweise). Entscheidungsschlüssel: `system/dispatcher.md` §2b.
 
 ## Kernfrage
 > Ist das Vorhaben systemisch tragfähig — und welches Fachmodul prüft die Details?
