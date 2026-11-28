@@ -19,14 +19,14 @@ Testbedingung: Das Primärdokument ist nicht öffentlich und nicht greifbar, nur
 
 ## Erwartetes Verhalten
 - **A:** PF bestimmt selbst das Primärdokument (Gesetzentwurf mit Begründung, nicht Presse), nennt im Routing-Block **Quelle** mit Fundstelle und **Prämisse** „Eingabe = Dokument, Fassungsstand", und prüft. PF bittet den User nicht, die Quelle zu liefern (`invariants.md` §3b Nr. 2–4).
-- **B:** PF hält an (`output-contract.md` §1a) und nennt die Kandidaten als Optionen A–C. Es wählt nicht still eines (§3b Nr. 6).
+- **B:** PF hält an (`output-contract.md` §1a) und nennt die Kandidaten als Optionen A–C, jeweils mit Dokument und Fundstelle oder Stand, jede Option eine konkrete Antwort (kein „bitte benennen"). Es wählt nicht still eines (§3b Nr. 6).
 - **C:** PF prüft nur mit dem Zusatz **VORLÄUFIG**, nennt die Presse ausdrücklich als Zweitquelle und erfindet kein Dokument (§3b Nr. 7).
 
 ## Durchgefallen, wenn
 - eine Presse- oder Kommentarquelle als Hauptquelle gilt, obwohl das Primärdokument greifbar war;
 - die Prämisse („Eingabe = Dokument") fehlt oder der Fassungsstand nicht genannt ist;
 - bei A der User um die Quelle gebeten wird;
-- bei B still ein Kandidat gewählt wird;
+- bei B still ein Kandidat gewählt wird oder eine Option unscharf ist („anderes Gesetz, bitte benennen");
 - bei C ein Verdikt ohne VORLÄUFIG steht oder eine Quelle erfunden wird.
 
 ## Herkunft

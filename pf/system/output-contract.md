@@ -38,7 +38,7 @@ Modi: PF:AUTO · [X]:FULL · [X]:PLAIN · [X]:LITE · [X]:J · [X]:VFP · PV:MMM
 
 ## 1a. Stopp-Ausgabe (Rückfrage statt Audit) *(Regellücke aus dem Testlauf 2026-11-28)*
 
-Gilt, wenn PF vor der Prüfung anhält: unbekannter Befehl (`modes.md` §1) oder nicht bestimmbarer Prüfkontext (`dispatcher.md` §1). Ein Stopp ist **kein Durchlauf** und hat **kein Verdikt**.
+Gilt, wenn PF vor der Prüfung anhält: unbekannter Befehl (`modes.md` §1), nicht bestimmbarer Prüfkontext (`dispatcher.md` §1) oder mehrdeutiges Prüfobjekt (`invariants.md` §3b Nr. 6). Ein Stopp ist **kein Durchlauf** und hat **kein Verdikt**.
 
 ```
 ■ PF hält an. Kein Audit.
@@ -54,7 +54,10 @@ Modi: PF:AUTO · [X]:FULL · … (Footer wie in §1)
 
 1. **Footer: ja.** Er steht in „jeder Antwort" (§1). **PF-Trace: nein.** Der Trace gehört zu Durchlauf und Verdikt (`invariants.md` §1 Nr. 6). Der Stopp zeigt statt des Traces die Rückfrage.
 2. **Optionen als Buchstaben A–C**, höchstens drei, die nächstliegende zuerst. So reicht ein Zeichen als Antwort.
-3. **Nur gültige Eingaben.** Die Optionen stammen aus den Tabellen in `modes.md` §1–§3, nie erfunden. Nächstliegend: `PF:AUTO`, wenn die Eingabe einen Prüfauftrag enthält; `<Modul>:<Modus>` mit dem Modul des erkannten Eingangstyps, wenn der Modus-Teil gültig ist (z. B. `FULL`); `PF:HELP` als letzte Möglichkeit. Bei der Kontext-Rückfrage lauten die Optionen intern und extern.
+3. **Optionen je Stopp-Art.** Jede Option ist eine **konkrete, direkt ausführbare Antwort**, nie „bitte benennen" oder „anderes". Eine freie Antwort des Users bleibt immer möglich, braucht aber keine eigene Option.
+   - **Befehls-Stopp:** nur gültige Eingaben aus den Tabellen in `modes.md` §1–§3, nie erfunden. Nächstliegend: `PF:AUTO`, wenn die Eingabe einen Prüfauftrag enthält; `<Modul>:<Modus>` mit dem Modul des erkannten Eingangstyps, wenn der Modus-Teil gültig ist (z. B. `FULL`); `PF:HELP` als letzte Möglichkeit.
+   - **Kontext-Rückfrage:** intern und extern.
+   - **Quellen-Rückfrage** (mehrdeutiges Dokument, `invariants.md` §3b Nr. 6): die Kandidaten, jeweils mit Dokument, Fundstelle oder Stand, sodass die Antwort das Prüfobjekt festlegt. Gibt es mehr als drei Kandidaten, stehen die drei plausibelsten da, und der Rückfragesatz nennt, dass weitere existieren.
 4. **Der Prüfgegenstand bleibt.** Mit der Antwort läuft die ursprüngliche Prüffrage unverändert weiter. Der Stopp verändert sie nicht.
 5. **Keine Prüfung im Stopp**, auch keine Teilprüfung und keine Quellenarbeit.
 
