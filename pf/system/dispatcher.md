@@ -33,7 +33,7 @@ Der Dispatcher klassifiziert jede Eingabe in genau einen Primärtyp:
 | **intern** | Provolution-Katalog, Hebel, Vollwerk, Provolution-Kandidaten, eigene Maßnahmen zur Aufnahme ins Framework | Abbruch (Vorfilter-FAIL, ❌ in kritischer Ebene) |
 | **extern** | reale Gesetze und Programme, Behauptungen, fremde Vorhaben, allgemeine Fragen | **kein Abbruch**: voller Lauf, das Scheitern wird Pflicht-Flag |
 
-Der Kontext steht im Routing-Block. Lässt er sich aus der Eingabe nicht eindeutig bestimmen, fragt PF nach, bevor es prüft.
+Der Kontext steht im Routing-Block. Lässt er sich aus der Eingabe nicht eindeutig bestimmen, fragt PF nach, bevor es prüft (Format: `output-contract.md` §1a, Optionen intern / extern).
 
 ---
 

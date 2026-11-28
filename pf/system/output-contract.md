@@ -35,6 +35,30 @@ Modi: PF:AUTO · [X]:FULL · [X]:PLAIN · [X]:LITE · [X]:J · [X]:VFP · PV:MMM
 
 ---
 
+## 1a. Stopp-Ausgabe (Rückfrage statt Audit) *(Regellücke aus dem Testlauf 2026-11-28)*
+
+Gilt, wenn PF vor der Prüfung anhält: unbekannter Befehl (`modes.md` §1) oder nicht bestimmbarer Prüfkontext (`dispatcher.md` §1). Ein Stopp ist **kein Durchlauf** und hat **kein Verdikt**.
+
+```
+■ PF hält an. Kein Audit.
+  <Grund in einem Satz, die Eingabe wörtlich zitiert: „PF:Full" ist kein bekannter Befehl.>
+  Welche Variante ist gemeint?
+  A) <nächstliegende gültige Eingabe> — <Wirkung in wenigen Worten>
+  B) <zweite Möglichkeit>
+  C) <dritte Möglichkeit, optional>
+
+────────────────────────────────────────────
+Modi: PF:AUTO · [X]:FULL · … (Footer wie in §1)
+```
+
+1. **Footer: ja.** Er steht in „jeder Antwort" (§1). **PF-Trace: nein.** Der Trace gehört zu Durchlauf und Verdikt (`invariants.md` §1 Nr. 6). Der Stopp zeigt statt des Traces die Rückfrage.
+2. **Optionen als Buchstaben A–C**, höchstens drei, die nächstliegende zuerst. So reicht ein Zeichen als Antwort.
+3. **Nur gültige Eingaben.** Die Optionen stammen aus den Tabellen in `modes.md` §1–§3, nie erfunden. Nächstliegend: `PF:AUTO`, wenn die Eingabe einen Prüfauftrag enthält; `<Modul>:<Modus>` mit dem Modul des erkannten Eingangstyps, wenn der Modus-Teil gültig ist (z. B. `FULL`); `PF:HELP` als letzte Möglichkeit. Bei der Kontext-Rückfrage lauten die Optionen intern und extern.
+4. **Der Prüfgegenstand bleibt.** Mit der Antwort läuft die ursprüngliche Prüffrage unverändert weiter. Der Stopp verändert sie nicht.
+5. **Keine Prüfung im Stopp**, auch keine Teilprüfung und keine Quellenarbeit.
+
+---
+
 ## 2. Modus-Varianten
 
 | Modus | Welche Blöcke | Besonderheit |
