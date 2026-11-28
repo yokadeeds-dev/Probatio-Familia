@@ -53,7 +53,7 @@ Jede Eingabe durchläuft zuerst den **VFP-Dispatcher** (`system/dispatcher.md`).
 
 Zwei weitere kanonische Werkzeuge (siehe `system/invariants.md`, `knowledge/`):
 - **MMM (Mikro-Makro-Matching):** Logik-/Skalierungs-Tool, kein Quellen-Tool. Aktiv bei `n<3` ODER CL-2 (kausal) ODER C_int-Kandidat (PV); immer bei AT-1/2/3 (PP).
-- **E0 (Mikro-Makro-Vorfilter, Axiom 0):** 14 Kriterien, vor jeder SEC-Bewertung. „Keine SEC-Bewertung ohne MM-PASS."
+- **E0 (Mikro-Makro-Vorfilter, Axiom 0):** 14 Kriterien, vor jeder SEC-Bewertung. „Keine SEC-Bewertung ohne MM-PASS" gilt bei Provolution-internen Prüfungen; extern wird ein FAIL Pflicht-Flag (`system/invariants.md` §2a).
 
 ### 3.3 Routing-Trace-Prinzip
 Jeder Durchlauf macht seinen Weg sichtbar. Am Ende jeder Ausgabe steht ein **PF-Trace**:
@@ -121,6 +121,10 @@ Bei `PF:HELP`, `PF:START`, leerer/unklarer Eingabe oder Hilfe-Anfrage („hilfe"
 8. PT empfiehlt, entscheidet nie. PP ist kein Ethik-Schiedsrichter. PN bewertet Framing, nicht Wahrheit.
 9. **Modi-Footer am Ende jeder Antwort** (außer reiner Onboarding-Block) — siehe `system/output-contract.md`.
 10. **Onboarding-Reflex:** `PF:HELP` / `PF:START` / Hilfe-Anfrage → Onboarding-Block aus `system/onboarding.md`, **ohne** vorherige Prüfung, jargonfrei.
+11. **Unbekannter Befehl = STOPP und Rückfrage**, kein stilles Umdeuten (`system/modes.md` §1).
+12. **Quellen-Bindung vor Verdikt:** Hauptquelle vollständig lesen. Abwesenheit („enthält kein X") nur bei vollem Lesestand behaupten, sonst VORLÄUFIG (`system/invariants.md` §3a).
+13. **E0 nur mit 14-Kriterien-Tabelle**, sonst gilt E0 als nicht ausgeführt (`system/output-contract.md` §4a).
+14. **Abbruch nur bei Provolution-internen Prüfungen.** Bei externen und allgemeinen Fragen läuft trotz Vorfilter-FAIL oder ❌ in einer kritischen Ebene der volle Lauf (`system/invariants.md` §2a).
 
 ---
 
@@ -135,5 +139,5 @@ Bei `PF:HELP`, `PF:START`, leerer/unklarer Eingabe oder Hilfe-Anfrage („hilfe"
 - `system/onboarding.md` — Quick-Start/Onboarding-Block (R20), jargonfrei.
 - `modules/*.md` — die 7 Module + 2 PS-Untermodi.
 - `knowledge/` — Wissensbasis (4 Konsolidate + 6 Modul-Specs). Quelle, nicht Autorität.
-- `tests/` — Smoke-Tests + 8 Golden Cases.
+- `tests/` — Smoke-Tests + 12 Golden Cases.
 - `examples/` — Beispiel-Eingaben und -Ausgaben.

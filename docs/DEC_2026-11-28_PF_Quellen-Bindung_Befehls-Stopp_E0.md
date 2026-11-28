@@ -1,0 +1,69 @@
+# DEC_2026-11-28: PF-Runtime — Befehls-Stopp, Quellen-Bindung, E0-Artefakt, Gesetz-Routing, Abbruch nach Prüfkontext
+
+**Status:** 🟡 PROPOSED (Branch `pf/quellen-bindung-befehls-stopp`, nicht gemergt). ID 5 von Yoka am 2026-11-28 entschieden.
+**Erstellt:** 2026-11-28, Analyse des KIMVG-Laufs vom 2026-11-27
+**Betrifft:** `pf/CLAUDE.md`, `pf/system/{modes,invariants,output-contract,core-runtime,dispatcher}.md`, `pf/modules/ps.md`, `pf/tests/`
+
+---
+
+## Kontext
+
+Eingabe am 2026-11-27: „Prüfe mit PF:Full die KI Asylpläne der Regierung". Der Lauf (Scratch-Ordner, Runtime aus `pf/` gelesen) ergab **PS: FALSIFIZIERT (E1-unklar)**. Nach vollständigem Lesen der Drucksache 21/8275 fielen E1, E3 und E6 von ❌ auf ⚠️. Zwei Tatsachenaussagen waren falsch („sieht keine Evaluierung vor"; Presse-Hinweis auf Fünf-Jahres-Prüfung als „unbelegt").
+
+Belege aus dem Verlauf der Session (Selbstauskunft auf Nachfrage):
+
+| Befund | Beleg |
+|---|---|
+| Drucksache mit `Read pages: "1-12"` gelesen, obwohl 20 Seiten pro Aufruf möglich waren. Keine Werkzeuggrenze, keine Kürzung. | Read-Ergebnis „12 page(s)", keine Kürzungsmeldung |
+| Lesestand „bis S. 12" stand viermal im Verlauf, mit der Bedingung, unter der E1 kippt. Gelesen wurde erst nach „Erneute Prüfung". | Erstlauf, Folgeläufe, Antwort auf „warum abgebrochen?" |
+| `PF:Full` als PF:AUTO ausgelegt; die Bedeutung („PS-Eingang mit Chaining") stand vor dem Lesen von `ps.md` fest. | erste Ausgabezeile; Grep `PF:Full` im Repo ohne Treffer |
+| E0 als PASS gemeldet, ohne ein einziges der 14 Kriterien zu bewerten. | Erstlauf „E0 … PASS. Das Prüfobjekt ist klar abgegrenzt" |
+| `mimama` und `pf-real` waren verfügbar, wurden nicht aufgerufen. Die Runtime verweist nicht auf sie. | Agent-Liste der Session |
+
+## Root-Cause
+
+Der Lauf war **regelkonform und trotzdem falsch**. Die Runtime ließ jeden der Fehler zu:
+
+1. **Weiterlaufen statt anhalten.** `modes.md`: „Ohne expliziten Befehl gilt immer PF:AUTO." `invariants.md` §4: nicht existierendes Modul → „korrigiert PF und routet". Für einen **falschen** Befehl gab es keine Regel, die Analogie führte zum stillen Umdeuten.
+2. **Keine Quellen-Bindung.** `invariants.md` §3 verlangte nur „unbelegt markieren". Genau das geschah. MMM ist ausdrücklich „kein Quellen-Tool". Die C_ext-Schranke aus MiMaMa 1.1 (Schritt 0.5) lag außerhalb der Runtime.
+3. **E0 ohne Form.** `core-runtime.md` §3.3 definiert 14 Kriterien, der Ausgabevertrag verlangte sie aber nirgends. `modules/ps.md` Z. 35 verweist für E0 auf `invariants.md`, dort stand nichts zu E0.
+4. **Kurzfassung härter als Fachreport.** Der Fachreport sagte „im gelesenen Gesetzestext nicht gefunden", die Kurzfassung „sieht keine Evaluierung vor". Keine Regel verband beide.
+5. **Folgeläufe bestätigen statt prüfen.** Lauf A legte vorab fest „Erstverdikt bleibt bestehen" und arbeitete mit demselben Lesestand.
+6. **Abbruch auch bei externer Frage.** Das KIMVG ist ein reales Gesetz, keine Provolution-interne Maßnahme. Die Kaskade brach trotzdem nach E1 ab. E2–E8 kamen erst als „informativer Nachlauf". Die Unterscheidung „intern bricht ab, extern läuft voll" steckte nur implizit im System: E0-FAIL heißt „ABGELEHNT" auf dem Weg „Aufnahme ins Framework" (`knowledge/shared/01a_BAENDE_THEORIE.md` §2.0.6), während PF:REAL festhält: „MiMaMa ist Vorfilter, kein Verdict … ersetzt ihn nicht" (`pf-real/agent/pf-real.md` Regel 9). In der Runtime stand sie nicht.
+
+Verstärkend: Die Session lief nicht in `pf/`, `pf/CLAUDE.md` und `core-runtime.md` wurden nicht gelesen, `00_PS_FAMILIE_UND_ENGINE.md` nur per Grep-Ausschnitt.
+
+## Entscheidung (vorgeschlagen)
+
+| ID | Änderung | Ort | schließt |
+|---|---|---|---|
+| **1 · Befehls-Stopp** | Unbekannter `PF:`-Befehl oder ungültiges `MODUL:MODUS` → STOPP, nächstliegende gültige Befehle nennen, Rückfrage. Kein stilles Umdeuten, auch nicht mit „Annahme von mir". „Korrigieren und routen" bleibt auf Module beschränkt. | `modes.md` §1, `invariants.md` §1 Nr. 8, `core-runtime.md` §2 Nr. 10, `pf/CLAUDE.md` §6 Nr. 11 | Ursache 1 |
+| **2 · Quellen-Bindung** | Neuer `invariants.md` §3a mit 7 Regeln: Hauptquelle vollständig lesen; Abwesenheit nur bei vollem Lesestand; kein Hard-Stop auf Abwesenheit im Ungelesenen; Hinweis heißt weiterlesen; Benennen ersetzt Lesen nicht; nicht greifbar = Zusatz VORLÄUFIG; Folgeläufe erben kein Verdikt ungeprüft. Routing-Block bekommt die Zeile „Quelle / Lesestand". Kurzfassung übernimmt die Einschränkungen. | `invariants.md` §1 Nr. 9, §3a, §6; `output-contract.md` §1, §3; `core-runtime.md` §2 Nr. 9; `pf/CLAUDE.md` §6 Nr. 12 | Ursachen 2, 4, 5 |
+| **3 · E0-Artefakt** | E0 nur mit sichtbarer 14-Kriterien-Tabelle (Wert 0–3 oder `?` mit Beleg, Durchschnitte, Status). Ohne Tabelle gilt E0 als nicht ausgeführt. Hängt das Ergebnis an einem `?` → NICHT PRÜFBAR. | `output-contract.md` §4a, `invariants.md` §1 Nr. 10, `core-runtime.md` §3.3, `pf/CLAUDE.md` §6 Nr. 13 | Ursache 3 |
+| **4 · Kanon-Ort + Gesetz-Routing** | Siehe unten. | `dispatcher.md` §1 | Routing-Unschärfe |
+| **5 · Abbruch nach Prüfkontext** *(Yoka, 2026-11-28)* | Der Dispatcher bestimmt den Kontext. **Intern** (Katalog, Hebel, Vollwerk, Kandidaten): Vorfilter-FAIL und ❌ in kritischer Ebene beenden den Lauf, wie bisher. **Extern** (reale Gesetze, Behauptungen, fremde Vorhaben, allgemeine Fragen): Das Scheitern wird Pflicht-Flag, die Prüfung läuft voll, die PS-Kaskade bis E8, danach der Chaining-Check. Das Verdikt-Vokabular bleibt. Unklarer Kontext → Rückfrage. | `dispatcher.md` §1, `invariants.md` §1 Nr. 10–11 und §2a, `output-contract.md` §1, §3, §4a, `modules/ps.md`, `core-runtime.md` §2 Nr. 11, `pf/CLAUDE.md` §6 Nr. 14 | Ursache 6 |
+
+**VORLÄUFIG ist kein neues Verdikt**, sondern ein Pflichtzusatz. Das Verdikt-Vokabular der Module (`invariants.md` §6) bleibt unverändert.
+
+### Zu 4 · Welcher Kanon gilt
+
+Aus dem Repo selbst beantwortet, keine neue Entscheidung nötig:
+- `CLAUDE.md` (Repo-Wurzel): „Dieses Repo ist die Pflege-Quelle der Familie."
+- `docs/INVENTAR.md`: Der Worktree `Provolution-main/sleepy-diffie-fd8f69` ist **verwaist**. `gem/PF_1.0.md` wurde von dort übernommen.
+
+Eine Claude-Memory (Account mit Projekt `F--Provulotion`) verwies noch auf den verwaisten Worktree als Kanon-Ort. Sie ist am 2026-11-28 auf `F:\Yoka\Workspace\Probatio-Familia` korrigiert worden.
+
+Der zweite KIMVG-Lauf aus dieser Memory (→ PD, Score 0,48) widerspricht dem PS-Routing nicht im Kanon, sondern zeigt eine Unschärfe: In `dispatcher.md` steht „Gesetz" unter **PS** und „Gesetzgebung" unter **PD**. Neu: Die Prüffrage entscheidet (Inhalt → PS, Zustandekommen → PD, ohne Prüffrage → PS).
+
+## Offen (nicht in diesem Branch)
+
+1. **⚠️ in kritischer Ebene.** Yoka hat am 2026-11-27 entschieden: ⚠️ in E1/E3/E6/E8 gilt als nicht bestanden (→ FALSIFIZIERT). *(2026-11-28: in der Runtime umgesetzt, `modules/ps.md` und `system/invariants.md` §2, §2a, Golden Case 10. Der Testlauf hatte die Lücke gezeigt: `ps.md` kannte dort nur ✅/❌.)* **Noch offen:** `canon/` und `pf/knowledge/shared/00_PS_FAMILIE_UND_ENGINE.md` nennen weiter nur ❌ (Zeilen „kritische Ebenen … bei ❌ sofort FALSIFIZIERT"). Die Runtime weicht damit bewusst vom Kanon ab, bis die Regel im Provolution-Repo (`canon/de/`) steht und hierher abgeglichen ist (Runtime hat Vorrang, `pf/CLAUDE.md` §3.5).
+2. **Version.** Bei Annahme: PF v1.0.1 → **v1.1.0** in allen `pf/`-Dateien, die eine Versionszeile haben, plus `README.md`, `START.md`, Smoke-Tests.
+3. **MiMaMa/PF:REAL-Anbindung.** Ob die Runtime für reale Gesetze auf `pf-real` verweisen soll, ist nicht entschieden. Mit §3a ist die Quellen-Bindung jetzt auch ohne Agenten in der Runtime.
+4. **Smoke-Test.** Die Golden Cases 09–12 sind geschrieben, aber noch nicht gegen einen echten Lauf geprüft.
+5. **Gem-Fassungen.** `gem/PF_1.0.md` und `gem/PS_4.0.1.md` enthalten weiter den unbedingten Kaskaden-Abbruch. ID 5 gilt bisher nur für die Runtime in `pf/`.
+6. **Ältere Fassung nicht gefunden.** Yoka erinnert ID 5 als früher getroffene Regel. Weder im Repo noch in Memory, mem0 oder den Session-Verläufen fand sich eine ausdrückliche Fassung, nur die implizite Trennung (Ursache 6).
+
+---
+
+*Autor: Yoka · CC0 1.0 Universal*

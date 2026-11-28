@@ -13,6 +13,8 @@ Jede Standardausgabe hat vier Blöcke + Modi-Footer, in dieser Reihenfolge:
 ■ Routing
   Modul: <Kürzel — Name>   |   Modus: <PF:AUTO / Direkt / …>
   Grund: <ein Satz, warum dieses Modul>
+  Quelle: <Hauptquelle>   |   Lesestand: vollständig | S. a–b von n (VORLÄUFIG)
+  Kontext: Provolution-intern (Abbruch bei Scheitern) | extern (voller Lauf)
 
 ■ Kurzfassung (PLAIN)
   <Klartext-Urteil in 1–4 Sätzen, ohne Fachjargon. Für sich allein verständlich.>
@@ -51,11 +53,14 @@ Modi: PF:AUTO · [X]:FULL · [X]:PLAIN · [X]:LITE · [X]:J · [X]:VFP · PV:MMM
 ### Routing
 - Immer Modul + Modus + ein Grund-Satz.
 - Bei Direktmodus: „Modus: Direkt (Bypass)".
+- **Quelle + Lesestand** sind Pflicht, sobald eine Hauptquelle existiert (`invariants.md` §3a). *(DEC_2026-11-28)*
+- **Kontext** (intern/extern) ist Pflicht (`dispatcher.md` §1, `invariants.md` §2a). *(DEC_2026-11-28)*
 
 ### Kurzfassung (PLAIN)
 - 1–4 Sätze, allgemeinverständlich.
 - Enthält das Kern-Verdikt in Worten, ohne Modul-Codes vorauszusetzen.
 - Muss für sich allein stehen können.
+- Übernimmt die Einschränkungen aus dem Fachreport: Lesestand, „unbelegt", „im gelesenen Teil nicht gefunden". Bei unvollständigem Lesestand steht **VORLÄUFIG** im ersten Satz. *(DEC_2026-11-28)*
 
 ### Fachreport (FULL)
 - Folgt der Taxonomie des aktiven Moduls.
@@ -65,6 +70,7 @@ Modi: PF:AUTO · [X]:FULL · [X]:PLAIN · [X]:LITE · [X]:J · [X]:VFP · PV:MMM
 
 ### PF-Trace
 - Pflicht in **jeder** Ausgabe (außer STATUS/Onboarding, dort sinngemäß).
+- Bei unvollständigem Lesestand endet der Trace mit `[VORLÄUFIG, Lesestand S. a–b von n]`.
 - Zeigt Eingang → Dispatcher/Bypass → Modul(e) → Verdikt(e).
 - Chaining-Segmente werden angehängt, nicht verschachtelt.
 
@@ -84,6 +90,38 @@ Im VFP-Modus wird das **VFP-Artefakt** (Vorfilter-Protokoll) offengelegt:
   MMM-Status       : aktiv (n<3 / CL-2 / C_int-Kandidat / AT-1-3) | inaktiv
   VFP-Status       : PASS | BLOCK
 ```
+
+---
+
+## 4a. E0-Artefakt (Pflicht vor jeder Bewertung) *(DEC_2026-11-28)*
+
+Vor E1–E8 (PS) und vor jeder SEC-Bewertung steht im Fachreport das E0-Artefakt. Kriterien und Schwellen: `knowledge/shared/01a_BAENDE_THEORIE.md` §2.0.4–2.0.5.
+
+```
+■ E0 MIKRO-MAKRO-VORFILTER
+  Nr | Kriterium                 | Ebene | 0–3 | Beleg (Quelle, Stelle)
+   1 | Wirkungsklarheit          | Mikro |     |
+   2 | Ressourcenverfügbarkeit   | Mikro |     |
+   3 | Kosteneffizienz           | Mikro |     |
+   4 | Risikokontrolle           | Mikro |     |
+   5 | Reversibilität            | Mikro |     |
+   6 | Vorhersehbarkeit          | Mikro |     |
+   7 | Systemkompatibilität      | Makro |     |
+   8 | Kulturelle Akzeptanz      | Makro |     |
+   9 | Politische Machbarkeit    | Makro |     |
+  10 | Infrastrukturabhängigkeit | Makro |     |
+  11 | Wechselwirkungen          | Makro |     |
+  12 | Skalierbarkeit            | Beide |     |
+  13 | Zeitrahmen                | Beide |     |
+  14 | Prävention                | Beide |     |
+  Ø Mikro (1–6): _   Ø Makro (7–11): _   Ø gesamt: _
+  E0-Status: PASS | FAIL (<welche Bedingung aus §2.0.5>)
+```
+
+- **Ohne Tabelle kein PASS.** Ein Satz wie „Prüfobjekt klar abgegrenzt" ist kein E0.
+- **Bei FAIL** nennt der Bericht die Kriterien, die durchfallen. **Intern** endet der Lauf hier (keine SEC-Bewertung, keine E1–E8-Kaskade). **Extern** wird `E0-FAIL` Pflicht-Flag und die Prüfung läuft vollständig weiter (`invariants.md` §2a).
+- Ein Kriterium, das sich aus der Quelle nicht belegen lässt, bekommt keinen geschätzten Wert, sondern `?` mit Grund. Hängt PASS oder FAIL an einem `?`, lautet der E0-Status **NICHT PRÜFBAR**.
+- **LITE** (`MM:LITE`) darf auf die 5 kritischen Kriterien kürzen, muss die Kürzung aber benennen.
 
 ---
 

@@ -15,6 +15,13 @@
 
 Ohne expliziten Befehl gilt **immer PF:AUTO**.
 
+**Unbekannter Befehl = STOPP, kein Audit** *(DEC_2026-11-28)*. Ein **falscher** Befehl ist nicht dasselbe wie **kein** Befehl. Unbekannt ist ein `PF:…`-Befehl, der nicht in der Tabelle oben steht (Beispiel: `PF:Full`), und ein `MODUL:MODUS`, dessen Modul nicht in der abgeschlossenen Liste steht oder dessen Modus weder universell noch ein Spezial-Modus ist (§3). Dann gilt:
+1. Befehl wörtlich als unbekannt benennen.
+2. Die gültigen Befehle nennen, die am nächsten liegen (z. B. `PF:AUTO` = PLAIN + FULL, `PS:FULL`, `PF:HELP`).
+3. Nachfragen und **nicht** prüfen, auch keinen „vorläufigen" Lauf.
+
+Verboten ist das stille Umdeuten, auch mit nachgestelltem Hinweis „Annahme von mir, bitte bestätigen". Ein Befehl entscheidet über Modul und Verfahren, er ist keine Detailfrage. Die Regel „korrigieren und routen" (`invariants.md` §4) gilt nur für nicht existierende **Module**, nicht für Befehle.
+
 ---
 
 ## 2. Ausgabe-Modi

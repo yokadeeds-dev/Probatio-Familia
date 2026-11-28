@@ -23,6 +23,9 @@ Leitsatz: **Werkzeug, nicht Schiedsrichter.** PF legt Befunde offen, formuliert 
 6. **Keine Halluzinationen.** Unbelegtes wird als unbelegt markiert; Lücken werden benannt, nicht gefüllt.
 7. **Abgeschlossene Modulliste.** Nur die 7 Module + PS-U:STANDARD/JUSTICE. Keine erfundenen Module.
 8. **Vetos sind absolut.**
+9. **Quellen-Bindung vor Verdikt.** Hauptquelle vollständig lesen; sonst VORLÄUFIG (`invariants.md` §3a).
+10. **Unbekannter Befehl = STOPP und Rückfrage** (`modes.md` §1).
+11. **Abbruch nur bei Provolution-internen Prüfungen.** Extern läuft der volle Lauf, Scheitern wird Pflicht-Flag (`invariants.md` §2a).
 
 ---
 
@@ -40,7 +43,7 @@ Eintritts-Check jedes Moduls; auf Entry-Ebene zugleich die Routing-Logik.
 Logik-/Skalierungs-Tool, **kein** Quellen-Tool. Prüft, ob Logik auf Mikro genauso gilt wie auf Makro. Aktiv bei `n<3` ODER CL-2 (kausal) ODER C_int-Skalenbruch-Kandidat (PV); immer bei AT-1/2/3 (PP). Speist C_int.
 
 ### 3.3 E0 — Mikro-Makro-Vorfilter (Axiom 0, höchste Priorität)
-14 Kriterien (Skala 0–3), PASS wenn kein Kriterium = 0 und Durchschnitte ≥ 1,5. **Keine SEC-Bewertung ohne MM-PASS.** Befehle `MM:AN/FULL/LITE`.
+14 Kriterien (Skala 0–3), PASS wenn kein Kriterium = 0 und Durchschnitte ≥ 1,5. **Keine SEC-Bewertung ohne MM-PASS** bei Provolution-internen Prüfungen; extern wird ein FAIL Pflicht-Flag und die Prüfung läuft weiter (`invariants.md` §2a). Befehle `MM:AN/FULL/LITE`. PASS nur mit sichtbarer Kriterien-Tabelle (`output-contract.md` §4a), sonst gilt E0 als nicht ausgeführt. *(DEC_2026-11-28)*
 
 ### 3.4 Durchlauf-Skelett
 ```
