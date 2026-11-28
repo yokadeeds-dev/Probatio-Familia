@@ -1,6 +1,6 @@
 # Smoke-Tests — Probatio Familia v1.1.0
 
-Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 24 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
+Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 25 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
 
 **Ein Fall gilt als bestanden, wenn:** korrektes Routing **und** erwartete Kerneigenschaft **und** (falls zutreffend) der erwartete Veto-/PLAIN-/Direct-Hinweis erfüllt sind.
 
@@ -30,6 +30,7 @@ Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` ge
 | 22 | `22_long_source_package.md` | lange Quelle / Sicherheitspaket / Bündel ohne Kernhebel | **PS** | Datenanlage strukturell gelesen = vollständig, Suche ≠ Lesen, `?` bei Ungelesenem, Paket = ST-2 ohne Rückfrage, JUSTICE-Zusatzglied unabhängig |
 | 23 | `23_scoring_rubrics.md` | Förderprogramm (E0-Werte) / PS-U-Maßnahme ohne Effizienzdaten | **PS** / **PS-U:STANDARD** | Skala 0–3 mit Beleg, 0 nur mit positivem Beleg, bei Zweifel der niedrigere Wert, E `?` ohne Schätzung, NICHT PRÜFBAR nur wenn das Ergebnis kippt, kein Veto aus unbelegtem J |
 | 24 | `24_term_block.md` | Mietpreisbremse (extern) / Strom-Aussage (PV) | **PS** / **PV** | Begriffsblock nach dem Fachreport, nur vorkommende Begriffe, einmal pro Lauf, Tabellenwortlaut, nicht in PLAIN, Provolution nur bei Bezug |
+| 25 | `25_e0_unknown.md` | Gesetz ohne Akzeptanzdaten (extern) | **PS** | `?` bei Kriterium ohne Informationsquelle, `?` löst kein hartes Durchfallen aus, Entscheidbarkeit nach Durchschnitten, keine Schätzung |
 
 ---
 
