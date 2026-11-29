@@ -40,6 +40,15 @@ PV(c) = 0,30·S + 0,20·E + 0,20·C_ext + 0,15·C_int + 0,15·J
 | < 0,20 | **FABRICATED** | HALTLOS |
 | Sonder | **UNSUBSTANTIATED** | UNBELEGT (logisch möglich, unbelegt → PT-Übergabe) |
 
+### Abgrenzung UNCERTAIN / UNSUBSTANTIATED bei Teilbeleg *(Regellücke aus dem Testlauf 2026-11-28; Canon `PV_spec_v2.0_2.md` „UNSUBSTANTIATED“)*
+Prüfreihenfolge: **(1) Vetos** (C_ext < 0,50 und C_int = 0 → FALSE) **vor (2) UNSUBSTANTIATED** vor **(3) Score-Bändern**.
+1. **Tragender Teil-Claim.** Besteht die Behauptung aus mehreren Teilen, wird der Teil bestimmt, der die Aussage trägt (nicht Rahmen oder Beiwerk). Das Verdikt folgt diesem Teil. Belegt ein Beleg nur Thema, Kontext oder einen Nebenaspekt, ist der tragende Claim **nicht belegt**. Zusatz-Claims ändern das Verdikt nicht und werden einzeln genannt. Es wird nicht über Teile gemittelt.
+2. **UNSUBSTANTIATED** gilt, wenn C_int > 0, C_ext intakt und für den tragenden Claim **kein Beleg auf EG-3 oder besser** vorliegt (S unter dem EG-3-Band, **S < 0,35**; Auslegung des Canon-Satzes „S < EG-3“, siehe DEC Punkt 29).
+3. **UNCERTAIN** gilt, wenn für den tragenden Claim **mindestens ein Beleg auf EG-3 oder besser** vorliegt (S ≥ 0,35), der Score aber unter 0,80 bleibt, oder wenn Belege **teils stützen, teils offen lassen** (z. B. Zahl stimmt für ein Jahr, nicht für das behauptete). Der Bericht nennt, welcher Teil belegt ist und welcher offen bleibt.
+4. **Widerspricht** ein Beleg dem tragenden Claim (C_ext < 0,50), gilt FALSE vor beidem.
+5. **PT-Übergabe** nur bei UNSUBSTANTIATED (und den übrigen Canon-Triggern), nicht bei UNCERTAIN.
+6. **Nicht geschätzt:** Das Belegniveau (EG) steht mit Fundstelle im Bericht. Ohne Fundstelle ist es kein Beleg (`invariants.md` §3).
+
 ## Vetos & Flags (Canon)
 - **C_ext < 0,50 → FALSE** (automatisch).
 - **C_int = 0 → FALSE** (Logik-/Naturgesetz-Unmöglichkeit, deduktiv; z. B. „Erde ist flach").
