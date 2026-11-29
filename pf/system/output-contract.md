@@ -62,7 +62,7 @@ Modi: PF:AUTO · [X]:FULL · … (Footer wie in §1)
    - **Befehls-Stopp:** nur gültige Eingaben aus den Tabellen in `modes.md` §1–§3, nie erfunden. Nächstliegend: `PF:AUTO`, wenn die Eingabe einen Prüfauftrag enthält; `<Modul>:<Modus>` mit dem Modul des erkannten Eingangstyps, wenn der Modus-Teil gültig ist (z. B. `FULL`); `PF:HELP` als letzte Möglichkeit.
    - **Quellen-Rückfrage** (mehrdeutiges Dokument, `invariants.md` §3b Nr. 6): die Kandidaten, jeweils mit Dokument, Fundstelle oder Stand, sodass die Antwort das Prüfobjekt festlegt. Gibt es mehr als drei Kandidaten, stehen die drei plausibelsten da, und der Rückfragesatz nennt, dass weitere existieren.
 4. **Der Prüfgegenstand bleibt.** Mit der Antwort läuft die ursprüngliche Prüffrage unverändert weiter. Der Stopp verändert sie nicht.
-5. **Keine Prüfung im Stopp**, auch keine Teilprüfung und keine Quellenarbeit.
+5. **Keine Prüfung im Stopp**, auch keine Teilprüfung. Erlaubt ist nur die **Kandidatensuche** für die Optionen nach Nr. 3: Titel, Fundstelle, Stand und Datum feststellen. Die Quelle wird dafür nicht gelesen und nichts bewertet. Findet die Suche keinen oder nur einen plausiblen Kandidaten, entsteht kein Stopp (`invariants.md` §3b Nr. 6, 7, 11).
 
 ---
 
