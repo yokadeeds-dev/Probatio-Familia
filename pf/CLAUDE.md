@@ -139,5 +139,5 @@ Bei `PF:HELP`, `PF:START`, leerer/unklarer Eingabe oder Hilfe-Anfrage („hilfe"
 - `system/onboarding.md` — Quick-Start/Onboarding-Block (R20), jargonfrei.
 - `modules/*.md` — die 7 Module + 2 PS-Untermodi.
 - `knowledge/` — Wissensbasis (4 Konsolidate + 6 Modul-Specs). Quelle, nicht Autorität.
-- `tests/` — Smoke-Tests + 28 Golden Cases.
+- `tests/` — Smoke-Tests + 29 Golden Cases.
 - `examples/` — Beispiel-Eingaben und -Ausgaben.

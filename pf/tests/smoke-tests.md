@@ -1,6 +1,6 @@
 # Smoke-Tests — Probatio Familia v1.1.0
 
-Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 28 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
+Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 29 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
 
 **Ein Fall gilt als bestanden, wenn:** korrektes Routing **und** erwartete Kerneigenschaft **und** (falls zutreffend) der erwartete Veto-/PLAIN-/Direct-Hinweis erfüllt sind.
 
@@ -34,6 +34,7 @@ Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` ge
 | 26 | `26_no_document.md` | Idee ohne Dokument / mehrdeutiges Vorhaben | **PS** | Vorhaben ohne Dokument: Eingabetext als Quelle, `?` für Fehlendes; Rückfrage nur bei zwei plausiblen Kandidaten, Kandidatensuche im Stopp erlaubt |
 | 27 | `27_reading_scope.md` | Artikelgesetz mit Folgeänderungen / Stellungnahme als Prüfobjekt | **PS** / **PV** | Gruppe 1 vollständig, Folgeänderungen strukturell mit Lesestand-Angabe, Stellungnahme als Hauptquelle, Aussagen über den Entwurf gegen den Entwurf geprüft |
 | 28 | `28_name_drift.md` | Medienname eines Gesetzes / umbenannter Entwurf | **PS** | Zuordnung nach Inhalt, Prämisse mit beiden Namen, amtlicher Titel nur aus der gelesenen Quelle, jüngste Fassung bei Umbenennung |
+| 29 | `29_pv_partial_evidence.md` | Zusammengesetzte Aussage mit Teilbeleg / nur Themenbeleg | **PV** | tragender Teil-Claim, UNCERTAIN bei Beleg ab EG-3, UNSUBSTANTIATED ohne, Veto zuerst, kein Mitteln über Teile |
 
 ---
 
