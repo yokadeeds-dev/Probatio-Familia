@@ -52,3 +52,12 @@ Entscheidet **nur** die Gerechtigkeitsachse (10). Das J-Veto ist absolut, die Ei
 
 ## Ausgabe
 Greift J-VETO, steht es **zuoberst** in Kurzfassung und Fachreport, ohne relativierendes Nachurteil.
+
+## Zusatzglied bei `?` in S oder E *(Regellücke aus dem Testlauf 2026-11-30)*
+Läuft JUSTICE als Zusatzglied für eine Teilregelung, die noch nicht in Kraft ist, fehlen für S und E meist Wirk- und Kostendaten (`?` nach `system/output-contract.md` §4b). Dann gilt:
+1. **Zwei Aussagen statt einer.** Der Bericht trennt den **J-Befund** vom **Score-Band**.
+   - **J-Befund** aus dem belegten J (und einem belegten C): J-VETO bei J < 0,50, JUSTICE-MARGINAL bei 0,50–0,59, sonst die Stufe nach J. Er ist das tragende Ergebnis des Zusatzglieds und steht zuerst.
+   - **Score-Band** (JUSTICE-TRAGFÄHIG bis DEFIZITÄR) wird nur genannt, wenn S und E belegt sind oder die zweifache Rechnung (`?` = 0 und `?` = 1) dasselbe Band ergibt. Sonst steht „Score-Band: NICHT PRÜFBAR, fehlt: <S/E-Angabe>“.
+2. **Kein Veto aus `?`.** Ein Score-Band unter 0,40 allein aus `?` = 0 löst kein J-VETO aus (§4b Nr. 5). Das J-VETO folgt nur dem belegten J.
+3. **Kein Gesamt-NICHT-PRÜFBAR für das Glied.** Das Glied meldet den J-Befund und, wo nötig, „Score-Band: NICHT PRÜFBAR“. Das Verdikt des Gesamtlaufs ändert sich nicht durch das `?`.
+4. **Ohne belegtes J** (J = `?`) bleibt die Veto-Frage NICHT PRÜFBAR (§4b Nr. 5), und das Glied nennt die fehlende Information.
