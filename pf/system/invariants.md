@@ -68,7 +68,7 @@ Ein Veto bestimmt das **Verdikt**, nicht in jedem Fall das **Ende des Laufs**. D
 
 **Hauptquelle** ist das Dokument, das das Prüfobjekt selbst ist: Gesetzentwurf oder Drucksache mit Begründung, Stellungnahmen und Gegenäußerung, Beschluss, Studie, Programm.
 
-1. **Vollständig lesen vor dem Verdikt.** Die Hauptquelle wird vor dem Verdikt ganz gelesen. Der Lesestand (Seiten oder Abschnitte) steht im Routing-Block.
+1. **Vollständig lesen vor dem Verdikt.** Die Hauptquelle wird vor dem Verdikt ganz gelesen. Der Lesestand (Seiten oder Abschnitte) steht im Routing-Block. *(Testlauf 6 und 7, 2026-11-30)* Er nennt die **Zählweise** (PDF-Seiten der Datei oder gedruckte Seitenzahlen der Drucksache) und die **Gesamtzahl nach dieser Zählweise**, z. B. „36 PDF-Seiten“ oder „34 Druckseiten“. Fundstellen im Bericht (S. a–b) nutzen dieselbe Zählweise. So lässt sich der Lesestand ohne Umrechnung prüfen.
 2. **Abwesenheit nur bei vollem Lesestand.** Aussagen wie „enthält keine Evaluierung", „nennt keine Messgröße" oder „kein Beleg im Text" sind nur bei vollständig gelesener Hauptquelle zulässig. Sonst lautet die Formulierung: „im gelesenen Teil (S. a–b) nicht gefunden". Das gilt in **jedem** Block, auch in der Kurzfassung.
 3. **Kein Hard-Stop auf Abwesenheit im Ungelesenen.** Ein FALSIFIZIERT, J-VETO, FALSE oder INKOHÄRENT, das auf dem Fehlen von etwas beruht, setzt vollen Lesestand voraus.
 4. **Hinweis heißt weiterlesen.** Nennt eine Zweitquelle (Presse, Stellungnahme) etwas, das im gelesenen Teil fehlt, wird zuerst der Rest der Hauptquelle gelesen. „Unbelegt" wird erst danach vergeben.
