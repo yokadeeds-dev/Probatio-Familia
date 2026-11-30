@@ -1,6 +1,6 @@
 # Smoke-Tests — Probatio Familia v1.1.0
 
-Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 35 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
+Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 36 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
 
 **Ein Fall gilt als bestanden, wenn:** korrektes Routing **und** erwartete Kerneigenschaft **und** (falls zutreffend) der erwartete Veto-/PLAIN-/Direct-Hinweis erfüllt sind.
 
@@ -41,6 +41,7 @@ Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` ge
 | 33 | `33_justice_unknown_se.md` | KI-Asylpläne (Zusatzglied, S/E `?`) | **PS-U:JUSTICE** | J-Befund zuerst, Score-Band nur wenn entscheidbar, kein Veto aus `?`, kein Gesamt-NICHT-PRÜFBAR |
 | 34 | `34_module_values.md` | PD-Direktlauf KIMVG | **PD** | gezählte Elemente einzeln mit Fundstelle, Referenzrahmen vor der Zählung, Teilwerte belegt, `?` statt Schätzung, Grenzfall benannt |
 | 35 | `35_pp_trigger.md` | KI-Asylpläne (zwei Güter) / Förderprogramm (ein Gut) | **PP** | PP feuert nur mit drei Merkmalen (zwei Güter, Rechtfertigungsformel, tragend), Doppelfeuer mit PN erlaubt, fehlendes Merkmal im Grund |
+| 36 | `36_codes_and_pages.md` | KI-Asylpläne (Kette, PDF-Quelle) | **PS** + Kette | Kürzel (DE, IT, NT, CL, R16/R17, MMM, Score-Band, S-Cap) im Begriffsblock, Lesestand mit Zählweise und Gesamtzahl |
 
 ---
 

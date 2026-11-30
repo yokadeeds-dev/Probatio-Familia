@@ -213,6 +213,15 @@ Am Ende des Fachreports, vor dem PF-Trace, steht der Block **„Begriffe"**.
 | JUSTICE-TRAGFÄHIG, BEDINGT, DEFIZITÄR, JUSTICE-MARGINAL | Stufen der Gerechtigkeitsbewertung. MARGINAL heißt: J liegt knapp über der Vetoschwelle und die Maßnahme sollte verstärkt werden. |
 | STRUKTURELLER WIDERSPRUCH | Die Kohärenz C liegt unter 0,40: Teile der Maßnahme widersprechen sich oder ihren Bezugsregeln. |
 | Flag, Pflicht-Flag (z. B. E0-FAIL) | Ein Warnvermerk im Bericht, der kein eigenes Verdikt ist; ein Pflicht-Flag steht immer dabei, wenn die Bedingung eintritt. |
+| MMM | Ein Prüfwerkzeug für Maßstabsfragen: Es prüft, ob ein Befund auf der kleinen Ebene (Mikro) auch auf der großen (Makro) gilt oder ob die Argumentation einen Sprung zwischen den Ebenen macht. |
+| Score-Band, zweifache Rechnung | Das Band ist die Stufe, in die der Gesamtwert fällt. Fehlt ein Wert (`?`), wird zweimal gerechnet, mit 0 und mit 1, und das Ergebnis gilt nur, wenn beide Rechnungen dasselbe Band ergeben. |
+| Grenzfall | Der Gesamtwert liegt höchstens 0,05 neben einer Bandgrenze, schon eine kleine Änderung eines Befunds würde das Verdikt ändern. |
+| Entscheidungstyp DE-1 bis DE-4 (PD) | Die Art der geprüften Entscheidung: DE-1 Gesetzgebung, DE-2 Exekutive, DE-3 Programm, DE-4 Unterlassung. |
+| Institutionstyp IT-1 bis IT-4 (PI) | Die Art der geprüften Institution: IT-1 Behörde, IT-2 internationale Organisation, IT-3 Zivilgesellschaft, IT-4 Unternehmen mit öffentlichem Auftrag. |
+| Diskurstyp NT-1 bis NT-4 (PN) | Die Art des geprüften Diskurses: NT-1 Medien, NT-2 Politik, NT-3 Wissenschaftskommunikation, NT-4 Kampagne. |
+| Claim-Typ CL-1 bis CL-4 (PV) | Die Art der geprüften Behauptung: CL-1 Zahl, CL-2 Ursache-Wirkung, CL-3 Wertung mit Tatsachenkern, CL-4 zusammengesetzt. |
+| R16, R17 | Zwei zusätzliche Prüfpunkte bei der Achse Gerechtigkeit: R16 prüft die Folgewirkungen zweiter Ordnung auf Gerechtigkeit (E5), R17 ob die Maßnahme Macht konzentriert (E8). |
+| S-Cap UG-3, Transparenzdefizit | Weil kaum Betriebsdaten vorliegen, darf der Wert S höchstens die Stufe UG-3 erreichen, und der Bericht vermerkt ein Transparenzdefizit. |
 | Provolution | Das Rahmenwerk, aus dem die Methode stammt. |
 
 ## 4d. Werte der Folgemodule PD, PI, PN, PP *(Regellücke aus Testlauf 6 und 7, 2026-11-30: dieselbe Eingabe ergab bei PD NICHT KONFORM (0,365) und DEFIZITÄR (0,55), bei PN STARK VERZERRT und EINSEITIG)*
