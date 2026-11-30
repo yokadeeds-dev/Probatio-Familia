@@ -233,6 +233,7 @@ Die Regeln aus §4b Nr. 2–4 und 6 gelten **für alle Module mit SEC-J-Score**,
 3. **Teilwerte einzeln belegen.** Setzt sich ein Wert aus Teilwerten zusammen (PD: DG-Stufe, Vollständigkeitsfaktor, J1–J4; PN: die vier J-Teile), steht jeder Teilwert mit Beleg und gerundet im Bericht.
 4. **Grenzfälle benennen.** Liegt der Score innerhalb von 0,05 einer Verdikt-Bandgrenze, steht „Grenzfall“ im Bericht, mit dem Befund, der das Band ändern würde. Das Verdikt selbst bleibt das der Rechnung.
 5. **Keine zweite Wertung.** Die Regeln erfinden keine Bänder für Einzelwerte und ändern keine Gewichte oder Schwellen des Canon.
+6. **PP: C aus C_ext und C_int** *(Regellücke aus Testlauf 8, 2026-11-30)*. Der Canon gibt für PP `C = C_ext + C_int` an, aber keine Verknüpfung. PF liest C als **ungewichtetes Mittel** `C = (C_ext + C_int) / 2` (Skala 0–1, Gewicht 0,35 bleibt). Der Bericht nennt C_ext, C_int und C einzeln und kennzeichnet die Verknüpfung als „Mittel, Auslegung“, nicht als Canon-Wert. Liegt der PP-Score innerhalb von 0,05 einer Bandgrenze, nennt der Grenzfall-Satz (Nr. 4) zusätzlich, ob die Verknüpfung „niedrigerer der beiden Werte“ ein anderes Band ergäbe. Das Verdikt bleibt das der Rechnung mit dem Mittel.
 
 ---
 

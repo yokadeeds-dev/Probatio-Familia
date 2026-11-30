@@ -54,4 +54,4 @@ PP **urteilt nicht moralisch** und ersetzt nicht das J-Veto (→ PS-U:JUSTICE). 
 > „PP fällt kein Urteil darüber, welche Ethik-Tradition richtig liegt."
 
 ## Werte *(Regellücke aus Testlauf 6 und 7)*
-Beleg, Rundung, `?`, offengelegte Zählgrößen, festgelegter Referenzrahmen, belegte Teilwerte und die Grenzfall-Angabe regelt `system/output-contract.md` §4d.
+Beleg, Rundung, `?`, offengelegte Zählgrößen, festgelegter Referenzrahmen, belegte Teilwerte und die Grenzfall-Angabe regelt `system/output-contract.md` §4d. Dort steht auch, wie C aus C_ext und C_int gebildet wird (Nr. 6, Mittel, Auslegung).
