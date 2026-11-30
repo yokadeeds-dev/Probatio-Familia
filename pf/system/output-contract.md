@@ -179,7 +179,7 @@ Der Canon gibt für S, E, C, J die **Leitfrage**, die **Gewichte** und die **Sch
 
 Am Ende des Fachreports, vor dem PF-Trace, steht der Block **„Begriffe"**.
 
-1. **Nur Vorkommendes.** Der Block nennt nur die Begriffe aus der Tabelle unten, die im Fachreport tatsächlich verwendet wurden, jeweils **einmal pro Lauf** und **im Wortlaut der Tabelle**. Bei Ketten steht ein gemeinsamer Block am Ende, keiner je Glied. Kommt kein Begriff vor, entfällt der Block.
+1. **Nur Vorkommendes.** Der Block nennt nur die Begriffe aus der Tabelle unten, die im Fachreport tatsächlich verwendet wurden, jeweils **einmal pro Lauf** und **im Wortlaut der Tabelle**. Bei Ketten steht ein gemeinsamer Block am Ende, keiner je Glied. Kommt kein Begriff vor, entfällt der Block. Die Tabelle umfasst auch die Verdikte, Profile und Flags der Kettenglieder und die Modulkürzel *(Testlauf 6, 2026-11-30)*. Ein Begriff „kommt vor", wenn er im Fachreport steht, einschließlich der Kettenglieder. Wo mehrere Stufen einer Skala in einer Zeile stehen (z. B. PD), genügt die Zeile, sobald eine Stufe vorkommt.
 2. **Nicht in PLAIN und nicht in der Kurzfassung.** Dort gilt Klartext ohne Fachbegriffe (§3, §5 Nr. 6).
 3. **Keine neuen Aussagen.** Der Block erklärt nur, was ein Begriff bedeutet. Er bewertet nichts und ändert kein Verdikt.
 4. **Provolution** steht nur im Block, wenn der Lauf intern ist oder der Bericht Provolution-Bezeichnungen (Katalog, Hebel, Vollwerk) nennt.
@@ -198,6 +198,21 @@ Am Ende des Fachreports, vor dem PF-Trace, steht der Block **„Begriffe"**.
 | J-Veto | Sperre bei PS-U:JUSTICE: Ist der Gerechtigkeitswert J kleiner als 0,50, wird die Maßnahme blockiert, unabhängig von den anderen Werten. |
 | Glied, Kette | Eine Folgeprüfung durch ein anderes Modul, wenn ein Befund sie auslöst. |
 | Eingangstyp ST-1 bis ST-4 | Die Art des Prüfgegenstands: ST-1 Architektur als Ganzes, ST-2 mehrere unabhängige Hebel, ST-3 ein Hebel, ST-4 Mischung aus Maßnahme und Behauptung. |
+| ✅ / ⚠️ / ❌ | Ergebnis einer Prüfebene: ✅ bestanden, ⚠️ nur teilweise oder unklar, ❌ nicht erfüllt. |
+| PS, PS-U | PS ist die Systemprüfung einer Maßnahme (Ebenen E1–E8), PS-U bewertet sie anschließend mit den Werten S/E/C/J, STANDARD für die Achsen 1–9 und JUSTICE für die Achse 10. |
+| PV, PD, PI, PN, PP, PT | Die Folgeprüfungen einer Kette: PV prüft Tatsachenbehauptungen, PD den Weg der Entscheidung, PI ob eine Institution ihren Anspruch einlöst, PN die Rahmung im öffentlichen Diskurs, PP die philosophische Begründung und PT die Entwicklung über die Zeit. |
+| TEILBESTANDEN | Nur nicht-kritische Prüfebenen sind nicht bestanden, alle kritischen sind bestanden. |
+| UNSUBSTANTIATED (UNBELEGT) | Die Behauptung ist logisch möglich und nicht widerlegt, aber es gibt keinen ausreichenden Beleg. |
+| UNCERTAIN (UNSICHER) | Es gibt Belege, aber sie reichen nicht für eine klare Aussage, oder sie stützen nur einen Teil. |
+| VERIFIED, FALSE, FABRICATED | Bestätigt, widerlegt, und erfunden bzw. haltlos (Verdikte von PV). |
+| KONFORM bis NICHT KONFORM (PD) | Wie ordnungsgemäß der Entscheidungsweg war, von „ordnungsgemäß" über „mit Mängeln" und „erheblich mangelhaft" bis „nicht ordnungsgemäß". |
+| INTEGER bis NICHT INTEGER (PI) | Wie glaubwürdig die Institution ihren Anspruch einlöst, von „glaubwürdig" bis „nicht glaubwürdig". |
+| AUSGEWOGEN bis PROPAGANDISTISCH (PN) | Wie einseitig der Diskurs rahmt: ausgewogen, einseitig, stark verzerrt oder irreführend. |
+| KOHÄRENT bis INKOHÄRENT (PP) | Wie widerspruchsfrei ein Argument ist, von „in sich stimmig" über „kontrovers" bis „in sich widersprüchlich". |
+| EMERGING, STABLE, DECLINING (PT) | Trend einer Bewertung über die Zeit: in Entwicklung, stabil oder sich verschlechternd. |
+| JUSTICE-TRAGFÄHIG, BEDINGT, DEFIZITÄR, JUSTICE-MARGINAL | Stufen der Gerechtigkeitsbewertung. MARGINAL heißt: J liegt knapp über der Vetoschwelle und die Maßnahme sollte verstärkt werden. |
+| STRUKTURELLER WIDERSPRUCH | Die Kohärenz C liegt unter 0,40: Teile der Maßnahme widersprechen sich oder ihren Bezugsregeln. |
+| Flag, Pflicht-Flag (z. B. E0-FAIL) | Ein Warnvermerk im Bericht, der kein eigenes Verdikt ist; ein Pflicht-Flag steht immer dabei, wenn die Bedingung eintritt. |
 | Provolution | Das Rahmenwerk, aus dem die Methode stammt. |
 
 ---
