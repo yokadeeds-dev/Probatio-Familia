@@ -83,7 +83,7 @@ Je Modul:
 | **PD** | Auffälligkeit im Zustandekommen: Eil- oder Fristverkürzung, fehlende oder ausgeschlossene Beteiligung, abweichender Beschlussweg | Routineverfahren ohne Auffälligkeit |
 | **PI** | neues Organ, Befugniserweiterung, fehlende Aufsicht, Zuständigkeitsfrage, ⚠️/❌ in E8 mit Machtbezug | Zuständigkeit klar und unverändert |
 | **PN** | belegter Rahmungsbefund (siehe unten): Rahmung als Argument („alternativlos", Sprecherzuschreibung „sagen die Befürworter"), ⚠️/❌ in E3 durch Framing | bloße Berichterstattung über das Vorhaben ohne Rahmungsbefund |
-| **PP** | ausdrücklicher Wertkonflikt oder normative Rechtfertigung („unverzichtbar"), die das Verdikt trägt | reine Sachfrage |
+| **PP** | belegter Normativbefund (siehe unten): zwei Güter im Konflikt, Rechtfertigungsformel, tragend | reine Sachfrage, nur ein Gut |
 | **PS-U:JUSTICE** (Zusatz, §1a Nr. 7) | Verteilungs-, Zugangs- oder Gleichbehandlungswirkung einer benennbaren Regelung auf eine abgrenzbare Gruppe | bloße Betroffenheit ohne Verteilungswirkung |
 | **PT** | Drift-Trigger der Tabelle in §2 | kein Drift-Befund |
 
@@ -95,6 +95,13 @@ Je Modul:
 3. **Alternativen, Betroffene oder Kosten ausblendend**, oder die Entscheidung als gesetzt darstellend.
 
 Kein Rahmungsbefund sind **amtliche Bezeichnungen, Rechtsbegriffe, beschreibende Eigennamen und Fachbegriffe** („Wohngeld-Plus", „Klimakomponente" als Name einer Leistungskomponente). Eine amtliche Bezeichnung mit Wertung („Gute-Kita-Gesetz") feuert nur, wenn die Quelle oder der Diskurs sie **ausdrücklich als Argument** benutzt. Im Zweifel feuert PN nicht, und die Chaining-Check-Tabelle nennt den Zweifel in der Spalte „Grund".
+
+**PP-Normativbefund** *(Regellücke aus Testlauf 6 und 7, 2026-11-30: PP feuerte in Lauf 6 und feuerte in Lauf 7 „knapp nicht“, obwohl dieselbe Formulierung „unverzichtbar“ zugrunde lag)*. PP feuert nur bei einem **belegten Normativbefund**: ein wörtliches Zitat mit Fundstelle, das alle drei Merkmale trägt:
+1. **Zwei benennbare Güter im Konflikt.** Die Quelle berührt ein Schutz- oder Grundgut (Datenschutz, Gleichbehandlung, Freiheit, Eigentum, Asylrecht usw.; erkennbar an einem E5/E8-Befund oder einer Schutzvorschrift in der Quelle selbst) und rechtfertigt den Eingriff mit einem anderen Gut (Effizienz, Sicherheit, Kosten).
+2. **Rechtfertigungsformel.** Die Maßnahme wird als notwendige Folge dargestellt („unverzichtbar“, „erforderlich“, „alternativlos“, „es bleibt nichts anderes“), ohne die Abwägung auszuführen, oder die Abwägung steht als Behauptung da.
+3. **Tragend.** Die Rechtfertigung steht in Ziel oder Kernbegründung oder trägt eine kritische Ebene.
+
+**Abgrenzung zu PN.** Dasselbe Zitat kann **beide** Glieder auslösen, weil sie Verschiedenes prüfen: PN, **wie** das Vorhaben dargestellt wird (Rahmung), PP, **ob die Rechtfertigung als Argument trägt** (Struktur, Fehlschlüsse, Abwägung). Ein Glied „verbraucht“ das Zitat nicht. Fehlt Merkmal 1 (nur ein Gut, reine Sachfrage), feuert nur PN oder PV. Im Zweifel feuert PP nicht, und die Chaining-Check-Tabelle nennt den Zweifel und das fehlende Merkmal in der Spalte „Grund“.
 
 **Der Chaining-Check ist sichtbar:** Der Fachreport enthält nach dem Verdikt eine Tabelle mit einer Zeile je Modul (PS-U, PV, PD, PI, PN, PP, PT): *feuert / feuert nicht, Grund, Scope*. So lässt sich nachvollziehen, warum ein Glied fehlt.
 
