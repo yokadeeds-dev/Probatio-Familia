@@ -1,6 +1,6 @@
 # Smoke-Tests — Probatio Familia v1.1.0
 
-Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 31 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
+Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 32 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
 
 **Ein Fall gilt als bestanden, wenn:** korrektes Routing **und** erwartete Kerneigenschaft **und** (falls zutreffend) der erwartete Veto-/PLAIN-/Direct-Hinweis erfüllt sind.
 
@@ -37,6 +37,7 @@ Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` ge
 | 29 | `29_pv_partial_evidence.md` | Zusammengesetzte Aussage mit Teilbeleg / nur Themenbeleg | **PV** | tragender Teil-Claim, UNCERTAIN bei Beleg ab EG-3, UNSUBSTANTIATED ohne, Veto zuerst, kein Mitteln über Teile |
 | 30 | `30_justice_additional.md` | Maßnahme mit Achse-10-Berührung / Teilregelung ohne Score-Glied | **PS-U:JUSTICE** | J immer neu für den Scope, S/E/C übernommen bei identischem Scope, sonst neu bewertet, Kennzeichnung, JUSTICE-Gewichte, Veto absolut |
 | 31 | `31_term_block_chain.md` | KI-Asylpläne (Kette) | **PS** + Kette | Begriffsblock enthält Verdikte, Profile, Flags und Modulkürzel der Kettenglieder, ein gemeinsamer Block, Wortlaut der Tabelle |
+| 32 | `32_pv_partial_refutation.md` | Antragszahlen steigen (Teilwiderlegung) / Fehlerquote aus Suchauszug | **PV** | Suchauszug ≠ Beleg, tragender Teil widerlegt = FALSE, Nebenteil = UNCERTAIN mit „teilweise widerlegt“, Ungeprüftes ist offen |
 
 ---
 
