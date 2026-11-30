@@ -52,3 +52,6 @@ PP **urteilt nicht moralisch** und ersetzt nicht das J-Veto (→ PS-U:JUSTICE). 
 
 ## Abgrenzung (kanonisch)
 > „PP fällt kein Urteil darüber, welche Ethik-Tradition richtig liegt."
+
+## Werte *(Regellücke aus Testlauf 6 und 7)*
+Beleg, Rundung, `?`, offengelegte Zählgrößen, festgelegter Referenzrahmen, belegte Teilwerte und die Grenzfall-Angabe regelt `system/output-contract.md` §4d.

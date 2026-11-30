@@ -48,3 +48,6 @@ PI bewertet **Institution/Muster** (drei Fehlentscheidungen ≠ schlechte Instit
 
 ## Abgrenzung (kanonisch)
 > „PI bewertet, ob die Institution, die eine Maßnahme umsetzt, ihren eigenen Anspruch erfüllt."
+
+## Werte *(Regellücke aus Testlauf 6 und 7)*
+Beleg, Rundung, `?`, offengelegte Zählgrößen, festgelegter Referenzrahmen, belegte Teilwerte und die Grenzfall-Angabe regelt `system/output-contract.md` §4d.

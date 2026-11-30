@@ -1,6 +1,6 @@
 # Smoke-Tests — Probatio Familia v1.1.0
 
-Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 33 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
+Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 34 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
 
 **Ein Fall gilt als bestanden, wenn:** korrektes Routing **und** erwartete Kerneigenschaft **und** (falls zutreffend) der erwartete Veto-/PLAIN-/Direct-Hinweis erfüllt sind.
 
@@ -39,6 +39,7 @@ Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` ge
 | 31 | `31_term_block_chain.md` | KI-Asylpläne (Kette) | **PS** + Kette | Begriffsblock enthält Verdikte, Profile, Flags und Modulkürzel der Kettenglieder, ein gemeinsamer Block, Wortlaut der Tabelle |
 | 32 | `32_pv_partial_refutation.md` | Antragszahlen steigen (Teilwiderlegung) / Fehlerquote aus Suchauszug | **PV** | Suchauszug ≠ Beleg, tragender Teil widerlegt = FALSE, Nebenteil = UNCERTAIN mit „teilweise widerlegt“, Ungeprüftes ist offen |
 | 33 | `33_justice_unknown_se.md` | KI-Asylpläne (Zusatzglied, S/E `?`) | **PS-U:JUSTICE** | J-Befund zuerst, Score-Band nur wenn entscheidbar, kein Veto aus `?`, kein Gesamt-NICHT-PRÜFBAR |
+| 34 | `34_module_values.md` | PD-Direktlauf KIMVG | **PD** | gezählte Elemente einzeln mit Fundstelle, Referenzrahmen vor der Zählung, Teilwerte belegt, `?` statt Schätzung, Grenzfall benannt |
 
 ---
 
