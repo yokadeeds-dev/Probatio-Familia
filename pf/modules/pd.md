@@ -49,3 +49,6 @@ PD bewertet **Prozess**, nicht Inhalt (→ PV/PS-U) und nicht das Institutionen-
 
 ## Abgrenzung (kanonisch)
 > „PD bewertet, ob die Entscheidung SEC-J-konform getroffen wurde."
+
+## Werte *(Regellücke aus Testlauf 6 und 7)*
+Beleg, Rundung, `?`, offengelegte Zählgrößen, festgelegter Referenzrahmen, belegte Teilwerte und die Grenzfall-Angabe regelt `system/output-contract.md` §4d.

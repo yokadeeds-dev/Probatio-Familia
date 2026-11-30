@@ -48,3 +48,6 @@ PN bewertet **Framing, nicht Wahrheit** (→ PV) und nicht moralische Zulässigk
 
 ## Abgrenzung (kanonisch)
 > „PN bewertet, ob der Diskurs alle Perspektiven abbildet."
+
+## Werte *(Regellücke aus Testlauf 6 und 7)*
+Beleg, Rundung, `?`, offengelegte Zählgrößen, festgelegter Referenzrahmen, belegte Teilwerte und die Grenzfall-Angabe regelt `system/output-contract.md` §4d.

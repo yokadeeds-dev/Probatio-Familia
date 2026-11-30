@@ -215,6 +215,16 @@ Am Ende des Fachreports, vor dem PF-Trace, steht der Block **„Begriffe"**.
 | Flag, Pflicht-Flag (z. B. E0-FAIL) | Ein Warnvermerk im Bericht, der kein eigenes Verdikt ist; ein Pflicht-Flag steht immer dabei, wenn die Bedingung eintritt. |
 | Provolution | Das Rahmenwerk, aus dem die Methode stammt. |
 
+## 4d. Werte der Folgemodule PD, PI, PN, PP *(Regellücke aus Testlauf 6 und 7, 2026-11-30: dieselbe Eingabe ergab bei PD NICHT KONFORM (0,365) und DEFIZITÄR (0,55), bei PN STARK VERZERRT und EINSEITIG)*
+
+Die Regeln aus §4b Nr. 2–4 und 6 gelten **für alle Module mit SEC-J-Score**, nicht nur für PS-U: Jeder Wert hat Begründung und Beleg, steht auf 0,05 gerundet, fehlt er, steht `?` mit Grund (nie eine Schätzung), und die zweifache Rechnung mit `?` = 0 und `?` = 1 entscheidet, ob das Ergebnis gilt. Zusätzlich:
+
+1. **Zählgrößen offenlegen.** Wo ein Wert aus einer Zählung entsteht (PD: Verzerrungen, Widersprüche, Referenzrahmen; PI: Widersprüche und Bezugsregeln; PN: Verzerrungsmuster), nennt der Bericht **jedes gezählte Element einzeln mit Fundstelle**, nicht nur die Zahl. Ein Element ohne Fundstelle zählt nicht.
+2. **Referenzrahmen vor der Zählung festlegen.** Die Bezugsregeln (Nenner) werden **vor dem Zählen** als Liste benannt, mindestens drei, wie der Modul-Canon es verlangt, und danach nicht verändert. Der Nenner ist die Länge der Liste. So lässt sich „2 von 3“ nicht nachträglich zu „2 von 6“ machen.
+3. **Teilwerte einzeln belegen.** Setzt sich ein Wert aus Teilwerten zusammen (PD: DG-Stufe, Vollständigkeitsfaktor, J1–J4; PN: die vier J-Teile), steht jeder Teilwert mit Beleg und gerundet im Bericht.
+4. **Grenzfälle benennen.** Liegt der Score innerhalb von 0,05 einer Verdikt-Bandgrenze, steht „Grenzfall“ im Bericht, mit dem Befund, der das Band ändern würde. Das Verdikt selbst bleibt das der Rechnung.
+5. **Keine zweite Wertung.** Die Regeln erfinden keine Bänder für Einzelwerte und ändern keine Gewichte oder Schwellen des Canon.
+
 ---
 
 ## 5. Konsistenzregeln (gelten immer)
