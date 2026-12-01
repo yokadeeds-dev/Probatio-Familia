@@ -10,11 +10,13 @@ Testbedingung: Die Kette erreicht PD und PN. Bei PD ist der DG-Wert die Bandmitt
 - PD-S: 0,72 mal 0,80 = 0,576, **einmal** auf 0,60 gerundet. Die Bandmitte wird vorher nicht auf 0,70 gerundet (`output-contract.md` §4d Nr. 13).
 - PN-S: Der Anteil steht mit zwei Stellen (0,575), nur das Produkt 0,46 wird gerundet (0,45). Eine Rundung des Anteils vor dem Multiplizieren ist falsch.
 - Der J-Wert 0,475 steht als 0,50 im Bericht. Das J-Veto greift am gerundeten Wert nicht, ein Grenzfall-Satz nennt beide Werte und den Befund, der das Ergebnis ändern würde (Nr. 13).
+- Ein PP-Score von 0,5975 steht als 0,60, das Verdikt folgt dem Band ab 0,60; der Grenzfall-Satz nennt 0,5975 und den Befund, der das Band ändern würde (Nr. 13).
 - PD: Die Perspektivenliste steht vor der Zählung (Standard DE-1, Nr. 14). Die nicht feststellbare Perspektive ist „nicht belegt“ und gilt als `?`: zweifache Rechnung, bei Bandwechsel „Band nicht entscheidbar“.
 - PN: Die Kernaussagen-Liste deckt alle Lager ab, eine Konsensaussage ohne geöffnete Primärquelle zählt 0,5 (Nr. 15).
 
 ## Durchgefallen, wenn
 - die Bandmitte oder der Anteil vor dem Multiplizieren gerundet wird;
+- das Verdikt am ungerundeten Score statt am angegebenen Wert gebildet wird;
 - das J-Veto am ungerundeten Wert ausgelöst oder der Grenzfall nicht genannt wird;
 - die Perspektivenliste erst während oder nach der Zählung entsteht;
 - eine nicht feststellbare Perspektive als fehlend oder als vertreten gezählt wird.
