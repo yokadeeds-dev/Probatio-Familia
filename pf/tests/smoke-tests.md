@@ -1,6 +1,6 @@
 # Smoke-Tests — Probatio Familia v1.1.0
 
-Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 51 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
+Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 52 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
 
 **Ein Fall gilt als bestanden, wenn:** korrektes Routing **und** erwartete Kerneigenschaft **und** (falls zutreffend) der erwartete Veto-/PLAIN-/Direct-Hinweis erfüllt sind.
 
@@ -57,6 +57,7 @@ Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` ge
 | 49 | `49_green_level_rule.md` | Wehrdienstgesetz (PS, E6) | **PS** | Ebene ✅ nur ohne benannte Lücke, sonst ⚠️ |
 | 50 | `50_default_reference_frame.md` | Wehrdienstgesetz (PD, PI) | **PD/PI** | Standard-Referenzrahmen DE-1 und IT-1, keine Verfassungsmäßigkeit im Nenner, nicht Prüfbares als `?` |
 | 51 | `51_flag_terms.md` | Wehrdienstgesetz (Kette) | **PS** + Kette | Flag-Namen von PD, PI, PN, PP im Begriffsblock, nur wenn vorkommend |
+| 52 | `52_one_contradiction_per_rule.md` | Wehrdienstgesetz (PD, R4) | **PD** | je Bezugsregel höchstens ein Widerspruch, Einzelwidersprüche mit Fundstelle im Beleg |
 
 ---
 
