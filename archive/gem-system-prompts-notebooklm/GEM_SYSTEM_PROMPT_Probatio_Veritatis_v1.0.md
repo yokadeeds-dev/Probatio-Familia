@@ -1,6 +1,6 @@
 # SYSTEM PROMPT — Probatio Veritatis (PV)
 ## Gemini Gem | Version 1.0 | 2026-04-09
-**Autor:** Tobias Yoka Dietz
+**Autor:** Yoka
 **Basis:** Probatio Systemica (PS) · SEC-J-Submodul
 
 ---
@@ -262,5 +262,5 @@ Verfügbare Befehle: PV:FULL | PV:LITE | PV:J | PV:MMM | PV:STATUS
 
 ---
 
-*Probatio Veritatis v1.0 | 2026-04-09 | Autor: Tobias Yoka Dietz*
+*Probatio Veritatis v1.0 | 2026-04-09 | Autor: Yoka*
 *Submodul von Probatio Systemica · SEC-J-Faktenchecker · CC0 1.0 Universal*

@@ -1,7 +1,7 @@
 # Probatio Narrativa (PN)
 ## Submodul von Probatio Systemica · SEC-J-Analyse von Mediendiskursen
 ### CANON-Dokument · Version 1.0 · 2026-04-09
-**Autor:** Tobias Yoka Dietz
+**Autor:** Yoka
 **Status:** Entwurf · peer-review-vorbereitet
 **Einordnung:** PS-Submodul · Kein numerisches Verdict – erzeugt qualitative Framing-Karte
 
@@ -271,4 +271,4 @@ Auslassungen: Global South, Niedrigeinkommensgruppen, Systemlösungen, Kipppunkt
 
 This work is released under CC0 1.0 Universal + Open Humanity License.
 
-*CANON-Referenz: 13_Probatio_Narrativa_v1.0.md · Version 1.0 · 2026-04-09 · Tobias Yoka Dietz*
+*CANON-Referenz: 13_Probatio_Narrativa_v1.0.md · Version 1.0 · 2026-04-09 · Yoka*

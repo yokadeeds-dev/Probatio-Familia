@@ -1,7 +1,7 @@
 # Mikro-Makro-Maschine (MMM)
 ## Eigenständige Vor-Linse der Probatio-Systemica-Familie · Multi-Skalen-Analyse
 ### CANON-Dokument · Version 1.0 · 2026-06-04
-**Autor:** Tobias Yoka Dietz
+**Autor:** Yoka
 **Status:** Entwurf · Wiederbelebung der chronologisch ältesten Provolution-Komponente
 **Einordnung:** Vor-Linse · erzeugt Skalen-Karte + Perspektiven, KEIN numerisches Verdict · vorgeschaltet vor SEC/PS
 **Lauffähiger Handle:** **MiMaMa** (entschieden 2026-06-04 — Abgrenzung zum ESG-eingereichten modulinternen „MMM"-Matching M1/M2/M3; Repo-Priorität). Lauffähiger Gem: `GEM_PROMPTS/MiMaMa_1.0.0.md`, Befehle `MiMa:…`. Konzeptname in dieser Spec bleibt „MMM".
@@ -229,4 +229,4 @@ Die folgenden historischen Erweiterungen werden **nicht** in die wiederbelebte M
 
 This work is released under CC0 1.0 Universal + Open Humanity License.
 
-*Rekonstruiert aus Archiv-Chats: 6926930b (Startanweisung), 69289f88 (Verschmelzung E0→E1), 6931c8e7 (Maschine v2.0), 6933369c (7-Ebenen), 69337679 (3-Eimer-System), 69356b6a / 69355338 (MMM+SEC Master-Matrix), 693ba681 (Drift-Diagnose). · Version 1.0 · 2026-06-04 · Tobias Yoka Dietz*
+*Rekonstruiert aus Archiv-Chats: 6926930b (Startanweisung), 69289f88 (Verschmelzung E0→E1), 6931c8e7 (Maschine v2.0), 6933369c (7-Ebenen), 69337679 (3-Eimer-System), 69356b6a / 69355338 (MMM+SEC Master-Matrix), 693ba681 (Drift-Diagnose). · Version 1.0 · 2026-06-04 · Yoka*

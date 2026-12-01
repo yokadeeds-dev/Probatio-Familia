@@ -1,7 +1,7 @@
 # Probatio Institutionalis (PI)
 ## Submodul von Probatio Systemica · SEC-J-Audit von Institutionen
 ### CANON-Dokument · Version 1.0 · 2026-04-09
-**Autor:** Tobias Yoka Dietz  
+**Autor:** Yoka  
 **Status:** Entwurf · peer-review-vorbereitet  
 **Einordnung:** PS-Submodul · Gap-Analyse zwischen institutionellem Anspruch und Realität
 
@@ -276,4 +276,4 @@ See LICENSE.md for full details.
 
 ---
 
-*CANON-Referenz: 12_Probatio_Institutionalis_v1.0.md · Version 1.0 · 2026-04-09 · Tobias Yoka Dietz*
+*CANON-Referenz: 12_Probatio_Institutionalis_v1.0.md · Version 1.0 · 2026-04-09 · Yoka*

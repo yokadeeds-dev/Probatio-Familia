@@ -1,7 +1,7 @@
 # Probatio Veritatis (PV)
 ## Submodul von Probatio Systemica · Faktische Verifikation von Behauptungen
 ### CANON-Dokument · Version 2.0 · 2026-04-09
-**Autor:** Tobias Yoka Dietz
+**Autor:** Yoka
 **Vorgänger:** 07_Probatio_Veritatis_v1.0.md
 **Änderungen v1.0 → v2.0:**
 - C aufgespalten: C_ext (empirisch) + C_int (logisch)
@@ -363,7 +363,7 @@ CC0 1.0 Universal + Open Humanity License. See LICENSE.md.
 
 ---
 
-*CANON-Referenz: 07_Probatio_Veritatis_v2.0.md · Version 2.0 · 2026-04-09 · Tobias Yoka Dietz*
+*CANON-Referenz: 07_Probatio_Veritatis_v2.0.md · Version 2.0 · 2026-04-09 · Yoka*
 *Vorgänger: 07_Probatio_Veritatis_v1.0.md*
 
 ---

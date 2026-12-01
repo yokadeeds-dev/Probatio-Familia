@@ -2,6 +2,9 @@
 
 Details je Version stehen im Kopf von `agent/pf-real.md`.
 
+## 0.4.1 – 2026-12-01
+- Autor-Zeile auf „Yoka“ geändert (Namensregel). Kein inhaltlicher Eingriff.
+
 ## 0.4.0 – 2026-06-06
 - Trigger-Konsistenz-Regel (16), Quellen-Format-Pflicht (17), J-Veto vs. J-Flag (18), Banner-Position fest verankert. Anlass: Warken-Lauf.
 

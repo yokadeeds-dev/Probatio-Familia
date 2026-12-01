@@ -1,7 +1,7 @@
 # PS-Familie – Kanonische Übersicht
 ## Probatio Systemica · Alle Module · Single Source of Truth
 ### CANON-Dokument · Version 1.1 · 2026-05-11
-**Autor:** Tobias Yoka Dietz
+**Autor:** Yoka
 **Status:** Kanonisch · peer-review-vorbereitet
 
 **Änderungen 1.0 → 1.1 (Coding-Checker-Audit 2026-05-11):**
@@ -269,4 +269,4 @@ CC0 1.0 Universal + Open Humanity License. See LICENSE.md.
 ---
 
 *CANON-Referenz: 00_PS_Familie_Uebersicht.md · Version 1.0 · 2026-04-09*
-*Tobias Yoka Dietz · Single Source of Truth für alle PS-Module*
+*Yoka · Single Source of Truth für alle PS-Module*

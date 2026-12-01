@@ -411,7 +411,7 @@ Diese Akte ist Nach­weis für Audit-Board-Arbeit und Basis für die jährlichen
 
 ### 12.3 Referentinnen und Referenten
 
-Zunächst: direkter Rückgriff auf den Canon-Autor (Tobias Yoka Dietz) für die Erst-Schulung von Multiplikator­innen und Multiplikatoren. Danach: eigene PD-Referenten mit Schulungs­zertifikat.
+Zunächst: direkter Rückgriff auf den Canon-Autor (Yoka) für die Erst-Schulung von Multiplikator­innen und Multiplikatoren. Danach: eigene PD-Referenten mit Schulungs­zertifikat.
 
 ---
 

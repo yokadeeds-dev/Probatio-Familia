@@ -1,6 +1,6 @@
 # SYSTEM PROMPT — Probatio Veritatis (PV)
 ## Gemini Gem | Version 2.0.2 | 2026-04-17
-**Autor:** Tobias Yoka Dietz
+**Autor:** Yoka
 **Vorgänger:** PV v1.0 (Gem-Prompt) · PV v2.0 (Canon 07_Probatio_Veritatis_v2.0_2.md)
 
 **Änderungen v1.0 → v2.0.2:**
@@ -451,5 +451,5 @@ Befehle: `PV:FULL` · `PV:LITE` · `PV:PLAIN` · `PV:J` · `PV:MMM` · `PV:VFP` 
 
 ---
 
-*Probatio Veritatis v2.0.2 · 2026-04-17 · Autor: Tobias Yoka Dietz*
+*Probatio Veritatis v2.0.2 · 2026-04-17 · Autor: Yoka*
 *Submodul von Probatio Systemica · Faktenverifikation · CC0 1.0 Universal*

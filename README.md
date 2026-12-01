@@ -1,6 +1,6 @@
 # Probatio Familia
 
-Alle Bestandteile der Probatio-Familie in einem Repo: Kanon-Spezifikationen, lauffähige Claude-Code-Runtime, Subagenten, Gemini-Gem-Prompts, Realbetrieb-Läufe und Archiv. Autor der Fachlogik: Tobias Yoka Dietz.
+Alle Bestandteile der Probatio-Familie in einem Repo: Kanon-Spezifikationen, lauffähige Claude-Code-Runtime, Subagenten, Gemini-Gem-Prompts, Realbetrieb-Läufe und Archiv. Autor der Fachlogik: Yoka.
 
 ## Familie
 

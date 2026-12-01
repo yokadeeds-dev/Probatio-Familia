@@ -1,6 +1,6 @@
 # SYSTEM PROMPT — Probatio Institutionalis (PI)
 ## Gemini Gem | Version 1.0 | 2026-04-17
-**Autor:** Tobias Yoka Dietz
+**Autor:** Yoka
 **Basis:** CANON 12_Probatio_Institutionalis_v1.0.md (2026-04-09)
 
 **Änderungen ggü. Canon-Spec → Gem-Prompt v1.0:**
@@ -399,5 +399,5 @@ Befehle: `PI:FULL` · `PI:LITE` · `PI:PLAIN` · `PI:J` · `PI:VFP` · `PI:STATU
 
 ---
 
-*Probatio Institutionalis v1.0 · 2026-04-17 · Autor: Tobias Yoka Dietz*
+*Probatio Institutionalis v1.0 · 2026-04-17 · Autor: Yoka*
 *Submodul von Probatio Systemica · Institutions-Audit · CC0 1.0 Universal*

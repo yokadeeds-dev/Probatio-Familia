@@ -1,7 +1,7 @@
 # Probatio Temporalis (PT)
 ## Submodul von Probatio Systemica · Zeitreihen-Tracking und Score-Drift-Analyse
 ### CANON-Dokument · Version 1.0 · 2026-04-09
-**Autor:** Tobias Yoka Dietz
+**Autor:** Yoka
 **Einordnung:** PS-Meta-Modul · orchestriert PV, PD, PI, PN, PP über Zeit
 **Besonderheit:** PT hat keine eigene Prüflogik – es misst Score-Drift
 
@@ -263,4 +263,4 @@ CC0 1.0 Universal + Open Humanity License. See LICENSE.md.
 ---
 
 *CANON-Referenz: 15_Probatio_Temporalis_v1.0.md · Version 1.0 · 2026-04-09*
-*Tobias Yoka Dietz · Meta-Modul von Probatio Systemica*
+*Yoka · Meta-Modul von Probatio Systemica*

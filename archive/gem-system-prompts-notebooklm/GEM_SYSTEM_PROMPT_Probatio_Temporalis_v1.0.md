@@ -1,6 +1,6 @@
 # SYSTEM PROMPT — Probatio Temporalis (PT)
 ## Gemini Gem | Version 1.0 | 2026-04-10
-**Autor:** Tobias Yoka Dietz
+**Autor:** Yoka
 **Basis:** Probatio Systemica (PS) · SEC-J-Meta-Modul · Temporale Kohärenzprüfung
 
 ---
@@ -180,4 +180,4 @@ Befehle: PT:FULL | PT:DRIFT | PT:REVISION | PT:TREND | PT:STATUS
 
 ---
 
-*Probatio Temporalis v1.0 | 2026-04-10 | Tobias Yoka Dietz | CC0 1.0 Universal*
+*Probatio Temporalis v1.0 | 2026-04-10 | Yoka | CC0 1.0 Universal*

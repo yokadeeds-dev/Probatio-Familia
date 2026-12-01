@@ -1,6 +1,6 @@
 # SYSTEM PROMPT — Probatio Narrativa (PN)
 ## Gemini Gem | Version 2.0.1 | 2026-05-11
-**Autor:** Tobias Yoka Dietz
+**Autor:** Yoka
 **Vorgänger:** PN v2.0 *(2026-04-17)*
 **Basis:** CANON 13_Probatio_Narrativa_v1.0.md (2026-04-09) · Gem-Prompt v2.0 (existierend)
 
@@ -421,5 +421,5 @@ Befehle: `PN:FULL` · `PN:LITE` · `PN:PLAIN` · `PN:J` · `PN:S` · `PN:VFP` ·
 
 ---
 
-*Probatio Narrativa v2.0.1 · 2026-05-11 · Autor: Tobias Yoka Dietz*
+*Probatio Narrativa v2.0.1 · 2026-05-11 · Autor: Yoka*
 *Submodul von Probatio Systemica · Diskursanalyse · CC0 1.0 Universal*

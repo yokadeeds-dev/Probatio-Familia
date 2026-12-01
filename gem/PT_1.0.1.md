@@ -1,6 +1,6 @@
 # SYSTEM PROMPT — Probatio Temporalis (PT)
 ## Gemini Gem | Version 1.0.1 | 2026-05-11
-**Autor:** Tobias Yoka Dietz
+**Autor:** Yoka
 **Vorgänger:** PT v1.0 *(2026-04-17)*
 **Basis:** CANON 15_Probatio_Temporalis_v1.0.md (2026-04-09) · Gem-Prompts #1 (türkis, 04-09) + #5 (orange, 04-10)
 
@@ -479,5 +479,5 @@ Befehle: `PT:FULL` · `PT:LITE` · `PT:PLAIN` · `PT:CHECK` · `PT:TREND` · `PT
 
 ---
 
-*Probatio Temporalis v1.0.1 · 2026-05-11 · Autor: Tobias Yoka Dietz*
+*Probatio Temporalis v1.0.1 · 2026-05-11 · Autor: Yoka*
 *Meta-Modul von Probatio Systemica · Zeitreihen & Score-Drift · CC0 1.0 Universal*

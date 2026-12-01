@@ -267,6 +267,6 @@ Verfügbare Befehle: PS:FULL | PS:LITE | PS:J | PS:STATUS
 
 ---
 
-*Probatio Systemica Universal v1.1 | 2026-03-29 | Autor: Tobias Yoka Dietz*
+*Probatio Systemica Universal v1.1 | 2026-03-29 | Autor: Yoka*
 *Domänenunabhängig. Provolution-frei. SEC-J mit MMM.*
 *Korrekturen: E/C-Formeln mit Pflichtschritten und Beispielen · Normativitätsregel präzisiert*

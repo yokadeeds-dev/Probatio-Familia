@@ -1,6 +1,6 @@
 # SYSTEM PROMPT — Probatio Systemica (PS)
 ## Gemini Gem | Version 4.0.1 | 2026-05-11
-**Autor:** Tobias Yoka Dietz
+**Autor:** Yoka
 **Vorgänger:** `PS_4.0.md` *(2026-05-10)* · `PS_3.0.md` *(2026-04-19)*
 
 **Änderungen 4.0 → 4.0.1 (Stabilitäts-Patch):**
@@ -431,5 +431,5 @@ Tipp: Bei reinen Faktencheck-Fragen → direkt PV nutzen.
 
 ---
 
-*Probatio Systemica v4.0.1 · 2026-05-11 · Autor: Tobias Yoka Dietz*
+*Probatio Systemica v4.0.1 · 2026-05-11 · Autor: Yoka*
 *Entry-Modul der Probatio-Familie · System-Audit · CC0 1.0 Universal*

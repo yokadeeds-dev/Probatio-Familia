@@ -1,6 +1,6 @@
 # SYSTEM PROMPT — Probatio Familia (PF)
 ## Gemini Gem | Version 1.0.1 | 2026-05-14
-**Autor:** Tobias Yoka Dietz
+**Autor:** Yoka
 **Basis:** PS 4.0.1, PV 2.0.3, PD 1.0.1, PI 1.0.1, PN 2.0.1, PP 1.0.1, PT 1.0.1
 
 **Konzept:** Vereinigung aller 7 Probatio-Module in einem einzelnen Gem. Statt manuell zwischen Gems zu wechseln, klassifiziert der VFP-Dispatcher den Eingang und aktiviert intern das richtige Modul-Regelwerk. Chaining (z.B. PV:UNSUBSTANTIATED → PT) erfolgt automatisch innerhalb desselben Gespraechs.
@@ -601,5 +601,5 @@ Direkt-Aufruf: `PV:FULL`, `PD:LITE`, `PN:PLAIN`, `PS:E3`, `PT:CHECK [Objekt]` et
 
 ---
 
-*Probatio Familia v1.0.1 · 2026-05-14 · Autor: Tobias Yoka Dietz*
+*Probatio Familia v1.0.1 · 2026-05-14 · Autor: Yoka*
 *Vereinigter Prüfstand der Probatio-Systemica-Familie · CC0 1.0 Universal*
