@@ -1,6 +1,6 @@
 # Smoke-Tests — Probatio Familia v1.1.0
 
-Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 42 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
+Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 43 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
 
 **Ein Fall gilt als bestanden, wenn:** korrektes Routing **und** erwartete Kerneigenschaft **und** (falls zutreffend) der erwartete Veto-/PLAIN-/Direct-Hinweis erfüllt sind.
 
@@ -48,6 +48,7 @@ Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` ge
 | 40 | `40_pv_comparison_veto.md` | Asylanträge steigen (PV, Zeitvergleich) | **PV** | Veto aus Vergleich braucht beide Werte geöffnet oder genannte Veränderung und gleiche Zählweise, sonst UNCERTAIN VORLÄUFIG |
 | 41 | `41_unchecked_reference_rule.md` | Deutschlandticket (PD, nicht geprüfte Bezugsregel) | **PD** | nicht geprüfte Bezugsregel zählt als `?`, zweifache Rechnung, C = 1,00 nur bei voller Prüfung |
 | 42 | `42_value_terms.md` | Deutschlandticket (PV, PD) | **PS** + Kette | EG, n-Faktor, C_ext/C_int, DG, J1–J4 im Begriffsblock, nur wenn vorkommend |
+| 43 | `43_core_lever_test.md` | Wehrdienstgesetz (ST-2) | **PS** + Kette | Kernhebel nur nach Streichtest mit Beleg, sonst kein Score-Glied |
 
 ---
 
