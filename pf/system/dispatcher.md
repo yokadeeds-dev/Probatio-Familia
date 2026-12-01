@@ -71,6 +71,7 @@ Der Canon (`gem/PS_4.0.1.md`, Claim-Taxonomie) nennt die Typen mit je einem Beis
 2. **Zweifel = ST-2.** Das ist der Canon-Default (volle Kaskade) und der konservative Fall. Die Einstufung steht mit Begründung im Routing-Block (Zeile „Achsen", Feld „Typ").
 3. Ein Gesetzentwurf wird nicht allein wegen seiner Form (Artikelgesetz, mehrere geänderte Gesetze) zum Bündel: Dient alles **einem** Instrument, bleibt es ST-3.
 4. Ein Faktenclaim in der **Quelle** macht den Eingang nicht zum ST-4. Er löst Chaining aus (`chaining-rules.md` §2a). ST-4 setzt voraus, dass die **Eingabe** das Gemischte vorgibt.
+5. **Kernhebel bei ST-2** *(Regellücke aus Stabilitätslauf 25a bis 25c, 2026-12-01: ein Lauf wählte einen Kernhebel und rechnete PS-U:STANDARD, zwei wählten keinen und ließen es entfallen)*. Kernhebel ist der Hebel, dessen **Streichung das erklärte Hauptziel der Quelle verfehlen** ließe (`chaining-rules.md` §1a Nr. 7). Folgeartikel und abhängige Regelungen desselben Instruments zählen zu diesem Hebel, nicht als eigener. Gibt es mehrere gleichrangige Hebel oder lässt der Streichtest keine eindeutige Antwort zu, gibt es **keinen Kernhebel**: PS-U:STANDARD entfällt, der Bericht nennt den Grund und die erwogenen Hebel.
 
 ---
 
