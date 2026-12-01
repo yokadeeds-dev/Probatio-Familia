@@ -220,6 +220,10 @@ Am Ende des Fachreports, vor dem PF-Trace, steht der Block **„Begriffe"**.
 | Institutionstyp IT-1 bis IT-4 (PI) | Die Art der geprüften Institution: IT-1 Behörde, IT-2 internationale Organisation, IT-3 Zivilgesellschaft, IT-4 Unternehmen mit öffentlichem Auftrag. |
 | Diskurstyp NT-1 bis NT-4 (PN) | Die Art des geprüften Diskurses: NT-1 Medien, NT-2 Politik, NT-3 Wissenschaftskommunikation, NT-4 Kampagne. |
 | Claim-Typ CL-1 bis CL-4 (PV) | Die Art der geprüften Behauptung: CL-1 Zahl, CL-2 Ursache-Wirkung, CL-3 Wertung mit Tatsachenkern, CL-4 zusammengesetzt. |
+| EG-1 bis EG-4 (PV) | Der Evidenzgrad einer Quelle: EG-1 Metaanalyse, EG-2 Primärstudie oder amtliche Statistik, EG-3 Sekundärquelle, EG-4 keine Quelle. |
+| n, n-Faktor (PV) | n ist die Zahl unabhängiger geöffneter Belege. Der n-Faktor senkt den Wert S, wenn es nur einen oder zwei gibt (n = 1: 0,55, n = 2: 0,80, ab n = 3: 1,00). |
+| C_ext, C_int | C_ext ist die Übereinstimmung mit anderen Belegen oder Traditionen (extern), C_int die logische Widerspruchsfreiheit in der Sache selbst (intern). |
+| DG-1 bis DG-4, J1–J4 (PD) | DG ist die Dokumentationslage des Entscheidungswegs (DG-1 mehrere Gutachten mit Anhörung und Folgenabschätzung, DG-4 keine Evidenzbasis). J1 bis J4 sind die Teile des J-Werts: Interessenkonflikt, Beteiligung, Verteilungswirkung, Schutz Verletzlicher. |
 | R16, R17 | Zwei zusätzliche Prüfpunkte bei der Achse Gerechtigkeit: R16 prüft die Folgewirkungen zweiter Ordnung auf Gerechtigkeit (E5), R17 ob die Maßnahme Macht konzentriert (E8). |
 | S-Cap UG-3, Transparenzdefizit | Weil kaum Betriebsdaten vorliegen, darf der Wert S höchstens die Stufe UG-3 erreichen, und der Bericht vermerkt ein Transparenzdefizit. |
 | Provolution | Das Rahmenwerk, aus dem die Methode stammt. |
