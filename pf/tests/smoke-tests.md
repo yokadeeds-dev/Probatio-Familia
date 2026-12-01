@@ -1,6 +1,6 @@
 # Smoke-Tests — Probatio Familia v1.1.0
 
-Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 37 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
+Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 38 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
 
 **Ein Fall gilt als bestanden, wenn:** korrektes Routing **und** erwartete Kerneigenschaft **und** (falls zutreffend) der erwartete Veto-/PLAIN-/Direct-Hinweis erfüllt sind.
 
@@ -43,6 +43,7 @@ Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` ge
 | 35 | `35_pp_trigger.md` | KI-Asylpläne (zwei Güter) / Förderprogramm (ein Gut) | **PP** | PP feuert nur mit drei Merkmalen (zwei Güter, Rechtfertigungsformel, tragend), Doppelfeuer mit PN erlaubt, fehlendes Merkmal im Grund |
 | 36 | `36_codes_and_pages.md` | KI-Asylpläne (Kette, PDF-Quelle) | **PS** + Kette | Kürzel (DE, IT, NT, CL, R16/R17, MMM, Score-Band, S-Cap) im Begriffsblock, Lesestand mit Zählweise und Gesamtzahl |
 | 37 | `37_pp_c_combination.md` | KI-Asylpläne (Kette, PP) | **PS** + Kette | PP: C = Mittel aus C_ext und C_int, einzeln genannt, als Auslegung gekennzeichnet, Grenzfall mit alternativer Verknüpfung |
+| 38 | `38_veto_scope.md` | KI-Asylpläne (Kette, PV-Veto) | **PS** + Kette | Veto zuoberst mit Scope, externe Kette läuft trotz Veto weiter, intern Abbruch |
 
 ---
 

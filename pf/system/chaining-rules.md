@@ -10,14 +10,14 @@ Chaining = **sequenzieller Modulwechsel**. Nach jedem Modul-Durchlauf läuft ein
 - **Sequenziell, nie parallel.** Modul A muss seinen Durchlauf (inkl. Verdikt) abschließen, bevor Modul B startet.
 - **Ein Trigger → ein nächstes Modul.** Mehrere Trigger werden **nacheinander** abgearbeitet (A→B→C), nicht gebündelt. Abarbeiten heißt **ausführen**, nicht auflisten (§1a).
 - **PT orchestriert.** PT kann Modulwechsel **empfehlen**, prüft aber selbst nie als Primärinstanz und entscheidet nie das Sach-Verdikt.
-- **Abbruch bei Veto.** Greift in irgendeinem Glied ein Veto, endet die Kette dort; das Veto dominiert die Gesamtausgabe.
+- **Veto und Kette** *(Regellücke aus dem Testlauf 2026-11-30, DEC 38)*. Ein Veto in einem Glied bestimmt **dessen Verdikt** und dominiert die Gesamtausgabe (steht zuoberst). **Intern** (Provolution) endet die Kette dort. **Extern** (Standard) läuft sie weiter, alle ausgelösten Trigger werden als Glieder ausgeführt (`invariants.md` §2a, §1a Nr. 6); ein Veto in einem Glied ersetzt kein anderes Glied. Das Veto gilt für den Scope seines Glieds (Claim, Maßnahme, Argument) und wird bei jedem anderen Glied, das denselben Gegenstand berührt, genannt.
 
 ## 1a. Umfang und Reihenfolge der Kette *(Regellücke aus dem Testlauf 2026-11-28)*
 
 1. **Alle ausgelösten Trigger laufen.** Jeder Trigger, der im Chaining-Check feuert, wird als eigenes Glied ausgeführt. „Trigger: …, nicht ausgeführt" oder eine Rückfrage „soll ich die Kette ausführen?" ersetzt das nicht. Kann ein Glied nicht laufen (Quelle nicht greifbar, Modul-VFP scheitert), steht es trotzdem im Bericht, mit VORLÄUFIG (`invariants.md` §3a Nr. 6) oder NICHT PRÜFBAR und Grund.
 2. **Scope je Glied.** Der Trigger benennt, was das Glied prüft (isolierter Claim, Framing-Aspekt, Institution, Achse). Das Glied prüft nur diesen Scope, nicht das Prüfobjekt erneut.
-3. **Reihenfolge.** Zuerst die Module mit Veto (**PS-U:JUSTICE, PV, PP**), weil ein Veto die Kette beendet (§1). Danach **PS-U:STANDARD** (falls Glied nach Nr. 7), dann die übrigen in der Reihenfolge der Trigger-Tabelle §2 (PD, PI, PN), **PT zuletzt**. Das ändert keine Verdikte, es vermeidet nur Arbeit nach einem Veto.
-4. **Warteschlange.** Trigger, die ein Glied selbst auslöst, werden hinten angehängt und in derselben Reihenfolgeregel abgearbeitet. Die Kette endet nach §5 (Veto, keine Trigger mehr, Zyklus). Ein Zyklus ist ein bereits durchlaufenes Modul mit **gleichem Scope**.
+3. **Reihenfolge.** Zuerst die Module mit Veto (**PS-U:JUSTICE, PV, PP**), damit ein Veto früh feststeht und oben im Bericht stehen kann (§1). Danach **PS-U:STANDARD** (falls Glied nach Nr. 7), dann die übrigen in der Reihenfolge der Trigger-Tabelle §2 (PD, PI, PN), **PT zuletzt**. Das ändert keine Verdikte; intern vermeidet es Arbeit nach einem Abbruch.
+4. **Warteschlange.** Trigger, die ein Glied selbst auslöst, werden hinten angehängt und in derselben Reihenfolgeregel abgearbeitet. Die Kette endet nach §5 (Veto nur intern, keine Trigger mehr, Zyklus). Ein Zyklus ist ein bereits durchlaufenes Modul mit **gleichem Scope**.
 5. **Quelle.** Jedes Glied nennt seine Quelle und den Lesestand im eigenen Abschnitt (`invariants.md` §3a gilt je Glied). Welche Quellen ein Glied braucht, regelt Nr. 8.
 6. **Prüfkontext.** Intern endet die Kette nach einem Abbruch (`invariants.md` §2a). Extern läuft sie vollständig.
 7. **PS-U ist das Score-Glied der Einzelmaßnahme** *(Regellücke aus dem Testlauf 2026-11-28)*. PS bewertet die Kaskade, die SEC-J-Score-Bewertung leistet PS-U (`ps.md`, Kopf). Ist das Prüfobjekt oder ein abgrenzbarer Teil davon eine Einzelmaßnahme (ST-3), läuft der in V4 bestimmte PS-U-Modus **einmal** als Glied mit dem Scope „Maßnahme als Ganzes":
@@ -133,7 +133,7 @@ Im Fachreport bekommt jedes verkettete Modul einen **eigenen abgeschlossenen Abs
 ## 5. Abbruch- und Endbedingungen
 
 Die Kette endet, wenn:
-1. ein **Veto** greift (sofortiger Abbruch, Veto dominiert), **oder**
+1. ein **Veto** greift **und** der Kontext ist intern (Abbruch, Veto dominiert; extern läuft die Kette weiter, siehe §1), **oder**
 2. **kein** weiterer Trigger feuert (alle Aspekte bedient), **oder**
 3. ein **Zyklus** droht (ein bereits durchlaufenes Modul würde mit gleichem Scope erneut betreten) — dann Stopp mit Hinweis statt Schleife.
 
