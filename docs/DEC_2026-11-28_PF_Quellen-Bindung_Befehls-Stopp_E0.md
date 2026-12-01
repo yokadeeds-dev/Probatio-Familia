@@ -104,7 +104,7 @@ Der zweite KIMVG-Lauf aus dieser Memory (→ PD, Score 0,48) widerspricht dem PS
     2. **„S < EG-3“ (PV, UNSUBSTANTIATED):** S < 0,35, die Untergrenze des EG-3-Bands (`pv.md` Nr. 2).
     3. **Veto aus `?` bei JUSTICE:** Kein Veto. Das J-Veto folgt nur dem belegten J, ein Score-Band unter 0,40 allein aus `?` = 0 löst keines aus (`output-contract.md` §4b Nr. 5, `psu-justice.md`).
     4. **PP, Verknüpfung von C_ext und C_int:** ungewichtetes Mittel, mit Nennung der Einzelwerte und, im Grenzfall, der Alternative „niedrigerer der beiden Werte“ (`output-contract.md` §4d Nr. 6).
-    Die Runtime ändert sich nicht. Offen bleibt nur, diese vier Auslegungen im Provolution-Repo (`canon/de/`) nachzuziehen, damit Canon und PF nicht auseinanderlaufen. Das Provolution-Repo wurde in dieser Session nicht gelesen oder geändert.
+    Die Runtime ändert sich nicht. Die vier Auslegungen sind im Provolution-Repo nachgezogen (PR 57, `canon/decisions/DEC_2026-12-01_pf_canon_klarstellungen.md`, drei Klarstellungs-Blöcke in `canon/de/`). Gewichte, Schwellen und Bänder blieben unverändert, der Konsistenz-Audit (`--ci`) des Provolution-Repos besteht vorher und nachher. Damit gibt es keine offenen Canon-Fragen aus den Testläufen.
 
 ---
 
