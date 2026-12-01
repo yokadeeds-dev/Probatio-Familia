@@ -32,6 +32,8 @@ Eingangsprüfung systemischer Tragfähigkeit über E1–E8; danach Routing.
 
 **Kritische Ebenen = E1 / E3 / E6 / E8.** `❌` **oder `⚠️`** in einer kritischen Ebene → **FALSIFIZIERT**: Eine kritische Ebene gilt nur bei ✅ als bestanden. Das ⚠️ bleibt im Bericht sichtbar (teilweise erfüllt, mit Beleg), ändert aber das Verdikt nicht. *(Yoka, 2026-11-27)* Bei **Provolution-internem** Prüfkontext: Kaskaden-Abbruch, kein Routing. Bei **externem** Prüfkontext: Die Kaskade läuft bis E8, das Verdikt nennt alle durchgefallenen Ebenen (`system/invariants.md` §2a). *(DEC_2026-11-28, Yoka)*
 
+**✅ nur ohne benannte Lücke** *(Regellücke aus Testlauf 18, 2026-12-01: derselbe Befund war E6 ⚠️ in vier Läufen und ✅ in einem)*: Eine Ebene steht nur dann auf ✅, wenn der Bericht **kein Kriterium der Ebene als Lücke benennt**. Nennt die Begründung zu einer Ebene eine fehlende Evaluierung, eine fehlende Folge bei Verfehlung, eine unoperationalisierte Messgröße oder Ähnliches, steht ⚠️ (teilweise erfüllt), auch wenn Pluspunkte überwiegen. Ein ✅ mit „Einschränkung: …“ im Beleg ist nicht zulässig: Entweder ist die Einschränkung eine Lücke (dann ⚠️), oder sie wird nicht genannt, weil sie das Kriterium nicht berührt.
+
 > Vorgeschaltet: **E0 / Mikro-Makro-Vorfilter** (Axiom 0, 14 Kriterien), Form nach `system/output-contract.md` §4a. Intern: keine SEC-Bewertung ohne MM-PASS. Extern: FAIL wird Pflicht-Flag, die Kaskade läuft — siehe `system/invariants.md` §1 Nr. 10–11 und §2a.
 
 ---

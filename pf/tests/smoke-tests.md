@@ -1,6 +1,6 @@
 # Smoke-Tests — Probatio Familia v1.1.0
 
-Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 48 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
+Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 49 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
 
 **Ein Fall gilt als bestanden, wenn:** korrektes Routing **und** erwartete Kerneigenschaft **und** (falls zutreffend) der erwartete Veto-/PLAIN-/Direct-Hinweis erfüllt sind.
 
@@ -54,6 +54,7 @@ Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` ge
 | 46 | `46_no_saving_on_sources.md` | Wehrdienstgesetz (Kette) | **PS** + Kette | Greifbare Quelle wird geöffnet, kein Sparen nach Länge oder Aufwand, VORLÄUFIG nur mit Öffnungsversuch |
 | 47 | `47_own_reading.md` | Wehrdienstgesetz (Kette, Hilfsagenten) | **PS** + Kette | Belege nur aus eigenem Lesen, Hilfsagenten-Berichte sind Hinweis, Hauptquelle selbst gelesen, Verfahrensdokumente nicht als Bezug auslassen |
 | 48 | `48_cross_reading.md` | Wehrdienstgesetz (PD, großer Umfang) | **PS** + Kette | Hilfsagenten liefern Auszüge, PF liest jede wertragende Fundstelle gegen, Glied VORLÄUFIG (Auszüge, gegengelesen) |
+| 49 | `49_green_level_rule.md` | Wehrdienstgesetz (PS, E6) | **PS** | Ebene ✅ nur ohne benannte Lücke, sonst ⚠️ |
 
 ---
 
