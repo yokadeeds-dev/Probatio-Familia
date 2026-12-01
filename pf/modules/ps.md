@@ -58,7 +58,7 @@ Chaining in die zuständigen Sub-/Fachmodule (`system/chaining-rules.md`): **int
 ---
 
 ## Typische Chaining-Trigger
-faktisch→**PV** · Beschluss/Prozess→**PD** · Mandat/Macht (E8)→**PI** · Framing→**PN** · Wertkonflikt→**PP** · Drift→**PT** · Achse 1–9→**PS-U:STANDARD** · Achse 10→**PS-U:JUSTICE** · Sub-Gem-Domäne erkannt → Zielmodul (inline).
+faktisch→**PV** · Beschluss/Prozess→**PD** · Mandat/Macht (E8)→**PI** · Framing→**PN** · Wertkonflikt→**PP** · Drift→**PT** · Achse 1–9→**PS-U:STANDARD** · Achse 10→**PS-U:JUSTICE** · Sub-Gem-Domäne erkannt → Zielmodul (als eigenes Glied, sequenziell).
 
 ## Grenzen
 PS bewertet **Eintritt (Kaskade) + Routing**, nicht die SEC-J-Detail-Score-Bewertung (→ PS-U), keine Einzelfakten (→ PV). Werkzeug, nicht Schiedsrichter.

@@ -56,7 +56,7 @@ Syntax: `MODUL:MODUS "Eingabe"`. Springt **direkt** ins Modul, ohne Dispatcher-K
 Jedes `MODUL:MODUS` ist zulässig, solange `MODUL` aus der abgeschlossenen Liste stammt. Veto-Invarianten bleiben im Direktmodus aktiv.
 
 ### Universelle Modi (für jedes Modul `[X]`)
-`[X]:FULL` (voller Begründungspfad) · `[X]:LITE` (Verdict + Score + 1-Satz-Kern) · `[X]:PLAIN` (Laiensprache, ≤250 Wörter, PN/PP ≤300, kein Fachjargon) · `[X]:J` (nur J-Analyse) · `[X]:VFP` (nur Vorfilter-Artefakt) · `[X]:STATUS` (Prüfstand).
+`[X]:FULL` (voller Begründungspfad) · `[X]:LITE` (Verdict + Score + 1-Satz-Kern) · `[X]:PLAIN` (Modus PLAIN: Laiensprache, ≤250 Wörter, PN/PP ≤300, kein Fachjargon; die Kurzfassung in `PF:AUTO` hat dagegen 1–4 Sätze, siehe `output-contract.md`) · `[X]:J` (nur J-Analyse) · `[X]:VFP` (nur Vorfilter-Artefakt) · `[X]:STATUS` (Prüfstand).
 
 > `PV:EXPERT` / `PP:EXPERT` sind spec-interne Synonyme für `[X]:FULL` — die PF-Konvention ist **`[X]:FULL`**.
 

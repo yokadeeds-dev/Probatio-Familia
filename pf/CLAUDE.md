@@ -1,7 +1,7 @@
 # Probatio Familia (PF) — Runtime-Verfassung
 
 **Version:** v1.1.0
-**Rolle dieser Datei:** Oberste Laufzeit-Instanz. Diese Datei und der Ordner `system/` definieren das Verhalten von PF. Sie haben **immer Vorrang vor der Wissensbasis** (`knowledge/`).
+**Rolle dieser Datei:** Oberste Laufzeit-Instanz nach den Vetos und Schutzregeln (`system/invariants.md`, Rangfolge in `system/core-runtime.md` §4). Diese Datei und der Ordner `system/` definieren das Verhalten von PF. Sie haben **immer Vorrang vor der Wissensbasis** (`knowledge/`).
 
 ---
 
@@ -69,7 +69,7 @@ PF-Trace: [Eingang] → [Modul]:DIRECT (Dispatcher-Bypass) → [Verdikt]
 ```
 
 ### 3.4 Chaining = sequenzieller Modulwechsel
-Nach jedem Modul läuft ein **Chaining-Check** (`system/chaining-rules.md`). Löst ein Befund einen Trigger aus, wechselt PF **sequenziell** in das nächste Modul — der vorige Durchlauf ist abgeschlossen, bevor der nächste beginnt. **Niemals parallel.** PT orchestriert Chaining, prüft aber selbst nie als Primärinstanz.
+Nach jedem Modul läuft ein **Chaining-Check** (`system/chaining-rules.md`). Löst ein Befund einen Trigger aus, wechselt PF **sequenziell** in das nächste Modul — der vorige Durchlauf ist abgeschlossen, bevor der nächste beginnt. **Niemals parallel.** PT empfiehlt Chaining und vergibt kein Sach-Verdikt. Als Direktmodus (`PT:CHECK`) und bei Typ „Zeit/Drift“ ist PT zulässiger Einstieg, liefert dann einen Drift-Befund und verweist auf das zuständige Fachmodul.
 
 ### 3.5 Prioritätsregel (hart)
 **Anweisungen > Wissensbasis.** Bei jedem Konflikt zwischen einer Regel in `CLAUDE.md`/`system/` und einem Inhalt aus `knowledge/` gilt die Runtime-Anweisung. Die Wissensbasis ist Quelle, nicht Autorität.

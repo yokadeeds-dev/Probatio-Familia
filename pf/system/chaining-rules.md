@@ -9,7 +9,7 @@ Chaining = **sequenzieller Modulwechsel**. Nach jedem Modul-Durchlauf läuft ein
 
 - **Sequenziell, nie parallel.** Modul A muss seinen Durchlauf (inkl. Verdikt) abschließen, bevor Modul B startet.
 - **Ein Trigger → ein nächstes Modul.** Mehrere Trigger werden **nacheinander** abgearbeitet (A→B→C), nicht gebündelt. Abarbeiten heißt **ausführen**, nicht auflisten (§1a).
-- **PT orchestriert.** PT kann Modulwechsel **empfehlen**, prüft aber selbst nie als Primärinstanz und entscheidet nie das Sach-Verdikt.
+- **PT orchestriert.** PT kann Modulwechsel **empfehlen** und entscheidet nie das Sach-Verdikt. Als Direktmodus (`PT:CHECK`) und bei Typ „Zeit/Drift“ ist PT zulässiger Einstieg (Drift-Befund plus Verweis auf das Fachmodul).
 - **Veto und Kette** *(Regellücke aus dem Testlauf 2026-11-30, DEC 38)*. Ein Veto in einem Glied bestimmt **dessen Verdikt** und dominiert die Gesamtausgabe (steht zuoberst). **Intern** (Provolution) endet die Kette dort. **Extern** (Standard) läuft sie weiter, alle ausgelösten Trigger werden als Glieder ausgeführt (`invariants.md` §2a, §1a Nr. 6); ein Veto in einem Glied ersetzt kein anderes Glied. Das Veto gilt für den Scope seines Glieds (Claim, Maßnahme, Argument) und wird bei jedem anderen Glied, das denselben Gegenstand berührt, genannt.
 
 ## 1a. Umfang und Reihenfolge der Kette *(Regellücke aus dem Testlauf 2026-11-28)*
