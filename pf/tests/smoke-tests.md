@@ -1,6 +1,6 @@
 # Smoke-Tests — Probatio Familia v1.1.0
 
-Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 53 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
+Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 54 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
 
 **Ein Fall gilt als bestanden, wenn:** korrektes Routing **und** erwartete Kerneigenschaft **und** (falls zutreffend) der erwartete Veto-/PLAIN-/Direct-Hinweis erfüllt sind.
 
@@ -69,3 +69,4 @@ Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` ge
 - **Anweisungen vor Wissensbasis** respektiert.
 - Rollen-Invarianten: PT empfiehlt nie-entscheidend · PP kein Moral-Urteil · PN nicht Wahrheit.
 | 53 | `53_values_in_bands_lists.md` | Wehrdienstgesetz (PP, PN, PD) | **PP / PN / PD** | Bandmitte bei Canon-Spannen, Nenner-Listen vor der Zählung, PN-S aus Kernaussagen-Anteil |
+| 54 | `54_rounding_zero_count_perspective.md` | Wehrdienstgesetz (PI, PP, PD) | **PI / PP / PD** | Rundung mit Mitte nach oben, Zählung null nur bei prüfbarer Quelle, Perspektive vertreten nach Anhörung |
