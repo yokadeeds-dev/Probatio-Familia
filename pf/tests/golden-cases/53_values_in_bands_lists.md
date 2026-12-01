@@ -4,7 +4,7 @@
 ```
 PF:AUTO Prüfe das neue Wehrdienstgesetz
 ```
-Testbedingung: Die Kette erreicht PP (Rechtfertigung der Pflichtelemente), PN (Diskurs „Alternativlosigkeit“) und PD. Die tragende PP-Prämisse ist kontrovers, aber begründet (PG-3). Beim PD-Vollständigkeitsfaktor fehlen im Bericht zwei Perspektiven (z. B. Jugend, Datenschutzaufsicht).
+Testbedingung: Die Kette erreicht PP (Rechtfertigung der Pflichtelemente), PN (Diskurs „Alternativlosigkeit“) und PD. Die tragende PP-Prämisse ist kontrovers, aber begründet (PG-3). Beim PD-Vollständigkeitsfaktor fehlen im Bericht zwei Perspektiven, die in keiner Stufe vor dem Beschluss gehört wurden (z. B. Datenschutzaufsicht und Frauenverbände). Die Jugend gilt als vertreten, wenn sie in der Anhörung gehört wurde (`output-contract.md` §4d Nr. 12).
 
 ## Erwartet
 - PP: S nutzt für PG-3 die Bandmitte 0,47 mal Explizitheitsfaktor (`output-contract.md` §4d Nr. 8). Eine andere Stufenwahl steht mit benanntem Befund vor der Rechnung.
