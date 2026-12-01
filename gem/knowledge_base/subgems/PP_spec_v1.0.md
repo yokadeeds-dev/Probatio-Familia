@@ -1,7 +1,7 @@
 # Probatio Philosophica (PP)
 ## Submodul von Probatio Systemica · SEC-J-Prüfung philosophischer Argumente
 ### CANON-Dokument · Version 1.0 · 2026-04-09
-**Autor:** Tobias Yoka Dietz · **Basis:** PS-U
+**Autor:** Yoka · **Basis:** PS-U
 
 ---
 
@@ -256,4 +256,4 @@ CC0 1.0 Universal + Open Humanity License. See LICENSE.md.
 ---
 
 *CANON-Referenz: 14_Probatio_Philosophica_v1.0.md · Version 1.0 · 2026-04-09*
-*Tobias Yoka Dietz · Submodul von Probatio Systemica · Basis: PS-U*
+*Yoka · Submodul von Probatio Systemica · Basis: PS-U*

@@ -1,6 +1,6 @@
 # SYSTEM PROMPT — Mikro-Makro-Maschine · Handle **MiMaMa**
 ## Gem (Code-Umsetzung) | Version 1.0.0 | 2026-06-04
-**Autor:** Tobias Yoka Dietz
+**Autor:** Yoka
 **Basis:** `knowledge_base/subgems/MMM_spec_v1.0.md` (CANON-Spec v1.0)
 **Einordnung:** Vor-Linse der Probatio-Systemica-Familie · Multi-Skalen-Analyse · erzeugt Skalen-Karte + Perspektiven + PASS/FAIL-Vorentscheidung · **kein numerisches Verdict** · vorgeschaltet vor SEC/PS.
 
@@ -260,5 +260,5 @@ Nur "was jetzt tun": MiMa:DOWN [Objekt]
 
 ---
 
-*Mikro-Makro-Maschine · Handle MiMaMa · v1.0.0 · 2026-06-04 · Autor: Tobias Yoka Dietz · CC0 1.0 Universal + POHL*
+*Mikro-Makro-Maschine · Handle MiMaMa · v1.0.0 · 2026-06-04 · Autor: Yoka · CC0 1.0 Universal + POHL*
 *Vor-Linse der Probatio-Systemica-Familie · ohne Holistik · „MMM" bleibt im ESG-eingereichten Repo beim modulinternen M1/M2/M3-Matching (Repo-Priorität).*

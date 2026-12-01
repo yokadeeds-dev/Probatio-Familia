@@ -1,7 +1,7 @@
 # Probatio Veritatis (PV)
 ## Submodul von Probatio Systemica · Faktische Verifikation von Behauptungen
 ### CANON-Dokument · Version 1.0 · 2026-04-09
-**Autor:** Tobias Yoka Dietz  
+**Autor:** Yoka  
 **Status:** Entwurf · peer-review-vorbereitet  
 **Einordnung:** PS-Submodul · anwendbar auf alle Domänen · Provolution-Klimamodul als Referenzimplementierung
 
@@ -282,4 +282,4 @@ See [LICENSE.md](../LICENSE.md) for full details.
 
 ---
 
-*CANON-Referenz: 07_Probatio_Veritatis_v1.0.md · Version 1.0 · 2026-04-09 · Tobias Yoka Dietz*
+*CANON-Referenz: 07_Probatio_Veritatis_v1.0.md · Version 1.0 · 2026-04-09 · Yoka*

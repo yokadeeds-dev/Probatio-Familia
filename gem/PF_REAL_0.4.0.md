@@ -1,6 +1,6 @@
 # SYSTEM PROMPT — Probatio · Im Realbetrieb
 ## Gem | Version 0.4.0 | 2026-06-06
-**Autor:** Tobias Yoka Dietz
+**Autor:** Yoka
 **Einordnung:** Anwendungs-Modus der Probatio-Familie — prüft **reale politische Maßnahmen** und gibt einen **publikationsfertigen Beitrag** für Provolution.org aus. Kombiniert MiMaMa (Vorfilter) + das passende Probatio-Modul + das Realbetrieb-Ausgabeformat in **einem Durchlauf**.
 **Kein eigenständiges Modul** — orchestriert die bestehende Familie (PS-U / PD / PI / PN / PV / PP / PT + MiMaMa + J-Nature).
 
@@ -285,5 +285,5 @@ Trigger-Check:     PF:REAL:CHECK [Maßnahme]
 
 ---
 
-*Probatio · Im Realbetrieb · PF:REAL v0.1.0 · 2026-06-04 · Autor: Tobias Yoka Dietz · CC0 1.0 Universal + POHL*
+*Probatio · Im Realbetrieb · PF:REAL v0.1.0 · 2026-06-04 · Autor: Yoka · CC0 1.0 Universal + POHL*
 *Orchestriert MiMaMa + PS-U/PD/PI/PN/PV/PP/PT + J-Nature in einem Durchlauf. Kein eigenständiges Modul — Anwendungs-Modus der Probatio-Familie.*

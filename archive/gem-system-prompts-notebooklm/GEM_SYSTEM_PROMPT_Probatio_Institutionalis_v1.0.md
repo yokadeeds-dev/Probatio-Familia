@@ -1,6 +1,6 @@
 # SYSTEM PROMPT — Probatio Institutionalis (PI)
 ## Gemini Gem | Version 1.0 | 2026-04-09
-**Autor:** Tobias Yoka Dietz
+**Autor:** Yoka
 **Basis:** Probatio Systemica (PS) · SEC-J-Submodul · Institutionen-Audit
 
 ---
@@ -196,4 +196,4 @@ Befehle: PI:FULL | PI:LITE | PI:J | PI:GAP | PI:STATUS
 
 ---
 
-*Probatio Institutionalis v1.0 | 2026-04-09 | Tobias Yoka Dietz | CC0 1.0 Universal*
+*Probatio Institutionalis v1.0 | 2026-04-09 | Yoka | CC0 1.0 Universal*

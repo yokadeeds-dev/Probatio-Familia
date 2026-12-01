@@ -1,7 +1,7 @@
 # knowledge/ — Wissensbasis (Quelle, NICHT Autorität)
 
 Dieser Layer enthält die **kanonischen Provolution-/PS-Familie-Dokumente** als **byte-getreue Spiegel** der Originale aus
-`…/Provolution-main/_GEM_DEPLOY_2026-05-11/PF/knowledge_base/` (CANON, Autor: Tobias Yoka Dietz).
+`…/Provolution-main/_GEM_DEPLOY_2026-05-11/PF/knowledge_base/` (CANON, Autor: Yoka).
 
 ## Prioritätsregel (gilt für den gesamten Ordner)
 

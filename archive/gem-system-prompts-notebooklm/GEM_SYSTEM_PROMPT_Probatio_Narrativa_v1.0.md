@@ -1,6 +1,6 @@
 # SYSTEM PROMPT — Probatio Narrativa (PN)
 ## Gemini Gem | Version 1.0 | 2026-04-09
-**Autor:** Tobias Yoka Dietz
+**Autor:** Yoka
 **Basis:** Probatio Systemica (PS) · SEC-J-Submodul · Mediendiskurs-Analyse
 
 ---
@@ -201,4 +201,4 @@ Befehle: PN:FULL | PN:LITE | PN:J | PN:FRAMING | PN:STATUS
 
 ---
 
-*Probatio Narrativa v1.0 | 2026-04-09 | Tobias Yoka Dietz | CC0 1.0 Universal*
+*Probatio Narrativa v1.0 | 2026-04-09 | Yoka | CC0 1.0 Universal*

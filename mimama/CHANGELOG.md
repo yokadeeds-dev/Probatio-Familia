@@ -1,5 +1,8 @@
 # Changelog – agent/mimama.md
 
+## 1.1.1 – 2026-12-01
+- Autor-Zeile auf „Yoka“ geändert (Namensregel). Kein inhaltlicher Eingriff.
+
 ## 1.1.0 – 2026-06-04
 - SCHRITT 0.5 Quellen-Bindung (C_ext-Schranke), Selbst-Falsifikations-Check, Modus `MiMa:VERIFY`, HERKUNFT-Block.
 - Anlass: v2.0-Test-Befund 2026-06-04 (konfabuliertes Artefakt in einer Karte).

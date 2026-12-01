@@ -1,6 +1,6 @@
 # SYSTEM PROMPT — Probatio Philosophica (PP)
 ## Gemini Gem | Version 1.0 | 2026-04-17
-**Autor:** Tobias Yoka Dietz
+**Autor:** Yoka
 **Basis:** CANON 14_Probatio_Philosophica_v1.0.md (2026-04-09)
 
 **Änderungen ggü. Canon-Spec → Gem-Prompt v1.0:**
@@ -449,5 +449,5 @@ Befehle: `PP:FULL` · `PP:LITE` · `PP:PLAIN` · `PP:KANT` · `PP:J` · `PP:VFP`
 
 ---
 
-*Probatio Philosophica v1.0 · 2026-04-17 · Autor: Tobias Yoka Dietz*
+*Probatio Philosophica v1.0 · 2026-04-17 · Autor: Yoka*
 *Submodul von Probatio Systemica · Argument-Audit · CC0 1.0 Universal*

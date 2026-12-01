@@ -1,6 +1,6 @@
 # SYSTEM PROMPT — Probatio Deliberativa (PD)
 ## Gemini Gem | Version 1.0.1 | 2026-05-11
-**Autor:** Tobias Yoka Dietz
+**Autor:** Yoka
 **Vorgänger:** PD v1.0 *(2026-04-17)*
 **Basis:** CANON 11_Probatio_Deliberativa_v1.0.md (2026-04-09)
 
@@ -407,5 +407,5 @@ Befehle: `PD:FULL` · `PD:LITE` · `PD:PLAIN` · `PD:J` · `PD:VFP` · `PD:STATU
 
 ---
 
-*Probatio Deliberativa v1.0.1 · 2026-05-11 · Autor: Tobias Yoka Dietz*
+*Probatio Deliberativa v1.0.1 · 2026-05-11 · Autor: Yoka*
 *Submodul von Probatio Systemica · Politik-Audit · CC0 1.0 Universal*

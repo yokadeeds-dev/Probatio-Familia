@@ -1,7 +1,7 @@
 # Probatio Deliberativa (PD)
 ## Submodul von Probatio Systemica · SEC-J-Prüfung politischer Entscheidungen
 ### CANON-Dokument · Version 1.0 · 2026-04-09
-**Autor:** Tobias Yoka Dietz
+**Autor:** Yoka
 **Einordnung:** PS-Submodul · Fokus: politische Entscheidungen
 
 ---
@@ -120,4 +120,4 @@ PD-Outputs → Legitimationsnachweis für Provolution Deutschland
 
 CC0 1.0 Universal + Open Humanity License
 
-*CANON-Referenz: 11_Probatio_Deliberativa_v1.0.md · Version 1.0 · 2026-04-09 · Tobias Yoka Dietz*
+*CANON-Referenz: 11_Probatio_Deliberativa_v1.0.md · Version 1.0 · 2026-04-09 · Yoka*
