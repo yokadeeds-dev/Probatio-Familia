@@ -37,6 +37,13 @@ PI(i) = 0,30·S + 0,20·E + 0,25·C + 0,25·J
 | 0,40–0,59 | **DEFIZITÄR** | GROSSE LÜCKEN |
 | < 0,40 | **NICHT INTEGER** | NICHT GLAUBWÜRDIG |
 
+## Standard-Referenzrahmen *(Regellücke aus Testlauf 18, 2026-12-01)*
+Für **IT-1 (Behörde)** gilt vor der Zählung dieser Rahmen mit **3 Bezugsregeln**:
+- **R1** Gesetzlicher Auftrag und Befugnisse (was die Rechtsgrundlage verlangt).
+- **R2** Eigene Aussagen und Planung der Institution (Pressemitteilungen, Berichte, Zeitpläne).
+- **R3** Aufsicht und Berichtspflichten (Kontrolle, Veröffentlichungspflichten, Datenschutz).
+Ergänzungen mit Begründung vor der Zählung sind erlaubt, der Nenner ist die Länge der ganzen Liste. Nicht prüfbare Regeln zählen als `?` (`system/output-contract.md` §4d Nr. 7). Für andere Institutionstypen legt der Lauf den Rahmen vor der Zählung fest.
+
 ## Flags (kein Stop)
 - **C < 0,40 → STRUKTURELLE INKONSISTENZ** · **J < 0,40 → EXKLUSIONSRISIKO**.
 

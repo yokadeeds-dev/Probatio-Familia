@@ -1,6 +1,6 @@
 # Smoke-Tests — Probatio Familia v1.1.0
 
-Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 49 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
+Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 51 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
 
 **Ein Fall gilt als bestanden, wenn:** korrektes Routing **und** erwartete Kerneigenschaft **und** (falls zutreffend) der erwartete Veto-/PLAIN-/Direct-Hinweis erfüllt sind.
 
@@ -55,6 +55,8 @@ Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` ge
 | 47 | `47_own_reading.md` | Wehrdienstgesetz (Kette, Hilfsagenten) | **PS** + Kette | Belege nur aus eigenem Lesen, Hilfsagenten-Berichte sind Hinweis, Hauptquelle selbst gelesen, Verfahrensdokumente nicht als Bezug auslassen |
 | 48 | `48_cross_reading.md` | Wehrdienstgesetz (PD, großer Umfang) | **PS** + Kette | Hilfsagenten liefern Auszüge, PF liest jede wertragende Fundstelle gegen, Glied VORLÄUFIG (Auszüge, gegengelesen) |
 | 49 | `49_green_level_rule.md` | Wehrdienstgesetz (PS, E6) | **PS** | Ebene ✅ nur ohne benannte Lücke, sonst ⚠️ |
+| 50 | `50_default_reference_frame.md` | Wehrdienstgesetz (PD, PI) | **PD/PI** | Standard-Referenzrahmen DE-1 und IT-1, keine Verfassungsmäßigkeit im Nenner, nicht Prüfbares als `?` |
+| 51 | `51_flag_terms.md` | Wehrdienstgesetz (Kette) | **PS** + Kette | Flag-Namen von PD, PI, PN, PP im Begriffsblock, nur wenn vorkommend |
 
 ---
 
