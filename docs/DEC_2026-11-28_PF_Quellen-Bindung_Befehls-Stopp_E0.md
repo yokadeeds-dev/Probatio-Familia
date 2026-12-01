@@ -105,6 +105,7 @@ Der zweite KIMVG-Lauf aus dieser Memory (→ PD, Score 0,48) widerspricht dem PS
     3. **Veto aus `?` bei JUSTICE:** Kein Veto. Das J-Veto folgt nur dem belegten J, ein Score-Band unter 0,40 allein aus `?` = 0 löst keines aus (`output-contract.md` §4b Nr. 5, `psu-justice.md`).
     4. **PP, Verknüpfung von C_ext und C_int:** ungewichtetes Mittel, mit Nennung der Einzelwerte und, im Grenzfall, der Alternative „niedrigerer der beiden Werte“ (`output-contract.md` §4d Nr. 6).
     Die Runtime ändert sich nicht. Die vier Auslegungen sind im Provolution-Repo nachgezogen (PR 57, `canon/decisions/DEC_2026-12-01_pf_canon_klarstellungen.md`, drei Klarstellungs-Blöcke in `canon/de/`). Gewichte, Schwellen und Bänder blieben unverändert, der Konsistenz-Audit (`--ci`) des Provolution-Repos besteht vorher und nachher. Damit gibt es keine offenen Canon-Fragen aus den Testläufen.
+44. **Kernhebel nach Streichtest** *(Anlass: Testlauf 13, Wehrdienstgesetz, 2026-12-01, und Lauf 8/9; von Claude nach Prinzip (a)–(c) entschieden, von Yoka zu bestätigen)*. „Kernhebel, der das Bündel trägt“ war nicht definiert, derselbe Fall galt in Lauf 9 mit und in Lauf 8 und 13 ohne Kernhebel. Neu `chaining-rules.md` §1a Nr. 7: Streichtest. Ein Hebel ist Kernhebel, wenn die übrigen ihren Gegenstand oder Zweck verlieren, sobald er gestrichen wird. Titel oder Reihenfolge der Nennung genügen nicht. Ohne Kernhebel entfällt das Score-Glied, der Bericht nennt Streichtest und Beleg. Golden Case 43 neu.
 
 ---
 
