@@ -1,6 +1,6 @@
 # Smoke-Tests — Probatio Familia v1.1.0
 
-Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 55 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
+Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 56 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
 
 **Ein Fall gilt als bestanden, wenn:** korrektes Routing **und** erwartete Kerneigenschaft **und** (falls zutreffend) der erwartete Veto-/PLAIN-/Direct-Hinweis erfüllt sind.
 
@@ -71,3 +71,4 @@ Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` ge
 | 53 | `53_values_in_bands_lists.md` | Wehrdienstgesetz (PP, PN, PD) | **PP / PN / PD** | Bandmitte bei Canon-Spannen, Nenner-Listen vor der Zählung, PN-S aus Kernaussagen-Anteil |
 | 54 | `54_rounding_zero_count_perspective.md` | Wehrdienstgesetz (PI, PP, PD) | **PI / PP / PD** | Rundung mit Mitte nach oben, Zählung null nur bei prüfbarer Quelle, Perspektive vertreten nach Anhörung |
 | 55 | `55_rounding_order_thresholds_perspective_list.md` | Wehrdienstgesetz (PD, PN) | **PD / PN** | Rundung einmal am Produkt, Schwellen am gerundeten Wert mit Grenzfall-Satz, Perspektivenliste vor der Zählung |
+| 56 | `56_klartext_ausgabe.md` | Wehrdienstgesetz (PV, PP, PD, PS-U:JUSTICE) | **Ausgabe** | Verdikte als Klartext-Wort, deutsche Begriffe, Kürzel nur ausgeschrieben, Rechnung unverändert |
