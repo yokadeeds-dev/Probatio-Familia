@@ -71,7 +71,7 @@ Konsequenz:
 
 ## Nachtrag 2 (2026-06-04, später) — Original-GPT-Artefakte (JSON + Digests) gesichert & ausgewertet
 
-Tobias hat die gespeicherten **Original-GPT-Dateien** beigebracht (`C:\Users\kachi\Downloads\…`). Auswertung:
+Yoka hat die gespeicherten **Original-GPT-Dateien** beigebracht (`C:\Users\kachi\Downloads\…`). Auswertung:
 
 **Artefakt-Karte (was wirklich existiert):**
 - **MMM-Linie:** Pädagogik-Edition v1.3 (`mikro_macro_machine_config[4]`) · HSE-Edition v3.0 (`…hse_full[4]` = `Homo-Novus-Evolution-Machine`) · Superlevel-Laws-Schicht (`MMM3`). **Alle Pädagogik-/HSE-Linie — *nicht* die Provolutions-Hauptlinie.** Die Hauptlinien-MMM existiert nur als `MMM_spec_v1.0` + Chat-Logs.

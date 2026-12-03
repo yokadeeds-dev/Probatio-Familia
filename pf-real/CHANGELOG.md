@@ -2,6 +2,12 @@
 
 Details je Version stehen im Kopf von `agent/pf-real.md`.
 
+## 0.5.0 – 2026-12-03
+- Regel 18: In PF:REAL ist `J < 0,50` in jedem PS-U-Modus J-VETO HARD STOP, auch in STANDARD. Liegt J in STANDARD unter 0,40, kommt die Flag SOZIALE INKONSISTENZ hinzu. Workflow-Schritt „J-Veto prüfen“ angeglichen. Anlass: Systemaudit 2026-12-01, Befund A7, Antwort 13A von Yoka.
+- Regel 16: „angenommen“ löst den Trigger-STOPP nur im Sinn von „unterstellt“ aus. „Vom Bundestag angenommen“ (= beschlossen) beschreibt die Befassung und ist kein Self-Widerspruch. „unterstellt“ steht neu in der Wortliste.
+- Fußzeile trug noch v0.1.0 · 2026-06-04; jetzt v0.5.0 · 2026-12-03.
+- Entscheidung: `docs/DEC_2026-12-03_PF-REAL_J-Veto_Regel-16.md`.
+
 ## 0.4.1 – 2026-12-01
 - Autor-Zeile auf „Yoka“ geändert (Namensregel). Kein inhaltlicher Eingriff.
 

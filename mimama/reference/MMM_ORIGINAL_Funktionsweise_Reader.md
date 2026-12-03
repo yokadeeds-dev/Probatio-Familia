@@ -6,6 +6,8 @@
 
 **Status:** Rekonstruktion / Quellenarchiv — nicht Kanon. Erstellt 2026-06-04.
 
+**Hinweis (2026-12-03):** In den Sprecherzeilen steht statt des Vornamens "Yoka" (Systemaudit 2026-12-01, Antwort 4A). Sonst ist der Text unverändert.
+
 ---
 
 ## Inhalt (chronologisch)
@@ -23,7 +25,7 @@
 
 ---
 
-### TOBIAS — *26.11. 05:41*
+### Yoka — *26.11. 05:41*
 
 Kategorie: Tools
 
@@ -4586,7 +4588,7 @@ Der neue Chat soll ohne Lücken alle obenstehenden Punkte nahtlos übernehmen.
 
 ---
 
-### TOBIAS — *26.11. 05:42*
+### Yoka — *26.11. 05:42*
 
 STARTANWEISUNG – FORTSETZUNG DES PROJEKTS „Mikro Macro Machine – Schule & Pädagogik“
 
@@ -4728,7 +4730,7 @@ Standard wäre **C**.
 
 ---
 
-### TOBIAS — *26.11. 05:42*
+### Yoka — *26.11. 05:42*
 
 c
 
@@ -4906,7 +4908,7 @@ Wenn du möchtest, füge ich den Systemprompt direkt an der Stelle `SYSTEMPROMPT
 
 ---
 
-### TOBIAS — *26.11. 05:43*
+### Yoka — *26.11. 05:43*
 
 Bitte im Canvas arbeiten.
 
@@ -4932,7 +4934,7 @@ Die Datei ist im Canvas bereit.
 
 ---
 
-### TOBIAS — *26.11. 05:47*
+### Yoka — *26.11. 05:47*
 
 Empfohlenes Modell. Ich tendiere zu 5.1 und das nicht frei den User entscheiden zu lassen. Vielleicht optional, aber eine Grundeinstellung würde ich, glaube ich, doch vorgeben. Ich bin nur nicht sicher, ob 5.1 ohne Zusatz oder mit Thinking.
 
@@ -4994,7 +4996,7 @@ Wenn du möchtest, füge ich die Modellvorgabe direkt ins JSON ein oder lege ein
 
 ---
 
-### TOBIAS — *26.11. 05:47*
+### Yoka — *26.11. 05:47*
 
 Muss ich etwas unter Aktionen erstellen?
 
@@ -5041,7 +5043,7 @@ Wenn du möchtest, kann ich dir auch sagen, welche Actions später sinnvoll wär
 
 ---
 
-### TOBIAS — *26.11. 05:48*
+### Yoka — *26.11. 05:48*
 
 Erstelle einen passenden Gesprächsaufhänger.
 
@@ -5068,7 +5070,7 @@ Wenn du möchtest, kann ich direkt **1 einzigen optimalen Gesprächsaufhänger**
 
 ---
 
-### TOBIAS — *26.11. 05:49*
+### Yoka — *26.11. 05:49*
 
 Dann bitte einen einzigen optimalen Aufhänger auswählen. Ob das in die JSON-Datei im Canvas eingetragen werden muss oder nicht, bin ich mir gerade nicht sicher. Ich trage es halt jetzt gerade in der Konfiguration eines GPTs zum Erstellen ein.
 
@@ -5097,7 +5099,7 @@ Eine Eintragung in die JSON-Datei im Canvas ist **nicht nötig**, da der Builder
 
 ---
 
-### TOBIAS — *26.11. 05:51*
+### Yoka — *26.11. 05:51*
 
 Ich stelle gerade fest, man braucht doch weitere Gesprächsaufhänger. Erstell mir eine sinnvolle, Liste mit allen nötigen Gesprächsaufhängern.
 
@@ -5180,7 +5182,7 @@ Wenn du möchtest, übernehme ich sie als **saubere JSON-Liste** und trage sie *
 
 ---
 
-### TOBIAS — *26.11. 05:52*
+### Yoka — *26.11. 05:52*
 
 Ein Punkt muss auch sein, dieses SEC-Thema, das mit Erklärungen
 
@@ -5204,7 +5206,7 @@ Der Gesprächsaufhänger zu **SEC mit Erklärungen** ist jetzt korrekt im Canvas
 
 ---
 
-### TOBIAS — *26.11. 05:53*
+### Yoka — *26.11. 05:53*
 
 Zur Vorgehensweise. Ich habe dieses GPT schon erstellt. Wenn ich jetzt hier eine Änderung entwerfe, gehe ich dann in die Konfiguration, lösche die alte JSON-Datei und lade diese neue hoch. Reicht das?
 
@@ -5241,7 +5243,7 @@ Wenn du möchtest, kann ich dir auch eine „Update-Checkliste“ schreiben, dam
 
 ---
 
-### TOBIAS — *26.11. 05:53*
+### Yoka — *26.11. 05:53*
 
 Wie lautet denn nochmal der zweite Befehl zu dem Thema?
 
@@ -5265,7 +5267,7 @@ Falls du möchtest, kann ich beide als kompakte Merkhilfe zusammenfassen.
 
 ---
 
-### TOBIAS — *26.11. 05:54*
+### Yoka — *26.11. 05:54*
 
 Nein, wir hatten so eine Aktivierungsformulierung. Also bei EC zum Beispiel mache ich ja EC:AN.
 
@@ -5302,7 +5304,7 @@ Wenn du möchtest, kann ich beide in die JSON-Datei aufnehmen oder eine dritte V
 
 ---
 
-### TOBIAS — *26.11. 05:54*
+### Yoka — *26.11. 05:54*
 
 Ich denke darüber nach, macht es Sinn, gleichzeitig EC und SEC aktiviert zu haben. Unter Umständen gibt es Kollisionen.
 
@@ -5389,7 +5391,7 @@ Kurzempfehlung:
 
 ---
 
-### TOBIAS — *26.11. 05:56*
+### Yoka — *26.11. 05:56*
 
 Was könnte denn beispielsweise passieren, wenn man das anders hätte, oder so wie es jetzt noch ist? Einfach, dass die gleichzeitig nebenher laufen oder ohne Priorisierung oder so?
 
@@ -5466,7 +5468,7 @@ nicht nur sauberer, sondern auch erheblich stabiler für alles, was du später d
 
 ---
 
-### TOBIAS — *26.11. 05:58*
+### Yoka — *26.11. 05:58*
 
 ...könnte zum Beispiel auch ein EC-Modus den SEC-Modus zerstören dadurch. Weil es muss ja eigentlich ganz klar formuliert werden, also noch wichtiger als bei anderen Modi. Aber gerade so ein SEC ist ja darauf angewiesen, hochdetailliert arbeiten zu können. Und man würde das ja verbieten fast schon, wenn zuerst EC ist und danach SEC.
 
@@ -5603,7 +5605,7 @@ Wenn du willst, kann ich:
 
 ---
 
-### TOBIAS — *26.11. 06:05*
+### Yoka — *26.11. 06:05*
 
 Ich werde dir gleich zwei verschiedene Ausgaben derselben Frage, einmal mit EC an und SEC dahinter, und dann noch einmal in richtiger Reihenfolge SEC an und Priorität 1, danach EC an. Und dann nochmal die Erstanalyse. Das würde ich dir beides gerne mal zukommen lassen zum Vergleich. Interessiert mich einfach gerade mal. Reicht es, wenn ich den gesamten Verlauf hier als Text reinkopiere, oder muss ich das besser in eine PDF einbauen und schicken?
 
@@ -5637,7 +5639,7 @@ Sobald du den Text postest, starte ich die Analyse.
 
 ---
 
-### TOBIAS — *26.11. 06:05*
+### Yoka — *26.11. 06:05*
 
 Du:
 Aktiviere EC. EC-Doppelpunkt an.
@@ -6345,7 +6347,7 @@ Wenn du willst, kann ich diese Erkenntnis als klaren „Modus-Hierarchie-Block�
 
 ---
 
-### TOBIAS — *26.11. 06:08*
+### Yoka — *26.11. 06:08*
 
 Ja, ich würde sagen, dass man tatsächlich das verbietet innerhalb des GPTs. Die Reihenfolge darf nie, also das macht es ja kaputt, haben wir ja festgestellt. Also muss das verboten, ausgeschlossen werden, als Regel.
 Egal, welche Edition
@@ -6370,7 +6372,7 @@ Die Regel ist jetzt fest in der JSON verankert und verhindert zuverlässig jede 
 
 ---
 
-### TOBIAS — *26.11. 06:40*
+### Yoka — *26.11. 06:40*
 
 Mir fällt gerade was auf. Wir hatten gestern in dem Ursprungs-Chat das Problem, dass der Import-Button nicht auffindbar war. Jetzt, wo ich hier gerade die JSON-Datei austausche und erneut hochlade, geht mir ein Licht, glaube ich, auf. Oft kann es sein, dass das, was wir suchten, Datei hochladen war, unter dem Punkt Wissen.
 
@@ -6441,7 +6443,7 @@ Wenn du willst, kann ich dir eine sehr klare GPT-Builder-Minimap erstellen, dami
 
 ---
 
-### TOBIAS — *26.11. 06:44*
+### Yoka — *26.11. 06:44*
 
 Also eine der Varianten war ja, ich soll auf meine GPTs gehen und da wäre der Import-Button. Das ist dann nachher ganz weit weg von dem, wo wir wirklich hinmüssen. Also wir entfernten uns eigentlich immer mehr vom tatsächlichen Punkt, jetzt wo ich ihn kenne und verstanden habe, was war. Also das erklärt auch, warum ich kaputte Links angezeigt bekam, so direkt links zu dem Import im Browser. Die haben aber, selbst die haben nicht funktioniert. Da war nichts. 404 Euro, wie gesagt. Also da sieht man mal, was für Folgen so eine Kleinigkeit haben kann, ne? Ich glaube, ich werde das mal in die Micro-Macro-Maschine reinladen.
 
@@ -6576,7 +6578,7 @@ Sag mir, welche Form du bevorzugst.
 
 ---
 
-### TOBIAS — *26.11. 06:46*
+### Yoka — *26.11. 06:46*
 
 Das war dann im Grunde klassisches Halluzinieren, wie man bei KI ja oft sagt, und da aber in dem Fall Fehlerbasiert.
 
@@ -6705,7 +6707,7 @@ bauen, damit die Maschine selbst erkennt, wenn eine fehlerbasierte Halluzination
 
 ---
 
-### TOBIAS — *26.11. 06:47*
+### Yoka — *26.11. 06:47*
 
 Aus dem Bauch heraus gesagt, mein Gefühl ist eigentlich, dass das immer fehlerinduziert ist. Fehlerhafte Prompts, solche Sachen wie jetzt gerade. Und ein spannendes Beispiel, denn man kann es übertragen auf menschliche Kommunikation. Missverständnisse sind auch meistens fehlerhafter Kommunikation geschuldet. Oder es reicht ja manchmal schon, etwas wegzulassen oder zu überbetonen. Je nachdem, wie fein man schaut. Von daher ist das wirklich ein guter Test für die Maschine. Ich werde das gleich mal machen. Spannend.
 
@@ -6863,7 +6865,7 @@ oder sogar direkt in das Mikro-Macro-Machine-System im Canvas integrieren.
 
 ---
 
-### TOBIAS — *26.11. 06:52*
+### Yoka — *26.11. 06:52*
 
 Manchmal ist das ja sogar zwangsläufig vorausgesetzt. Es sind ja dann zwei Gesprächspartner, also zwei Seiten. Und der eine sagt was und der andere hört es und nimmt es auf. Und man hat dann ja mehrere Möglichkeiten. Und manche sind bedenklicher als andere. Aber eigentlich sollte man sich darauf einigen, als Menschen, also unter Menschen, vielleicht auch mit KI, dass man eigentlich den exakt logischen Weg abspulen muss. Also keine eigenen Interpretationen reinbringen, diese Logikkette einhalten, in der gesprochen worden ist. Aber das setzt ja voraus, dass das Ausgangsmaterial, die Frage oder das Thema exakt formuliert ist. Weil wenn nicht, dann führt diese Logikkette zwangsläufig zum falschen Ergebnis. Mal mehr, mal weniger stark auswirkend. Und alles andere ist eigentlich aussichtslos und führt immer mehr zu Missverständnissen. Also wenn man sich eben nicht an diese Logikkettenabfolge hält, sondern eigene Interpretationen da reinbringt. Das springt bei mir sofort alle Alarmglocken an. Aber man muss es ja manchmal machen, weil gehe ich nach der Logikkette, dann lande ich unter Umständen ganz woanders. Nee, darauf wollte ich jetzt gar nicht hinaus. Ja genau, dann erreicht derjenige, der Erste in diesem Gesprächsbeispiel, also der, der etwas vermitteln möchte und etwas sagt am Anfang, der erreicht ja sein Ziel bei mir jetzt auch dann nicht mehr. Mal mehr, mal weniger ungenau. Unter Umständen halt völlig falsch. So wie mit unserem Beispiel. Und es kann ja so klein sein. Das ist so ein kleiner Moment, so eine Kleinigkeit. Weil es ist ja funktionell alles da. Es ist nur falsch beschriftet im Grunde. Oder, ja, unglücklich formuliert. Oder halt eben auch unter Umständen einfach nur nicht dokumentiert. Wenn das ordentlich dokumentiert gewesen wäre, könnte ich mir vorstellen, dass ich direkt dorthin geführt worden wäre. Weil das ist ja normalerweise ein Leichtes für die KI. Und deswegen mache ich auch erst mal genau das, was mir geraten wird. Und das kostete richtig viel unnötige Zeit. Und im Grunde auch ohne Ergebnis. Weil ich habe dann irgendwann abgebrochen, weil ich ins Bett gegangen bin. Es wurde mir dann auch zu viel, weil ich überhaupt nicht weiterkam an dieser Stelle. Ich bin froh, dass ich das entdeckt habe. Weil ansonsten hätte ich immer alles händisch eingetragen, obwohl ich ja die JSON-Option habe. Das funktioniert so nicht.
 
@@ -7056,7 +7058,7 @@ Wenn du willst, baue ich dieses Modul sofort in die JSON und in den Systemprompt
 
 ---
 
-### TOBIAS — *26.11. 06:57*
+### Yoka — *26.11. 06:57*
 
 Ich versuche in meiner Kommunikation das eigentlich tatsächlich zu vermeiden, aber das macht manchmal Probleme. Aber im Idealfall, das ist mein Erststatus gerade, also wenn irgendwas kommt, aber dann muss ich mir angucken, wer ist diese Person, welche Fähigkeiten hat sie, eigentlich ein sehr komplexer und normalerweise unnötiger Vorgang, aber in der heutigen Welt muss ich das. Und ich kann eigentlich davon ausgehen, dass es in der Regel nicht anwendbar ist, mein Vorgehen, was nach meiner Auffassung die richtige Vorgehensweise ist, weil auch es ist am unanfälligsten, was Fehler angeht, aber funktioniert ja eben auch nur, wenn die andere Seite das auch macht, und da die allermeisten das meiner Erfahrung nach nicht machen, ist das schon mal leider unmöglich, ausgeschlossen, fast, mit Ausnahmen. Also mit meiner Partnerin, also mit Carina, haben wir das, weil sie ähnlich gestrickt ist wie ich, haben wir das so besprochen und eingeführt. Und da wir beide das machen, war es zum einen angenehm und sehr hilfreich für unsere Gespräche intern, die wir hier zu Hause haben, oder überhaupt miteinander haben, nur man darf nicht den Fehler machen, das als Standard anzuwenden. Aber ich könnte mir sogar vorstellen, deswegen ist das tatsächlich auch eine super Mikro-Makro-Frage, dass es das Beste für die gesamte Menschheit wäre, würden wir das so machen. Aber da haben wir ja dann noch mal ganz andere Hürden wie Sprache, also verschiedene Sprachen. Und da bin ich mal sehr gespannt, weil an anderer Stelle entwickle ich hier mit der KI zusammen ein Tool für die Schule, wo es Sprachbarriere gibt. Die Mutter meines Schulkindes ist ja aus Montenegro und, sagen wir mal, die Gesprächsqualität ist auf Deutsch auf unterstem Level. Also man kriegt gerade eben die allernötigsten Infos vermittelt, aber das darf nicht tiefer gehen. Und hier in diesem Fall ist tief nicht wirklich so tief. Eigentlich von meiner Normalsicht aus kratzt das gerade mal eben so an der Oberfläche. Und das liegt nicht an der Intelligenz oder den Fähigkeiten der Mutter. Und da bin ich mal gespannt, weil wir für WhatsApp dann eine automatische Übersetzung machen, die dazu führt, dass, wenn wir per WhatsApp-Chat kommunizieren, ich Deutsch schreibe, sie es auf Montenegro in Montegrinisch ausgeben bekommt und sie kann in der Muttersprache antworten und ich kriege es einfach in Deutsch ausgegeben. Wenn ich mir das jetzt hochskaliert vorstelle auf die ganze Menschheit, könnte das eine Lösung unter Umständen sein, dass man zumindest... Das ist im Grunde eine permanente Simultanübersetzung und lässt sich sicher auch auf Audio übertragen irgendwann oder ist wahrscheinlich sogar schon möglich jetzt. Klar, gibt's ja schon. Sollten wir standardmäßig einführen, am besten mit einem Logik-Check.
 
@@ -7319,7 +7321,7 @@ Sag mir einfach, in welche Richtung wir das weiterentwickeln sollen.
 
 ---
 
-### TOBIAS — *26.11. 07:00*
+### Yoka — *26.11. 07:00*
 
 Der Logik-Check ist nicht revolutionär, sondern provolutionär. Das ist ein ganz wichtiger Unterschied. Nur mal so nebenbei.
 
@@ -7414,7 +7416,7 @@ Sag einfach, welche Ebene du zuerst möchtest.
 
 ---
 
-### TOBIAS — *26.11. 07:02*
+### Yoka — *26.11. 07:02*
 
 Das Revolution-Provolution-Thema jetzt gerade oder Revolutionär-Provolutionär ist auch wieder ein Paradebeispiel für genau das, worüber wir hier gerade sprechen.
 
@@ -7548,7 +7550,7 @@ Sag mir nur, wohin du es einbauen möchtest.
 
 ---
 
-### TOBIAS — *26.11. 07:03*
+### Yoka — *26.11. 07:03*
 
 Also, in meinem Kopf stellt sich das teilweise sogar als eine der Wahrnehmungsebenen bei mir, dass man so richtige Richtungswechsel vollzieht. Also, das ist wie zwei Personen stehen sich gegenüber, unterhalten sich eigentlich, aber der eine geht in die eine Richtung, der andere in die ganz andere, obwohl man eigentlich gerade ein Gespräch führt. Also, das ist so ein Zusatzbild in meinem Kopf gerade. Nur halt übertragen auf zwei Begriffe. Das ist total abgefahren. Aber so eine Zusatzebene bei Betrachtung, die hat sich installiert über die Jahre. Das ist auch spannend. Optische Darstellungszusatzebene
 
@@ -7743,7 +7745,7 @@ Du entscheidest die nächste Stufe.
 
 ---
 
-### TOBIAS — *26.11. 07:04*
+### Yoka — *26.11. 07:04*
 
 Vielleicht nochmal präzisieren, dass zwei Personen reden und das auch in völlig unterschiedliche Richtungen bewegen, ist in der Darstellung örtlich, also als Ort, zu verstehen. Also es findet ein Gespräch statt, während die Körper auseinandergehen von der Position im Raum. Das ist vielleicht nochmal ein wichtiger Unterschied.
 
@@ -7914,7 +7916,7 @@ als Werkzeug oder als Provolution-Grundsatz möchtest.
 
 ---
 
-### TOBIAS — *26.11. 07:06*
+### Yoka — *26.11. 07:06*
 
 Das erkennt man auch daran, ich könnte dir das jetzt mit der Hand ganz locker aufmalen, was gemeint ist, mit Strich und Pfeil, plus vielleicht Gesprächszeichen, die diese Personen noch hätten. Das wäre ganz einfach, das ist wirklich ein relativ simples Tool, so ähnlich so wie so ein, auf dem Display als Analyzer. Spätestens bei Provolutionär, Revolutionär wird es halt deutlich, da stehen dann halt Provolutionär und Revolutionär voneinander und es entsteht bei mir die Frage, wie kann man das überhaupt vergleichen. Da brauche ich eigentlich nur auf diesen Analyzer gucken, denken, das ist witzig, wie man das hier gerade formuliert, aber es ist halt genau das. Da brauche ich nur drauf gucken und sehe, das sind zwei verschiedene Richtungen, also kann ich es schon fast kategorisch ausschließen, brauche ich gar nicht groß drüber nachdenken, das sehe ich schon. Das ist eine Mischung aus fühlen und sehen, ich sehe es nicht so direkt, das ist kein klares Bild im Kopf, es ist so eine Mischung, schwer zu beschreiben, aber unheimlich nützlich. Und das passiert bei mir mittlerweile automatisch bei allem.
 
@@ -8221,7 +8223,7 @@ Möchtest du diese Erweiterung dauerhaft integrieren?
 
 ---
 
-### TOBIAS — *04.12. 18:27*
+### Yoka — *04.12. 18:27*
 
 Ja, aber passt die überall? Oder kann man die noch vereinfachen? Oder wahlweise? Da bin ich mir nicht sicher.
 
@@ -8344,7 +8346,7 @@ Welche Option möchtest du?
 
 ---
 
-### TOBIAS — *04.12. 18:29*
+### Yoka — *04.12. 18:29*
 
 A und was ist bei den Punkten, wo es nicht passt? Da wird es sicher auch eine ähnliche Erwartung geben, nur anders formuliert oder betrachtend.
 
@@ -8481,7 +8483,7 @@ Welche Option möchtest du als nächstes?
 
 ---
 
-### TOBIAS — *04.12. 18:31*
+### Yoka — *04.12. 18:31*
 
 Alles, was nötig ist. Bei dem Beispiel würde ich gerne allgemein Weihnachten nehmen.
 
@@ -8731,7 +8733,7 @@ Welche Option soll folgen?
 
 ---
 
-### TOBIAS — *04.12. 18:32*
+### Yoka — *04.12. 18:32*
 
 C. Inklusive der gesamten Vorweihnachtsanalyse dazu. Also Ausgang plus Erweiterung auf historische oder spirituelle Aspekte.
 
@@ -9000,7 +9002,7 @@ Was soll folgen?
 
 ---
 
-### TOBIAS — *04.12. 18:34*
+### Yoka — *04.12. 18:34*
 
 Jetzt hätte ich gerne einmal die gesamte Analyse, also die Analyse von eben. Das ist eine ziemlich allumfassende. Die hätte ich gerne einmal so formuliert, dass jeder sie versteht.
 
@@ -9249,7 +9251,7 @@ Falls du willst, kann ich:
 
 ---
 
-### TOBIAS — *05.12. 20:05*
+### Yoka — *05.12. 20:05*
 
 Sollte es in der MMM sich nano Ebene geben und ist die Exo-Ebene auch sinnvoll oder bereits integriert?
 
@@ -9367,7 +9369,7 @@ Sag einfach, was du möchtest.
 
 ---
 
-### TOBIAS — *05.12. 20:08*
+### Yoka — *05.12. 20:08*
 
 Alles in sinnvoller Reihenfolge
 
@@ -9543,7 +9545,7 @@ Sag einfach Bescheid.
 
 ---
 
-### TOBIAS — *05.12. 20:09*
+### Yoka — *05.12. 20:09*
 
 Dann schicken wir provolution in die MMM
 
@@ -9728,7 +9730,7 @@ Sag einfach weiter.
 
 ---
 
-### TOBIAS — *05.12. 20:11*
+### Yoka — *05.12. 20:11*
 
 Vollständige Analyse
 
@@ -9970,7 +9972,7 @@ Sag einfach, wie wir weitermachen.
 
 ---
 
-### TOBIAS — *05.12. 20:43*
+### Yoka — *05.12. 20:43*
 
 Wo ist der Inklusionsgrad?
 
@@ -10257,7 +10259,7 @@ Soll ich fortfahren?
 
 ---
 
-### TOBIAS — *06.12. 00:42*
+### Yoka — *06.12. 00:42*
 
 ja
 
@@ -10628,7 +10630,7 @@ Dazu gehören:
 
 ---
 
-### TOBIAS — *06.12. 00:43*
+### Yoka — *06.12. 00:43*
 
 was würde es bedeuten, wenn ich ausführung im Canvas wollte?
 
@@ -10805,7 +10807,7 @@ Sag einfach **„weiter“**.
 
 ---
 
-### TOBIAS — *06.12. 01:06*
+### Yoka — *06.12. 01:06*
 
 weiter
 
@@ -10837,7 +10839,7 @@ Sag einfach **„weiter“**.
 
 ---
 
-### TOBIAS — *06.12. 01:06*
+### Yoka — *06.12. 01:06*
 
 bei MMM sind wir aber bei 7 Ebenen!?
 
@@ -10928,7 +10930,7 @@ Was möchtest du?
 
 ---
 
-### TOBIAS — *06.12. 01:08*
+### Yoka — *06.12. 01:08*
 
 b, da zeigt sich aber ein erheblicher Verlust an Informationen, was heißt das für die zuvor bearbeiteten Bereiche? Prüfe!
 
@@ -11133,7 +11135,7 @@ Was wünschst du?
 
 ---
 
-### TOBIAS — *06.12. 01:09*
+### Yoka — *06.12. 01:09*
 
 4 und wie kann man das in Zukunft vermeiden (auch global)?
 
@@ -11280,7 +11282,7 @@ Sag einfach:
 
 ---
 
-### TOBIAS — *06.12. 01:10*
+### Yoka — *06.12. 01:10*
 
 weiter
 
@@ -11330,7 +11332,7 @@ Sag einfach **„weiter“**, und ich setze die nächsten Schritte um.
 
 ---
 
-### TOBIAS — *06.12. 01:11*
+### Yoka — *06.12. 01:11*
 
 weiter
 
@@ -11390,7 +11392,7 @@ Sag mir einfach **A**, **B** oder **C** (oder „alles“).
 
 ---
 
-### TOBIAS — *06.12. 01:12*
+### Yoka — *06.12. 01:12*
 
 Ac
 
@@ -11411,7 +11413,7 @@ Ac
 
 > *[… 10 vorangehende Nachrichten ausgelassen …]*
 
-### TOBIAS — *07.12. 10:14*
+### Yoka — *07.12. 10:14*
 
 Provolution durch vollständige MMM, Inklusionsgrad und alles
 
@@ -11703,7 +11705,7 @@ E) den Transfer in den Mystic-Core oder die Symbol-Engine
 
 ---
 
-### TOBIAS — *07.12. 10:27*
+### Yoka — *07.12. 10:27*
 
 Eine Idee für die MMM:  affirmation als messpunkt, das Universum kennt kein negativ im menschlichen Sinn, also gut oder schlecht. Und die Frage ist alles in der Gegenwart formuliert und so als wäre Etwas schon da.
 
@@ -11927,7 +11929,7 @@ D) eine mathematische Darstellung des AAA-Layers
 
 ---
 
-### TOBIAS — *07.12. 10:32*
+### Yoka — *07.12. 10:32*
 
 Nach Empfehlung
 
@@ -12154,7 +12156,7 @@ E) einen **ersten symbolischen Knoten für den Mystic-Core**
 
 ---
 
-### TOBIAS — *07.12. 10:34*
+### Yoka — *07.12. 10:34*
 
 Nach Empfehlung
 
@@ -12543,7 +12545,7 @@ Wenn du wieder „.“ sendest, übernehme ich automatisch Modul 2.
 
 ---
 
-### TOBIAS — *07.12. 10:46*
+### Yoka — *07.12. 10:46*
 
 .
 
@@ -12885,7 +12887,7 @@ Was soll passieren?
 
 ---
 
-### TOBIAS — *07.12. 12:09*
+### Yoka — *07.12. 12:09*
 
 1
 
@@ -13074,7 +13076,7 @@ Was soll als Nächstes folgen?
 
 ---
 
-### TOBIAS — *07.12. 12:10*
+### Yoka — *07.12. 12:10*
 
 Nach Empfehlung
 
@@ -13165,7 +13167,7 @@ Was bevorzugst du?
 
 ---
 
-### TOBIAS — *07.12. 12:11*
+### Yoka — *07.12. 12:11*
 
 Wieviele Kategorien gibt es insgesamt in diesem Vorgang?
 
@@ -13240,7 +13242,7 @@ Wenn du willst, kann ich diese 17 Kategorien jetzt:
 
 ---
 
-### TOBIAS — *07.12. 12:12*
+### Yoka — *07.12. 12:12*
 
 Alle
 
@@ -13398,7 +13400,7 @@ Wähle einfach.
 
 ---
 
-### TOBIAS — *07.12. 12:14*
+### Yoka — *07.12. 12:14*
 
 Alle
 
@@ -13607,7 +13609,7 @@ Wenn du möchtest, kann ich jetzt:
 
 ---
 
-### TOBIAS — *07.12. 12:15*
+### Yoka — *07.12. 12:15*
 
 Nach Empfehlung
 

@@ -96,4 +96,4 @@ Wo ein Kapitel auf Natur-/Tier-Gerechtigkeit trifft, genügt: *„gemäß J-Natu
 
 ---
 
-*KI-Self-Audit-Ableitung + Tobias-Entscheidung, kein externer Peer-Review. Vordiskussion (Kohärenz-Audit): `99_META/J-Nature-diskussion.md`.*
+*KI-Self-Audit-Ableitung + Yoka-Entscheidung, kein externer Peer-Review. Vordiskussion (Kohärenz-Audit): `99_META/J-Nature-diskussion.md`.*
