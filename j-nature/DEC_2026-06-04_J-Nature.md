@@ -1,7 +1,7 @@
 # DEC 2026-06-04 — J-Nature: ökozentrische Erweiterung der Gerechtigkeits-Achse
 
-**Status:** Entschieden (Tobias, im Dialog) · **Typ:** Kern-Metrik-Erweiterung (J / SEC-J) · **Reife:** Architektur + Formel-Entwurf festgelegt; Kalibrierung + Kanon-Stub offen.
-**Quelle:** Mehrstündiger Dialog Tobias ↔ Claude (2026-06-04), gestützt auf eine vorgelagerte Gemini-PF-Diskussion (`99_META/J-Nature-diskussion.md`, Kohärenz-Audit, **kein** Peer-Review). Claude hat den PF-Entwurf an mehreren Stellen korrigiert (s. §10).
+**Status:** Entschieden (Yoka, im Dialog) · **Typ:** Kern-Metrik-Erweiterung (J / SEC-J) · **Reife:** Architektur + Formel-Entwurf festgelegt; Kalibrierung + Kanon-Stub offen.
+**Quelle:** Mehrstündiger Dialog Yoka ↔ Claude (2026-06-04), gestützt auf eine vorgelagerte Gemini-PF-Diskussion (`99_META/J-Nature-diskussion.md`, Kohärenz-Audit, **kein** Peer-Review). Claude hat den PF-Entwurf an mehreren Stellen korrigiert (s. §10).
 **Berührt:** J/SEC-J, D2, Reversibilitäts-Axiom, K04 (Schutzregeln), K08 (Massentierhaltung), K13 (PV-PLANET), K24 (Stewardship), `BEWERTUNGSMACHT_SICHERUNG.md`, `SCORE_MODELL.md`, Drei-Phasen-Modell (2→3-Trigger).
 
 ---
@@ -103,7 +103,7 @@ Beweislast liegt beim Planer/Menschen. Bevor ein Eingriff mit J-Natur ≥ Schwel
 | **Moralpsychologie** (Instrumentalisierung → gesenkte Hemmschwelle ggü. Menschen; Kant/Adorno; kriminolog. „Link" für *Grausamkeit* belegt, für Normalnutzung unbewiesen) | **persönliches Anliegen, NICHT systemrelevant → nicht in Kanon aufbauen** |
 | **Angsthormon-Physiologie** („gegessene Stresshormone → Aggression") | **gestrichen** (physiologisch schwach; = die in E4 entfernte Cortisol-Behauptung — nicht reimportieren) |
 
-Leitlinie (Tobias): *vorne* der unstrittige Umwelt-Hebel + die Ethik-Gates; die moralpsychologische Wohltat „fährt hinten rum mit", ohne als Behauptung aufgebaut zu werden. **Fleischesser ≠ Gewalttäter** — explizit ausgeschlossen.
+Leitlinie (Yoka): *vorne* der unstrittige Umwelt-Hebel + die Ethik-Gates; die moralpsychologische Wohltat „fährt hinten rum mit", ohne als Behauptung aufgebaut zu werden. **Fleischesser ≠ Gewalttäter** — explizit ausgeschlossen.
 
 ---
 
@@ -142,7 +142,7 @@ Kandidat-Antwort auf „Eigenwert hat keinen messbaren Proxy": **institutionell 
 - **Keine neuen Monokultur-Plantagen nötig:** Restholz kommt aus der leichten Zone als Dauerwald; neue Flächen nur, falls Bedarf die Dauerwald-Kapazität übersteigt.
 - **Phasen-Kopplung:** Höhe des Restbedarfs = empirisch/datenabhängig; je reifer Hanf/Myzel/Recycling, desto mehr Fläche wandert „leicht → streng" (gleicher Substitutions-Primat wie bei der Tiernutzung, 2→3-Trigger).
 
-**Status: Kandidat-Option, nicht entschieden.** Von Tobias selbst geflaggter offener Kernpunkt: *ob/wie groß* der Holz-Restbedarf ist. **Nicht in Kanon gießen, bis durchdacht.** Quelle: Dialog 2026-06-04.
+**Status: Kandidat-Option, nicht entschieden.** Von Yoka selbst geflaggter offener Kernpunkt: *ob/wie groß* der Holz-Restbedarf ist. **Nicht in Kanon gießen, bis durchdacht.** Quelle: Dialog 2026-06-04.
 
 **Migration 2026-06-06:** Substanz in eigenen Baustein `02_KONSOLIDIERUNG/SCHUTZZONEN.md` überführt + strukturell weitergedacht (Klassifikations-Logik, messbarer Hebel, sieben präzisierte offene Fragen). Der DEC-§11b hier bleibt als Provenance-Anker, die Live-Arbeit am Konzept läuft im neuen Baustein.
 
@@ -153,4 +153,4 @@ J-Nature erweitert **J = Kern von SEC-J** — der **eingefrorenen Framework-Iden
 
 ---
 
-*KI-Self-Audit-Ableitung + Tobias-Entscheidung, kein externer Peer-Review. Gemini-PF-Diskussion = Kohärenz-Audit (`99_META/J-Nature-diskussion.md`). Die Ethik trägt auf den vier Gates unabhängig von den Stütz-Hypothesen.*
+*KI-Self-Audit-Ableitung + Yoka-Entscheidung, kein externer Peer-Review. Gemini-PF-Diskussion = Kohärenz-Audit (`99_META/J-Nature-diskussion.md`). Die Ethik trägt auf den vier Gates unabhängig von den Stütz-Hypothesen.*
