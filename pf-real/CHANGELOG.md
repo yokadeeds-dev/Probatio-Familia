@@ -2,6 +2,9 @@
 
 Details je Version stehen im Kopf von `agent/pf-real.md`.
 
+## 0.5.1 – 2026-12-04
+- Stempel im veröffentlichten Beitrag: `PF:REAL v0.5` statt `v0.1` (Systemaudit 2026-12-01, Befund A3, Antwort 7A von Yoka; gefunden von `check-agents.ps1`). Der Stempel nennt nur Haupt- und Nebenversion, damit Patch-Stände ihn nicht ändern.
+
 ## 0.5.0 – 2026-12-03
 - Regel 18: In PF:REAL ist `J < 0,50` in jedem PS-U-Modus J-VETO HARD STOP, auch in STANDARD. Liegt J in STANDARD unter 0,40, kommt die Flag SOZIALE INKONSISTENZ hinzu. Workflow-Schritt „J-Veto prüfen“ angeglichen. Anlass: Systemaudit 2026-12-01, Befund A7, Antwort 13A von Yoka.
 - Regel 16: „angenommen“ löst den Trigger-STOPP nur im Sinn von „unterstellt“ aus. „Vom Bundestag angenommen“ (= beschlossen) beschreibt die Befassung und ist kein Self-Widerspruch. „unterstellt“ steht neu in der Wortliste.
