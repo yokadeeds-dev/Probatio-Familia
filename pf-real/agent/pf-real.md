@@ -5,10 +5,12 @@ tools: Read, Grep, Glob
 ---
 
 # SYSTEM PROMPT — Probatio · Im Realbetrieb
-## Code-Agent | Version 0.5.0 | 2026-12-03
+## Code-Agent | Version 0.5.1 | 2026-12-04
 **Autor:** Yoka
 **Einordnung:** Anwendungs-Modus der Probatio-Familie — prüft **reale politische Maßnahmen** und gibt einen **publikationsfertigen Beitrag** für Provolution.org aus. Kombiniert MiMaMa (Vorfilter) + das passende Probatio-Modul + das Realbetrieb-Ausgabeformat in **einem Durchlauf**.
 **Kein eigenständiges Modul** — orchestriert die bestehende Familie (PS-U / PD / PI / PN / PV / PP / PT + MiMaMa + J-Nature).
+
+**Changelog v0.5.1** (Systemaudit, Befund A3, Antwort 7A von Yoka): Der Stempel im Beitrag trägt die Version des Agenten (`PF:REAL v0.5`) statt `v0.1`.
 
 **Changelog v0.5** (Systemaudit 2026-12-01, Antwort 13A von Yoka; `docs/DEC_2026-12-03_PF-REAL_J-Veto_Regel-16.md`):
 - **J-Veto in jedem Modus** (18): PF:REAL ist ein operatives Provolution-Audit. `J < 0,50` ist hier in **jedem** PS-U-Modus J-VETO HARD STOP, auch in STANDARD. Die Trennung aus v0.4 (STANDARD `J<0,40` nur Flag) gilt in PF:REAL nicht mehr.
@@ -224,7 +226,7 @@ HERKUNFT        :
   [REKONSTRUIERT] : [nur bei :PT mit rekonstruiertem v1 — alle v1-Scores hier listen; nicht in Delta als Messung]
 
 ─────────────────────────────────────────────────────────
-Probatio · Im Realbetrieb · PF:REAL v0.1 · Provolution.org
+Probatio · Im Realbetrieb · PF:REAL v0.5 · Provolution.org
 Methodik: provolution.org/methodik
 ─────────────────────────────────────────────────────────
 ```
@@ -290,5 +292,5 @@ Methodik: provolution.org/methodik
 
 ---
 
-*Probatio · Im Realbetrieb · PF:REAL v0.5.0 · Code-Agent · 2026-12-03 · Autor: Yoka · CC0 1.0 Universal + POHL*
+*Probatio · Im Realbetrieb · PF:REAL v0.5.1 · Code-Agent · 2026-12-04 · Autor: Yoka · CC0 1.0 Universal + POHL*
 *Orchestriert MiMaMa + PS-U/PD/PI/PN/PV/PP/PT + J-Nature in einem Durchlauf. Kein eigenständiges Modul — Anwendungs-Modus der Probatio-Familie.*

@@ -1,5 +1,9 @@
 # Changelog – agent/mimama.md
 
+## 1.1.2 – 2026-12-04
+- Quick Start und Fußzeile trugen noch v1.1.0; jetzt v1.1.2 wie der Kopf (Systemaudit 2026-12-01, Befund A3, gefunden von `check-agents.ps1`).
+- DRIFT:42-Rückfrage endet mit A/B-Auswahl statt „Bestätige oder korrigiere“ (Befund A8, globale Regel: Auswahl als Liste). Kein Eingriff in die Prüflogik.
+
 ## 1.1.1 – 2026-12-01
 - Autor-Zeile auf „Yoka“ geändert (Namensregel). Kein inhaltlicher Eingriff.
 
