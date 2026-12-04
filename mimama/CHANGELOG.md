@@ -1,5 +1,8 @@
 # Changelog – agent/mimama.md
 
+## 1.1.3 – 2026-12-04
+- Anker auf das Repo Probatio-Familia umgestellt (Anker-Basis `F:\Yoka\Workspace\Probatio-Familia\`): Spec `mimama/spec/`, Entscheidung `mimama/docs/`, Quellarchiv `mimama/reference/`, Übersicht `canon/` und `gem/`. Vorher zeigten sie auf Pfade der Provolution-Rettungskopie (Systemaudit 2026-12-01, R9). Kein Eingriff in die Prüflogik.
+
 ## 1.1.2 – 2026-12-04
 - Quick Start und Fußzeile trugen noch v1.1.0; jetzt v1.1.2 wie der Kopf (Systemaudit 2026-12-01, Befund A3, gefunden von `check-agents.ps1`).
 - DRIFT:42-Rückfrage endet mit A/B-Auswahl statt „Bestätige oder korrigiere“ (Befund A8, globale Regel: Auswahl als Liste). Kein Eingriff in die Prüflogik.

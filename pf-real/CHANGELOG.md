@@ -2,6 +2,9 @@
 
 Details je Version stehen im Kopf von `agent/pf-real.md`.
 
+## 0.5.2 – 2026-12-04
+- WISSENS-ANKER, Repo-Kontext und J-Nature-Anker auf das Repo Probatio-Familia umgestellt (`canon/`, `gem/`, `mimama/spec/`, `j-nature/`, `vollwerk-anker/`). Nicht dort: ANTIFRAGILITY, HEBEL_KATALOG, Strategie 2026-06-04; als offen markiert (Systemaudit 2026-12-01, R9).
+
 ## 0.5.1 – 2026-12-04
 - Stempel im veröffentlichten Beitrag: `PF:REAL v0.5` statt `v0.1` (Systemaudit 2026-12-01, Befund A3, Antwort 7A von Yoka; gefunden von `check-agents.ps1`). Der Stempel nennt nur Haupt- und Nebenversion, damit Patch-Stände ihn nicht ändern.
 
