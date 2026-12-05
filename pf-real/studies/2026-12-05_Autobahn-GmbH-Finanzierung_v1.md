@@ -3,6 +3,7 @@
 **Lauf:** 2026-12-05 · Agent `pf-real` v0.5.2 · Vollmodus
 **Status:** Baseline für spätere Re-Audits (`PF:REAL:PT`) nach Ausschussbericht und 2./3. Lesung
 **Ergebnis:** PS-U:STANDARD 0,46 DEFIZITÄR · Grenzfall J = 0,475, gerundet 0,50, daher kein J-VETO · PD-Zweitlauf 0,56 DEFIZITÄR (vorläufig)
+**Nachtrag 2026-12-05:** Abgleich mit dem geleakten PD-Gutachten (Spiegel, um den 22.11.2026), Verdikt unverändert, siehe Ende der Datei
 **Prüfunterlagen:** amtliche PDFs (Bundestag, Bundesrat, Anhörung), für den Lauf lokal als Text extrahiert, nicht im Repo. URLs stehen im Beitrag.
 
 ```
@@ -631,3 +632,39 @@ Stichproben gegen die extrahierten Quelltexte, alle bestätigt:
 | Flags INEFFIZIENT und JUSTICE-MARGINAL | `canon/06_framework_extensions_v2.0_SECJ.md` Z. 53, 99 |
 
 Nicht geprüft: Skalen-Karte, Teilwerte von S, C, J und J-Nature (Urteil des Laufs), Lesestand der Beckers-Studie.
+
+## Nachtrag 2026-12-05: Abgleich mit dem geleakten PD-Gutachten
+
+**Gegenstand:** ein als Verschlusssache eingestuftes Gutachten der bundeseigenen Beratungsgesellschaft PD im Auftrag des Bundesverkehrsministeriums. Der Spiegel berichtete um den 22.11.2026 darüber, einen Tag vor der Anhörung im Verkehrsausschuss. Das Gutachten liegt nicht vor. Der Spiegel-Artikel steht hinter einer Bezahlschranke und ist nicht gelesen. Alle Angaben unten stammen aus Folgeberichten und gelten als **[UNVERIFIZIERT]**. Erstellungsdatum des Gutachtens: unbekannt.
+
+**Kein neuer Lauf:** Ein Leak erfüllt das Trigger-Gate nicht (Regel 1). Der Abgleich ändert keine Werte dieser v1. Er hält fest, was ein Re-Audit nach dem Ausschussbericht prüfen soll.
+
+| Punkt | PD-Gutachten (laut Berichten) | Diese Studie v1 | Verhältnis |
+|---|---|---|---|
+| Bewertung des Bilger-Entwurfs | 65,8 %; zum Vergleich: bisherige Haushaltsfinanzierung 56,6 %, ganze Lkw-Maut 77,4 %, Lkw- plus Pkw-Maut 79,9 % (Maß: volkswirtschaftlicher Gesamtnutzen bis 2056) | PS-U 0,46 DEFIZITÄR | Gleiche Richtung: besser als die bisherige Haushaltsfinanzierung, aber nicht ausreichend. Die Skalen sind nicht vergleichbar |
+| Reicht die Maut für den Schuldendienst? | Nein, langfristig nicht. Neue Einnahmen werden spätestens Anfang 2034 nötig, selbst bei bis zu 20 Mrd. € Schulden | S Teilziel (e) ✗ | Deckt sich; das Gutachten nennt das Jahr |
+| Grenze für die Schulden | Bis zu 20 Mrd. € als Annahme im Modell | K1 ✗: Grenze nur in der Begründung; Gegenentwurf 1 | Stützt K1: Das Gutachten des eigenen Ministeriums rechnet mit einer Grenze, die im Normtext fehlt |
+| Alternativen | Vier Modelle verglichen | Vorblatt C „keine Alternativen“; PD-E Verzerrung (1); Gegenentwurf 9 | Stützt PD-E (1), falls das Gutachten vor dem Kabinettsbeschluss vorlag |
+| Transparenz | Verschlusssache; der Bundestag berät ohne das Gutachten | nicht erfasst | Neu für das Re-Audit: würde PD-J2 (Verfahren) eher senken |
+| Lösungsweg | Mehr Nutzereinnahmen: ganze Lkw-Maut oder zusätzlich eine streckenabhängige Pkw-Maut | Günstigere Kredite über den Bund, Grundfinanzierung aus dem Haushalt, Grenze, Tilgung, Zustimmung des Parlaments | Abweichung: Das Gutachten sucht neue Einnahmen, die Studie senkt Kosten und sichert die Kontrolle |
+| Pkw-Fahrende | Pkw-Maut ohne Steuerausgleich, auch für Fahrzeuge aus dem Ausland; die Gutachter sehen ein hohes Klagerisiko | J Teilaspekt c = 0,70, gestützt auf „keine Pkw-Maut“ | Das bestbewertete Modell des Gutachtens würde J (Teilaspekt c) und C belasten; eigene Prüfung nötig |
+| Ganze Lkw-Maut | Was „ganz“ umfasst, beschreiben die Berichte nicht | Zweckbindung des Bundesanteils einschließlich Schiene als tragendes Element (Block 3) | Möglicher Konflikt mit der Schienen-Zweckbindung; offen |
+| Sondervermögen | Läuft 2037 aus (eine Quelle: Ende 2036) | nicht erfasst | Lücke dieser v1 |
+| Zinsaufschlag, Schuldenbremse, Ausgleich für die Länder | In den gelesenen Berichten nicht erwähnt | E 0,40; Länder tragen ≈ 47 % des Steuersaldos | nicht vergleichbar |
+
+Die in Berichten genannten 4.400 € pro Jahr für Pendler sind eine Modellrechnung des Münchner Merkur (10 Cent pro km, 100 km je Strecke), keine Angabe des Gutachtens. Einen Kilometersatz nennen die Berichte nicht.
+
+**Reaktionen laut Berichten:** Das Ministerium erklärte, im Koalitionsvertrag gebe es keinen Auftrag, eine Pkw-Maut vorzubereiten; eine Prüfung finde derzeit nicht statt. Minister Bilger ließ offen, ob eine Pkw-Maut nach der laufenden Wahlperiode infrage kommt.
+
+**Für das Re-Audit (`PF:REAL:PT`, Baseline = diese v1):**
+- Gutachten oder Spiegel-Original beschaffen, Erstellungsdatum klären (vor oder nach dem Kabinettsbeschluss).
+- Finanzierungslücke ab 2034 und das Auslaufen des Sondervermögens in S einbeziehen.
+- Prüfen, ob der Bundestag das Gutachten erhalten hat (PD-J2).
+
+**Quellen des Nachtrags** (gelesen am 2026-12-05):
+- leinetal24, 22.11.2026: https://www.leinetal24.de/welt/pkw-maut-auf-autobahnen-geheimes-regierungs-gutachten-zr-94602565.html
+- apollo-news, 22.11.2026: https://apollo-news.net/gutachten-im-verkehrsministerium-empfiehlt-pkw-maut-auf-deutschen-autobahnen/
+- mobiflip, 23.11.2026: https://www.mobiflip.de/?p=495863
+- web.de (übernommen von auto motor und sport), 23.11.2026: https://web.de/magazine/auto/geheimes-gutachten-pkw-maut-plaene-deutschland-42975252
+- Berliner Kurier, 29.11.2026, teils hinter Bezahlschranke: https://www.berliner-kurier.de/article/ratgeberautopkw-maut-autobahn-kosten-pendler-4400-euro-10639614
+- Nicht gelesen: Spiegel-Original (Bezahlschranke), https://www.spiegel.de/wirtschaft/autobahnen-vertrauliches-gutachten-empfiehlt-pkw-maut-zur-finanzierung-a-e105dfef-32ed-4421-9a26-b935f697e8f9; Tagesspiegel Background (HTTP 403)
