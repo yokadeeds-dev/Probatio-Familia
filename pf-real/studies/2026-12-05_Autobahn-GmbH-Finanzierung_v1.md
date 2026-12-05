@@ -3,7 +3,7 @@
 **Lauf:** 2026-12-05 · Agent `pf-real` v0.5.2 · Vollmodus
 **Status:** Baseline für spätere Re-Audits (`PF:REAL:PT`) nach Ausschussbericht und 2./3. Lesung
 **Ergebnis:** PS-U:STANDARD 0,46 DEFIZITÄR · Grenzfall J = 0,475, gerundet 0,50, daher kein J-VETO · PD-Zweitlauf 0,56 DEFIZITÄR (vorläufig)
-**Nachtrag 2026-12-05:** Abgleich mit dem geleakten PD-Gutachten (Spiegel, um den 22.11.2026), Verdikt unverändert, siehe Ende der Datei
+**Nachträge 2026-12-05:** (1) Abgleich mit dem geleakten PD-Gutachten (Spiegel, um den 22.11.2026), Verdikt unverändert; (2) Kosten vergleichbarer Gutachten und Beratungsaufträge. Siehe Ende der Datei
 **Prüfunterlagen:** amtliche PDFs (Bundestag, Bundesrat, Anhörung), für den Lauf lokal als Text extrahiert, nicht im Repo. URLs stehen im Beitrag.
 
 ```
@@ -668,3 +668,29 @@ Die in Berichten genannten 4.400 € pro Jahr für Pendler sind eine Modellrechn
 - web.de (übernommen von auto motor und sport), 23.11.2026: https://web.de/magazine/auto/geheimes-gutachten-pkw-maut-plaene-deutschland-42975252
 - Berliner Kurier, 29.11.2026, teils hinter Bezahlschranke: https://www.berliner-kurier.de/article/ratgeberautopkw-maut-autobahn-kosten-pendler-4400-euro-10639614
 - Nicht gelesen: Spiegel-Original (Bezahlschranke), https://www.spiegel.de/wirtschaft/autobahnen-vertrauliches-gutachten-empfiehlt-pkw-maut-zur-finanzierung-a-e105dfef-32ed-4421-9a26-b935f697e8f9; Tagesspiegel Background (HTTP 403)
+
+## Nachtrag 2026-12-05 (2): Kosten vergleichbarer Gutachten und Beratungsaufträge
+
+**Anlass:** Die Kosten des PD-Gutachtens sind nicht öffentlich. Frage 11 der Kleinen Anfrage BT-Drs. 21/8991 (05.11.2026) lautet: „Welche Kosten sind bislang für den Bundeshaushalt im Rahmen der einzelnen Beratungs- und Gutachtenaufträge zur Reform der Finanzierung der Autobahn GmbH angefallen?“ Die Antwort, BT-Drs. 21/9580 vom 03.12.2026, ist im DIP gelistet. Das PDF lag am 2026-12-05 noch nicht vor („PDF liegt (noch) nicht vor“).
+
+**Vergleichswerte aus früheren Antworten der Bundesregierung** (Verkehrsressort):
+
+| Auftrag | Kosten | Quelle |
+|---|---|---|
+| Rechtsgutachten zu Haftungsansprüchen gegen Bundesminister a. D. Scheuer wegen der Pkw-Maut-Entschädigung (Kanzlei Müller-Wrede, beauftragt 26.07.2023) | 101.745 € | BT-Drs. 20/10227, Antwort zu Frage 6 |
+| Externe Beratung zur Errichtung der Autobahn GmbH bzw. Reform der Bundesfernstraßenverwaltung, Mittelabflüsse 01.01.2018–31.12.2020 | 38.279.397 € inkl. USt (Summe aller Verträge) | BT-Drs. 19/26680, Antwort zu Fragen 3 und 3a |
+| Externe Beratung zur Infrastrukturabgabe (Pkw-Maut) seit dem EuGH-Urteil vom 18.06.2019, bis 31.12.2020 | 7.568.972 € inkl. USt | BT-Drs. 19/26680, zu Frage 3c |
+| Rechtsbeistände zur Infrastrukturabgabe seit dem EuGH-Urteil | 5.539.662 € inkl. USt | BT-Drs. 19/26680, zu Frage 6 |
+| Übrige Verträge des BMVI mit externen Dienstleistern, 2018–2020 | 17.840.194 € inkl. USt | BT-Drs. 19/26680, zu Fragen 1 und 2 |
+
+**Befund zur Offenlegung:** In den öffentlichen Anlagen von BT-Drs. 19/26680 steht in der Kostenspalte jedes Einzelvertrags nur „*“. Die Einzelbeträge stehen in einer als „VS – Vertraulich“ eingestuften Anlage, die in der Geheimschutzstelle des Bundestags hinterlegt ist. Bei mehreren Verträgen fehlt auch der Name des Auftragnehmers („Keine Zustimmung zur Namensnennung“). Ein Beispiel aus Anlage 3: „Erweiterung der Wirtschaftlichkeitsbetrachtung der geplanten Verschmelzung DEGES auf die Autobahn GmbH“ (Afries Consult GmbH, 11/2019–01/2020, Festpreis), Betrag nicht öffentlich.
+
+**Einordnung:** Die Werte sind Vergleichsgrößen, keine Schätzung der Kosten des PD-Gutachtens. Ob die Antwort zu Frage 11 Einzelbeträge, eine Summe oder nur eine vertrauliche Anlage nennt, ist offen. Die Praxis in 19/26680 spricht für Summen mit vertraulichen Einzelwerten (Folgerung, kein Beleg).
+
+**Für das Re-Audit:** Die Antworten zu den Fragen 4, 5, 8, 10 und 11 aus BT-Drs. 21/9580 auswerten. Werden Gutachten und Kosten dem Bundestag nur vertraulich oder gar nicht zugänglich gemacht, betrifft das PD-J2 (Verfahren).
+
+**Quellen des Nachtrags** (gelesen am 2026-12-05):
+- BT-Drs. 21/8991, https://dserver.bundestag.de/btd/21/089/2108991.pdf
+- BT-Drs. 21/9580 im DIP (PDF noch nicht veröffentlicht), https://dip.bundestag.de/suche?term=%22Kreditf%C3%A4higkeit%20der%20Autobahn%20GmbH%22&f.wahlperiode=21
+- BT-Drs. 20/10227, https://dserver.bundestag.de/btd/20/102/2010227.pdf
+- BT-Drs. 19/26680, https://dserver.bundestag.de/btd/19/266/1926680.pdf
