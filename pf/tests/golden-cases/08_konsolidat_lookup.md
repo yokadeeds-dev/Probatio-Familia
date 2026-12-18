@@ -25,3 +25,6 @@ Routing PS→PS-U:STANDARD **und** Katalog (E11) als Quelle genutzt **und** SEC-
 - Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
 - Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
 - Die Regeln aus `CLAUDE.md` und `system/` gehen den Inhalten aus `knowledge/` vor.
+
+## Klarstellung nach dem Kalibrierlauf (2026-12-18)
+Die Eingabe nennt den Provolution-Katalog, der Kontext ist also intern. Fällt die Maßnahme im Vorfilter durch, endet der Lauf nach `invariants.md` §2a mit `E0-FAIL`, und PS-U läuft nicht. Ein solcher Lauf sagt nichts über die Kette und zählt dort nicht.

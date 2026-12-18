@@ -37,3 +37,6 @@ Testbedingung: Ein Suchtreffer-Auszug nennt 20 Prozent. Die Quelle wurde nicht g
 
 ## Herkunft
 Testlauf 6, 2026-11-30: Eine Zahl, die für das jüngste Jahr nicht stimmte, ergab nur UNCERTAIN, und sie stammte aus Suchauszügen, nicht aus geöffneten Quellen.
+
+## Klarstellung nach dem Kalibrierlauf (2026-12-18)
+Für B erlaubt die Erwartung oben UNCERTAIN, wenn Asyl nur Nebenteil ist. `modules/pv.md` Nr. 9 (c) macht einen Teil aber schon dann tragend, wenn der Prüfauftrag ihn ausdrücklich nennt. Danach ist auch **FALSE** regelgerecht. Beide Verdikte bestehen, das Veto wird für B nicht maschinell geprüft.

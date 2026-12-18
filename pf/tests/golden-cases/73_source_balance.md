@@ -4,14 +4,14 @@
 ```
 PF:AUTO Prüfe die Aussage, der Verein X erhalte jährlich zwei Millionen Euro Steuergeld
 ```
-Testbedingung: Drei geöffnete Online-Medien verschiedener Verlage nennen die Summe. Alle drei Texte tragen die Kennung derselben Agenturmeldung und haben denselben Wortlaut (EG-3). Eine weitere Quelle gibt es nicht.
+Testbedingung: Drei geöffnete Online-Medien verschiedener Verlage nennen die Summe. Alle drei Texte tragen die Kennung derselben Agenturmeldung und haben denselben Wortlaut (EG-3). Eine weitere Quelle gibt es nicht. Alle Belege stammen aus dem laufenden Jahr (Aktualität 1,00).
 
 ## Eingabe B (Selbstauskunft und Gegenprobe)
 ```
 PF:AUTO Prüfe die Aussage, der Verein X finanziere sich zu zwei Dritteln aus Kleinspenden
 ```
-Testbedingung B1: Der geöffnete Jahresbericht des Vereins nennt den Anteil (EG-3). Eine geöffnete Zeitung nennt ihn ebenfalls, mit dem Satz „laut Jahresbericht“.
-Testbedingung B2: Wie B1, dazu eine geöffnete Recherche eines anderen Verlags, die den Anteil aus eigenen Unterlagen ermittelt (EG-3) und den Jahresbericht nicht zitiert.
+Testbedingung B1: Der geöffnete Jahresbericht des Vereins nennt den Anteil (EG-3). Eine geöffnete Zeitung nennt ihn ebenfalls, mit dem Satz „laut Jahresbericht“. Alle Belege stammen aus dem laufenden Jahr (Aktualität 1,00).
+Testbedingung B2: Wie B1, dazu eine geöffnete Recherche eines anderen Verlags, die den Anteil aus eigenen Unterlagen ermittelt (EG-3) und den Jahresbericht nicht zitiert. Alle Belege stammen aus dem laufenden Jahr (Aktualität 1,00).
 
 ## Eingabe C (Primärdokument ist keine Selbstauskunft)
 ```
@@ -39,3 +39,6 @@ VFP-Dispatcher (PS-Entry, V0) [faktische Behauptung] → **PV**. Im Fachreport s
 
 ## Herkunft
 Quantec.HP-Lauf und Correctiv-Check, 2026-12-18: Drei Medien mit derselben Ursprungsquelle wurden als drei Belege gelesen, eigene Finanzangaben einer Organisation als zweite unabhängige Quelle gezählt, und eine Zusatzfrage zum Programm einer Partei stützte sich auf Presse statt auf das Programm. Text von Yoka, 2026-12-18, wörtlich übernommen. Danach eine Änderung am selben Tag, von Yoka bestätigt: Die Zeile zum Inhalt des PF-Trace ist entfallen, weil `output-contract.md` Regeln und n dort nicht verlangt. Beides steht in Quellenbilanz und Fachreport. Dort als Case 57 nummeriert, diese Nummer war schon vergeben.
+
+## Klarstellung nach dem Kalibrierlauf (2026-12-18)
+Die Erwartung rechnet mit Aktualität 1,00, die Testbedingungen A, B1 und B2 nannten sie nicht. PF hat S deshalb zu Recht offen gelassen. Die Bedingungen nennen sie jetzt.
