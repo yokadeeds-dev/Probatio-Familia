@@ -33,6 +33,7 @@ TESTS = REPO / "pf" / "tests"
 SOLL = TESTS / "harness" / "soll.json"
 REGELSTAND = "edbb57e"
 SCHLUESSEL = "PROBATIO_ANTHROPIC_HARNESS"  # eigener Name: ANTHROPIC_API_KEY wuerde auch Claude Code auf die API umstellen
+BEREICH = "PROBATIO_ANTHROPIC_WORKSPACE"  # Workspace-ID, nur noetig bei einem Schluessel fuer die ganze Organisation
 # US-Dollar je Million Tokens, Opus-Klasse, Stand November 2026: Eingabe, Cache schreiben (5 min), Cache lesen, Ausgabe
 PREISE = (4.0, 5.0, 0.2, 20.0)
 KATEGORIEN = ["Routing", "Kette", "Verdikt", "Veto", "Werte", "Pflichtblöcke", "Verbotenes"]
@@ -463,12 +464,13 @@ def werkzeug(ordner, name, ein):
 
 def api_client():
     import anthropic
-    schluessel = os.environ.get(SCHLUESSEL)
+    schluessel, bereich = os.environ.get(SCHLUESSEL), os.environ.get(BEREICH)
     if not schluessel:
         sys.exit(f"Umgebungsvariable {SCHLUESSEL} fehlt")
     for k in [k for k in os.environ if k.startswith("ANTHROPIC")]:
         del os.environ[k]  # sonst mischen sich fremde Adresse oder Anmeldung ein
-    return anthropic.Anthropic(api_key=schluessel, base_url="https://api.anthropic.com", max_retries=6)
+    return anthropic.Anthropic(api_key=schluessel, base_url="https://api.anthropic.com", max_retries=6,
+                               default_headers={"anthropic-workspace-id": bereich} if bereich else None)
 
 
 def api_modell(client, name):
