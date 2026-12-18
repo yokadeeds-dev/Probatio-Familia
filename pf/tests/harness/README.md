@@ -17,10 +17,24 @@ python scripts/golden_harness.py auswerten
 
 ## Wie ein Lauf abläuft
 
-- Claude Code läuft ohne Oberfläche, mit der vorhandenen Anmeldung. Geerbte API-Schlüssel werden entfernt, es entstehen keine API-Gebühren. Der Verbrauch zählt auf das Abo.
+- Standardweg: Claude Code läuft ohne Oberfläche, mit der vorhandenen Anmeldung. Geerbte API-Schlüssel werden entfernt, es entstehen keine API-Gebühren. Der Verbrauch zählt auf das Abo.
 - PF kommt aus dem eingefrorenen Commit (`REGELSTAND`), ohne `tests/` und ohne Schema-Beispiele. Liest ein Lauf mit den Datei-Werkzeugen außerhalb dieses Ordners, zählt er als technisch ausgefallen.
 - Eigene globale Anweisungen, Memory und Hooks sind aus. PF bekommt Eingabe, Testrahmen, Testbedingung und Quelltext, nie die Erwartung.
 - Jede Eingabe endet mit „Bitte mit JSON.“, weil die Auswertung das JSON braucht (`system/output-contract.md` §4g).
+
+## Zweiter Weg: Claude API
+
+`laufen --api` führt dieselben Fälle über die Claude API aus, mit einer eigenen Werkzeugschleife (Read, Grep, Glob, nur im Testordner). Claude Code wird nicht gebraucht, nur Python, Git und Netz.
+
+```
+pip install jsonschema anthropic
+python scripts/golden_harness.py laufen --api --n 1 --budget 5 --ordner .harness/api-probe
+```
+
+- **Schlüssel:** nur aus der Umgebungsvariable `PROBATIO_ANTHROPIC_HARNESS`. Nicht `ANTHROPIC_API_KEY` verwenden, sonst rechnet auch Claude Code über die API ab. Gilt der Schlüssel für die ganze Organisation statt für einen Workspace, muss zusätzlich die Workspace-ID in `PROBATIO_ANTHROPIC_WORKSPACE` stehen.
+- **Kosten:** Jeder Lauf kostet Geld oder Guthaben. Die Ausgabe zeigt den Betrag je Lauf und die Summe, gerechnet mit den Preisen im Skript. `--budget` (Vorgabe 5 US-Dollar) gilt je Aufruf. Laufende Läufe zählen mit dem bisher teuersten Betrag mit. Nur wenn ein Lauf teurer wird als alle davor, kann die Summe leicht darüber liegen.
+- **`--regeln-vorladen`** stellt alle Dateien aus `system/` und `modules/` sowie das Schema in den Systemtext. Das spart Kosten, nimmt PF aber die Aufgabe ab, die richtige Regeldatei selbst zu öffnen. Die Fehlerrate kann dadurch besser ausfallen als im Betrieb.
+- **Nicht mischen:** Claude Code und API haben verschiedene Systemtexte und Werkzeuge. Kalibrier- und Messlauf nehmen denselben Weg. Ein Ergebnisordner nimmt nur einen Weg an.
 
 ## Kategorien
 

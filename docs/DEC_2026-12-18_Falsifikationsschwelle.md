@@ -30,3 +30,7 @@ Zusatzregel gegen Zufall: „C wird nötig“ gilt nur, wenn auch die Untergrenz
 ## Offen geblieben beim Ableiten
 
 Golden Case 37 nennt C = 0,78. Nach `pf/system/output-contract.md` §4d Nr. 10 wird 0,775 auf 0,80 gerundet. Fall und Regel passen nicht zusammen. Wegen des eingefrorenen Regelstands ist nichts geändert, der Fall ist vom Harness ausgenommen.
+
+## Nachtrag 2026-12-18: Ausführung über die Claude API
+
+Yoka hat entschieden, Kalibrier- und Messlauf über die Claude API laufen zu lassen (`laufen --api`). Beide Läufe nehmen denselben Weg und dieselben Einstellungen. Damit entfällt die Bindung an den 19.12., 10 Uhr, sie galt nur dem Abo-Limit. Schwellen, Laufzahl und Regelstand bleiben unverändert. Ob die Regeldateien vorgeladen werden, entscheidet sich nach einem Probelauf zu den Kosten und vor dem Kalibrierlauf.
