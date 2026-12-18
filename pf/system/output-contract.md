@@ -31,6 +31,7 @@ Jede Standardausgabe hat vier Blöcke + Modi-Footer, in dieser Reihenfolge:
 ■ PF-Trace
   <Eingang> → VFP-Dispatcher [<Typ>] → <Modul> → <Verdikt>
   (→ Chaining: <Modul> → <Verdikt>, falls ausgelöst)
+  Lauf: <PF-JJJJMMTT-HHMMSS> | <JJJJ-MM-TT HH:MM Zeitzone> | Modell: <Kennung> | Regelstand: <Commit>
 
 ────────────────────────────────────────────
 Modi: PF:AUTO · [X]:FULL · [X]:PLAIN · [X]:LITE · [X]:J · [X]:VFP · PV:MMM · PP:KANT · PN:S · PS:E1–E8 · PT:CHECK · PF:HELP
@@ -110,6 +111,12 @@ Modi: PF:AUTO · [X]:FULL · … (Footer wie in §1)
 - Bei unvollständigem Lesestand endet der Trace mit `[VORLÄUFIG, Lesestand S. a–b von n]`.
 - Zeigt Eingang → Dispatcher/Bypass → Modul(e) → Verdikt(e).
 - Chaining-Segmente werden angehängt, nicht verschachtelt.
+- **Zeile „Lauf“** *(DEC_2026-12-18, Architekturbericht)*: letzte Zeile jedes PF-Trace, in jedem Modus mit Trace, einmal je Lauf, auch bei Ketten.
+  1. **Zeit** ist die Systemzeit beim Start des Laufs mit Zeitzone. Die **Lauf-ID** wird daraus gebildet: `PF-JJJJMMTT-HHMMSS`. Ist nur das Datum bekannt, stehen Datum und `PF-JJJJMMTT-ohne-Uhrzeit`.
+  2. **Modell** ist die genaue Kennung, die die Laufzeitumgebung nennt.
+  3. **Regelstand** ist der kurze Commit-Hash des Repos (`git rev-parse --short HEAD`). Gibt es im Ordner `pf/` nicht eingecheckte Änderungen (`git status --porcelain -- .`), folgt der Zusatz „+ geändert“.
+  4. **Nie erfinden.** Was der Lauf nicht ermitteln kann (kein Zugriff auf Uhr, Modellkennung oder Git), steht als „nicht ermittelbar“. Ein geratener Wert ist schlimmer als eine Lücke.
+  5. **Grenze:** Die Zeile macht einen Lauf zuordenbar. Wortgleich wiederholbar wird er dadurch nicht, weil das Modell nicht deterministisch antwortet.
 
 ---
 
@@ -269,6 +276,18 @@ Diese Regel gilt **nur für das, was ausgegeben wird**. Kanon, Moduldateien, Rec
 4. **Abkürzungen ausschreiben.** E1 bis E8 stehen beim ersten Auftreten mit Namen („Ebene 1, Zielklarheit“). S, E, C, J stehen beim ersten Auftreten ausgeschrieben („Ausreichend (S)“, „Effizient (E)“, „Stimmig (C)“, „Gerecht (J)“). Danach sind die Kürzel in Tabellen erlaubt. Die Kurzfassung kommt ganz ohne Kürzel aus.
 5. **Unverändert bleiben:** Befehle und Modi (`PF:AUTO`, `PV:FULL`), die technische Zeile des PF-Trace, die Modi-Fußzeile, Dateinamen, Fundstellen (zum Beispiel BT-Drs.), Zitate und Eigennamen. Die Überschrift des Blocks lautet „Prüfweg (PF-Trace)“.
 6. **Nichts ändert sich an Rechnung und Verdikt.** Die Regel ersetzt Anzeige-Wörter, keine Werte, Schwellen oder Bänder.
+
+---
+
+## 4f. Hinweis „Normative Setzung“ *(DEC_2026-12-18, Architekturbericht)*
+
+Zahlen wirken wie Messwerte. E0, PS-U und J-Nature rechnen aber mit gesetzten Kriterien, Gewichten und Schwellen. Deshalb steht dieser Satz im Bericht, wörtlich:
+
+> **Normative Setzung, keine Messung: Kriterien, Gewichte und Schwellen sind Wertentscheidungen. Die Einzelwerte sind begründete Einstufungen und anfechtbar.**
+
+1. **Wann:** sobald der Bericht eine E0-Tabelle, einen PS-U-Wert (STANDARD oder JUSTICE) oder einen J-Nature-Wert enthält.
+2. **Wo:** einmal je Bericht, direkt unter dem ersten dieser Werte im Fachreport, im Modus J direkt unter dem J-Urteil. Die Kurzfassung bleibt unverändert.
+3. **Was er nicht tut:** Er ändert keinen Wert, keine Schwelle und kein Verdikt. Ein Veto bleibt absolut (`invariants.md` §2), und der Satz steht nie als Relativierung neben dem Veto.
 
 ---
 

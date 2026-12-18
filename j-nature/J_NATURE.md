@@ -50,6 +50,8 @@ Eine strukturell garantierte **„Stimme der Stummen"** in der Probatio — **In
 ## MRV-Ehrlichkeit
 **L** und **Eigenwert** sind **falsifizierbare, evidenz-gestufte Annahmen**, keine Messwerte (Cambridge 2012 / London 2024 „realistic possibility"; bei Sentienz-Ungewissheit Vorsorge-Aufschlag, nicht „Schaden 0"). **Keine** präzise Leid-„Messung", keine Cortisol-Overclaims.
 
+**Normative Setzung, keine Messung** *(2026-12-18)*: Auch die Verknüpfungen (`max`, Produkt, `min`) und die Veto-Schwelle sind Wertentscheidungen. Jeder Bericht mit einem J-Nature-Wert nennt das (PF: `pf/system/output-contract.md` §4f, PF:REAL: Regel 20). Formel, Schwelle und Veto bleiben unverändert.
+
 ## Operationalisierung (Score)
 
 **Architektur → rechnbarer Score.** Alle Zahlen sind **illustrativ + evidenz-gestuft** (keine Messwerte); Schwellen bleiben „Verfahren statt Dekret" (via Probatio/GA kalibrierbar). Jede Variable 0–1 (konsistent mit `ZUSAMMENFÜHRUNG.md` §1).

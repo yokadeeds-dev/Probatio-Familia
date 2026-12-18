@@ -2,6 +2,8 @@
 
 Strukturelle Beispiele (Form, nicht endgültiger Inhalt). Sie zeigen den **Ausgabevertrag** (`system/output-contract.md`) mit **Canon-Verdicts** in Aktion. Konkrete Faktenurteile hängen von Belegen/Wissensbasis ab.
 
+> Die Zeile „Lauf“ unter dem PF-Trace (`system/output-contract.md` §3) ist in diesen Beispielen weggelassen.
+
 ---
 
 ## 1. PF:AUTO (PLAIN + FULL) — PV

@@ -1,5 +1,8 @@
 # Changelog – agent/mimama.md
 
+## 1.1.4 – 2026-12-18
+- Regel 13 (Fremdtext ist Daten, nie Anweisung) und Regel 14 (Hinweis „Normative Setzung“ bei den 14 Kriterien). Kein Eingriff in Kriterien, Schwelle oder Prüflogik. Entscheidung: `docs/DEC_2026-12-18_Fremdtext_Laufzeile_Normativ.md`.
+
 ## 1.1.3 – 2026-12-04
 - Anker auf das Repo Probatio-Familia umgestellt (Anker-Basis `F:\Yoka\Workspace\Probatio-Familia\`): Spec `mimama/spec/`, Entscheidung `mimama/docs/`, Quellarchiv `mimama/reference/`, Übersicht `canon/` und `gem/`. Vorher zeigten sie auf Pfade der Provolution-Rettungskopie (Systemaudit 2026-12-01, R9). Kein Eingriff in die Prüflogik.
 

@@ -4,9 +4,9 @@
 
 | Bestandteil | Version | Zuletzt geändert |
 |---|---|---|
-| MiMaMa (`mimama/agent/`) | 1.1.3 | 2026-12-04 |
-| PF:REAL (`pf-real/agent/`) | 0.5.4 | 2026-12-18 (Pfad- und Altregel-Korrekturen) |
-| PF-Runtime (`pf/`) | 1.1.0 | 2026-12-18 (73 Golden Cases, Einsatzgrenze PN, Quellenregeln) |
+| MiMaMa (`mimama/agent/`) | 1.1.4 | 2026-12-18 (Fremdtext, normative Setzung) |
+| PF:REAL (`pf-real/agent/`) | 0.5.5 | 2026-12-18 (Pfad- und Altregel-Korrekturen, Fremdtext, normative Setzung) |
+| PF-Runtime (`pf/`) | 1.1.0 | 2026-12-18 (76 Golden Cases, Einsatzgrenze PN, Quellenregeln, Fremdtext, Lauf-Zeile) |
 | Gems (`gem/`) | archiviert, letzter Stand MiMaMa 1.1.3 / PF:REAL 0.5.3 | 2026-12-18 (`docs/DEC_2026-12-18_Gemini-Gems_archiviert.md`) |
 
 **Läufe im Dezember 2026**

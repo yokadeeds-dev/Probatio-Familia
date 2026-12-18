@@ -25,6 +25,7 @@ SEC-J(m, justice) = 0,25·S + 0,15·E + 0,20·C + 0,40·J     (J dominant)
 ```
 Begründung J-Dominanz: bei Achse-10-Maßnahmen ist Gerechtigkeit **Zweck**, nicht Eigenschaft (analog PN, J=0,40).
 Werte S/E/C/J: Beleg, `?` und Entscheidbarkeit nach `system/output-contract.md` §4b. Läuft JUSTICE als Zusatzglied, regelt `system/chaining-rules.md` §1a Nr. 7, ob S/E/C übernommen oder neu bewertet werden. Das J-Veto braucht einen belegten J-Wert.
+Gewichte und Schwellen sind normative Setzungen, keine Messung. Der Hinweis nach `system/output-contract.md` §4f ist Pflicht. Er schwächt das Veto nicht ab.
 
 ## Verdicts
 | Score | Verdict | Plain |
