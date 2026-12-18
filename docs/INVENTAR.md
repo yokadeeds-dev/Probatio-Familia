@@ -6,7 +6,7 @@
 |---|---|---|
 | MiMaMa (`mimama/agent/`) | 1.1.3 | 2026-12-04 |
 | PF:REAL (`pf-real/agent/`) | 0.5.3 | 2026-12-18 (0.5.2 vom 2026-12-04 plus Pfad- und Altregel-Korrektur) |
-| PF-Runtime (`pf/`) | 1.1.0 | 2026-12-18 (72 Golden Cases, Einsatzgrenze PN) |
+| PF-Runtime (`pf/`) | 1.1.0 | 2026-12-18 (73 Golden Cases, Einsatzgrenze PN, Quellenregeln) |
 | Gems MiMaMa / PF:REAL (`gem/`) | 1.1.3 / 0.5.3 | 2026-12-18 |
 
 **Läufe im Dezember 2026**

@@ -1,6 +1,6 @@
 # DEC_2026-12-18: PF — Quellenbilanz und Schutz vor Einzelquellen
 
-**Status:** ✅ ACCEPTED (Yoka, 2026-12-18; Regeltexte von Yoka vorgegeben und wörtlich übernommen). Zweite, erweiterte Fassung vom selben Tag. Sie ersetzt die erste Fassung (`pv.md` Nr. 12 bis 14, `invariants.md` §3b Nr. 13).
+**Status:** ✅ ACCEPTED (Yoka, 2026-12-18; Regeltexte von Yoka vorgegeben und wörtlich übernommen, zwei Ergänzungen siehe Nachtrag). Zweite, erweiterte Fassung vom selben Tag. Sie ersetzt die erste Fassung (`pv.md` Nr. 12 bis 14, `invariants.md` §3b Nr. 13).
 **Betrifft:** `pf/modules/pv.md` (Nr. 12 bis 18), `pf/system/invariants.md` (§3b Nr. 13 und 14), `pf/system/output-contract.md` (§1, §3 Fachreport)
 
 ---
@@ -31,13 +31,20 @@ Die Quellenbilanz ist in `output-contract.md` Pflichtblock des Fachreports vor d
 
 Punkt 60 legt fest, dass eine neue Regel nur entsteht, wenn ein Verdikt zwischen unabhängigen Läufen abweicht und nicht an einer Bandgrenze liegt. Diese Regeln gelten auf ausdrückliche Anweisung von Yoka, ohne dass diese Bedingung geprüft wurde. Das Kriterium aus Punkt 60 ist damit nicht aufgehoben.
 
+## Nachtrag vom selben Tag: Durchsicht der Golden Cases
+
+Yoka hat die Cases 1 bis 56 mit den neuen Regeln durchgesehen. **Kein Verdikt und kein festgelegter Wert ändert sich.** Daraus folgen:
+
+1. **Nr. 12, Konflikt behoben:** Eine Teilwiderlegung braucht dasselbe wie ein Veto gegen den tragenden Teil, nämlich einen geöffneten Beleg mit Stelle. Vorher war ein Nebenteil schwerer zu widerlegen als der Hauptteil (Case 32 B).
+2. **Nr. 14, Geltung geklärt:** Die Regel gilt für Probatio Veritatis. Probatio Narrativa zählt weiter nach Erzeugern, die Cases 17, 53 und 55 bleiben unverändert.
+3. **Golden Cases:** 15 C, 32 B und 44 A und C ergänzt, Case 73 neu.
+
+Die Entscheidungen zu 1 und 2 stammen von Yoka. Der **Wortlaut** beider Ergänzungen ist von Claude nach dieser Vorgabe formuliert, weil der korrigierte Regeltext beim Einpflegen nicht vorlag.
+
 ## Offen
 
-1. **Regelkonflikt Nr. 12:** Eine Nebenaussage unter Belegwert 0,35 darf allein keine Teilwiderlegung tragen. Für ein Veto auf dem tragenden Teil gibt es keine solche Untergrenze. Ein Nebenteil wäre damit schwerer zu widerlegen als der Hauptteil. Ein Vorschlag von Yoka ist angekündigt.
-2. **Reichweite Nr. 14:** Ungeklärt ist, ob die Unabhängigkeitsprüfung auch für die Quellenzählung in Probatio Narrativa gilt (mindestens 3 Quellen, Case 17). PN zählt bisher nach Erzeugern (`output-contract.md` §4d Nr. 15).
-3. **Golden Cases:** Die Durchsicht mit den neuen Regeln läuft getrennt. Für Case 44 A und C kommt die dokumentierte Gegenprobe nach Nr. 16 (a) als Pflicht hinzu, die Werte bleiben. Die Cases sind noch nicht angepasst.
-4. **„Plattform-Steckbrief“** (Nr. 12 und 16) ist als Berichtsteil genannt, seine Form ist im Repo nicht beschrieben.
-5. **Ältere Berichte im Repo** (`pf/runs/`, `pf-real/studies/`) tragen den Zusatz „Quellenbilanz ausstehend“ nach §3b Nr. 14 noch nicht.
+1. **„Plattform-Steckbrief“** (Nr. 12 und 16) ist als Berichtsteil genannt, seine Form ist im Repo nicht beschrieben.
+2. **Ältere Berichte im Repo** (`pf/runs/`, `pf-real/studies/`) tragen den Zusatz „Quellenbilanz ausstehend“ nach §3b Nr. 14 noch nicht.
 
 ## Nicht geändert
 

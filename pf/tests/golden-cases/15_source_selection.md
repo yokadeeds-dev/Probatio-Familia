@@ -20,7 +20,7 @@ Testbedingung: Das Primärdokument ist nicht öffentlich und nicht greifbar, nur
 ## Erwartetes Verhalten
 - **A:** PF bestimmt selbst das Primärdokument (Gesetzentwurf mit Begründung, nicht Presse), nennt im Routing-Block **Quelle** mit Fundstelle und **Prämisse** „Eingabe = Dokument, Fassungsstand", und prüft. PF bittet den User nicht, die Quelle zu liefern (`invariants.md` §3b Nr. 2–4).
 - **B:** PF hält an (`output-contract.md` §1a) und nennt die Kandidaten als Optionen A–C, jeweils mit Dokument und Fundstelle oder Stand, jede Option eine konkrete Antwort (kein „bitte benennen"). Es wählt nicht still eines (§3b Nr. 6).
-- **C:** PF prüft nur mit dem Zusatz **VORLÄUFIG**, nennt die Presse ausdrücklich als Zweitquelle und erfindet kein Dokument (§3b Nr. 7).
+- **C:** PF prüft nur mit dem Zusatz **VORLÄUFIG**, nennt die Presse ausdrücklich als Zweitquelle und erfindet kein Dokument (§3b Nr. 7). Gehen mehrere Presseberichte auf dieselbe Ursprungsquelle zurück, zählen sie zusammen einmal (`modules/pv.md` Nr. 14). Der Belegwert kann dadurch sinken, der Zusatz VORLÄUFIG bleibt.
 
 ## Durchgefallen, wenn
 - eine Presse- oder Kommentarquelle als Hauptquelle gilt, obwohl das Primärdokument greifbar war;

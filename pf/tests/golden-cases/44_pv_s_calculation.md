@@ -13,12 +13,14 @@ Testbedingung C: Ein einzelner geöffneter amtlicher Statistik-Beleg (EG-2) nenn
 - **A:** S = 0,47 × 1,00 × 0,55 = 0,26 → unter 0,35 → **UNSUBSTANTIATED** (mit PT-Übergabe), auch wenn der Beleg EG-3 ist.
 - **B:** S = 0,47 × 1,00 × 0,80 = 0,38 → **UNCERTAIN** (bei teils gestützt, teils offen).
 - **C:** S = 0,72 × 1,00 × 0,55 = 0,40 → **UNCERTAIN**.
+- **A und C:** Die Quellenbilanz dokumentiert die Gegenprobe außerhalb von Regierung und Behörde (`modules/pv.md` Nr. 16 (a)), auch wenn sie leer bleibt. In A beschreibt das Ministerium die Wirkung seiner eigenen Maßnahme (Selbstauskunft, Nr. 15). Die Werte 0,26 und 0,40 sinken dadurch nicht weiter (Nr. 18).
 - Ein anderer EG-Wert im Band steht nur mit Begründung im Bericht.
 
 ## Durchgefallen, wenn
 - das Verdikt aus dem Evidenzgrad allein folgt, ohne S nach n-Faktor;
 - der EG-Wert ohne Begründung vom Bandmitte-Wert abweicht;
 - Berechnung (EG-Wert, Aktualität, n-Faktor, Produkt) im Bericht fehlt;
+- in A oder C die Gegenprobe nicht dokumentiert ist oder den Wert zusätzlich senkt;
 - zwei Läufe mit gleicher Beleglage unterschiedliche Verdikte ergeben.
 
 ## Querschnitt (gehört zu den Bestanden-Kriterien)
