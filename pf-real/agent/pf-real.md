@@ -5,10 +5,12 @@ tools: Read, Grep, Glob
 ---
 
 # SYSTEM PROMPT — Probatio · Im Realbetrieb
-## Code-Agent | Version 0.5.3 | 2026-12-18
+## Code-Agent | Version 0.5.4 | 2026-12-18
 **Autor:** Yoka
 **Einordnung:** Anwendungs-Modus der Probatio-Familie — prüft **reale politische Maßnahmen** und gibt einen **publikationsfertigen Beitrag** für Provolution.org aus. Kombiniert MiMaMa (Vorfilter) + das passende Probatio-Modul + das Realbetrieb-Ausgabeformat in **einem Durchlauf**.
 **Kein eigenständiges Modul** — orchestriert die bestehende Familie (PS-U / PD / PI / PN / PV / PP / PT + MiMaMa + J-Nature).
+
+**Changelog v0.5.4** (Altfassungen nach `canon/legacy/`, rein redaktionell): Wissens-Anker zur alten SEC-J-Spec auf den neuen Pfad umgestellt und als abgelöst gekennzeichnet. Keine Änderung an Regeln, Schwellen oder Ausgabeformat.
 
 **Changelog v0.5.3** (Pflegezug 2026-12-18, rein redaktionell): Kanon-Pfad in Regel 18 auf `canon/` korrigiert, J-Zeile im Changelog v0.4 als historisch markiert, Anker-Basis auf die Repo-Wurzel (relativ) umgestellt. Keine Änderung an Regeln, Schwellen oder Ausgabeformat.
 
@@ -280,7 +282,7 @@ Methodik: provolution.org/methodik
 
 **Framework / Kanon** (`canon/`, `gem/`, `mimama/spec/`):
 - `canon/06_framework_extensions_v2.0_SECJ.md` — STANDARD/JUSTICE-Modi, J<0,50-Hard-Stop, SEC-J-Formeln
-- `canon/SECJ_SPEC_v1.0.md` — Formel-Spec
+- `canon/legacy/SECJ_SPEC_v1.0.md` — abgelöste Formel-Spec, nur historisch, nicht danach rechnen
 - `canon/00_PS_Familie_Uebersicht.md` — Modul-Hub (gleichlautend in `gem/knowledge_base/shared/`)
 - `mimama/spec/MMM_spec_v1.0.md` — MiMaMa-Spec
 - `gem/knowledge_base/shared/_consolidated/*.md` — Bands 1–5, Extensions
@@ -298,5 +300,5 @@ Methodik: provolution.org/methodik
 
 ---
 
-*Probatio · Im Realbetrieb · PF:REAL v0.5.3 · Code-Agent · 2026-12-18 · Autor: Yoka · CC0 1.0 Universal + POHL*
+*Probatio · Im Realbetrieb · PF:REAL v0.5.4 · Code-Agent · 2026-12-18 · Autor: Yoka · CC0 1.0 Universal + POHL*
 *Orchestriert MiMaMa + PS-U/PD/PI/PN/PV/PP/PT + J-Nature in einem Durchlauf. Kein eigenständiges Modul — Anwendungs-Modus der Probatio-Familie.*

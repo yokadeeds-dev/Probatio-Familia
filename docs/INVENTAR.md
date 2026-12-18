@@ -5,7 +5,7 @@
 | Bestandteil | Version | Zuletzt geändert |
 |---|---|---|
 | MiMaMa (`mimama/agent/`) | 1.1.3 | 2026-12-04 |
-| PF:REAL (`pf-real/agent/`) | 0.5.3 | 2026-12-18 (0.5.2 vom 2026-12-04 plus Pfad- und Altregel-Korrektur) |
+| PF:REAL (`pf-real/agent/`) | 0.5.4 | 2026-12-18 (Pfad- und Altregel-Korrekturen) |
 | PF-Runtime (`pf/`) | 1.1.0 | 2026-12-18 (73 Golden Cases, Einsatzgrenze PN, Quellenregeln) |
 | Gems (`gem/`) | archiviert, letzter Stand MiMaMa 1.1.3 / PF:REAL 0.5.3 | 2026-12-18 (`docs/DEC_2026-12-18_Gemini-Gems_archiviert.md`) |
 
@@ -29,7 +29,7 @@ Abkürzungen der Quellen:
 | `canon/07…15_Probatio_*.md` | PN `canon/de/` | identisch mit GD/main, WT, Legacy |
 | `canon/00_PS_Familie_Uebersicht.md` | GD/main `GEM_PROMPTS/knowledge_base/shared/` | v1.1 (2026-05-11); PN hat nur v1.0 |
 | `canon/06_framework_extensions_v2.0_SECJ.md` | GD/main `GEM_PROMPTS/knowledge_base/shared/` | aktuelle PS-U-2.0-Formel |
-| `canon/SECJ_SPEC_v1.0.md` | PN `canon/de/` | dort als DEPRECATED markiert (seit 2026-05-10) |
+| `canon/SECJ_SPEC_v1.0.md` | PN `canon/de/` | dort als DEPRECATED markiert (seit 2026-05-10), hier seit 2026-12-18 in `canon/legacy/`, ebenso PV v1.0 und v2.0 |
 | `canon/PD_Probatio_Module_Handbuch.md` | WT `11_BLUEPRINT/07_PROBATIO_INTEGRATION/` | |
 | `pf/` (ohne `runs/`) | `Documents/Claude/Projects/Systemtools/probatio-familia/` (kein Git, 2026-06-02) | |
 | `pf/runs/vollwerk-2026-06-02/` | GD/Vollwerk `99_META/PF_INTEGRATION_*`, `PF_VERLAEUFE_RAW_*` | |
