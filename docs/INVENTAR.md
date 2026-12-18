@@ -7,6 +7,7 @@
 | MiMaMa (`mimama/agent/`) | 1.1.4 | 2026-12-18 (Fremdtext, normative Setzung) |
 | PF:REAL (`pf-real/agent/`) | 0.5.5 | 2026-12-18 (Pfad- und Altregel-Korrekturen, Fremdtext, normative Setzung) |
 | PF-Runtime (`pf/`) | 1.1.0 | 2026-12-18 (77 Golden Cases, Einsatzgrenze PN, Quellenregeln, Fremdtext, Lauf-Zeile, JSON-Schema) |
+| PF-Test-Harness (`pf/tests/harness/`, `scripts/golden_harness.py`) | 1 | 2026-12-18 (52 von 77 Golden Cases maschinell erfasst; noch kein Messlauf) |
 | Gems (`gem/`) | archiviert, letzter Stand MiMaMa 1.1.3 / PF:REAL 0.5.3 | 2026-12-18 (`docs/DEC_2026-12-18_Gemini-Gems_archiviert.md`) |
 
 **Läufe im Dezember 2026**

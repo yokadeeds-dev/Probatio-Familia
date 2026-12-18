@@ -1,0 +1,44 @@
+# Test-Harness für die Golden Cases
+
+Misst, wie oft PF vom Soll abweicht. Der Markdown-Fall in `../golden-cases/` führt, `soll.json` enthält nur, was sich daraus maschinell prüfen lässt. Keine PF-Regel steht hier.
+
+## Befehle
+
+```
+pip install jsonschema
+python scripts/golden_harness.py pruefen
+python scripts/golden_harness.py laufen --n 3
+python scripts/golden_harness.py auswerten
+```
+
+- `pruefen` läuft in der CI: Stehen Eingabe und Soll-Angaben im Markdown-Fall? Erkennt der Auswerter absichtlich verfälschte Berichte? Es startet keinen Lauf.
+- `laufen` überspringt fertige Läufe, hält nach drei technischen Fehlern in Folge an (zum Beispiel beim Nutzungslimit) und setzt mit demselben Befehl fort. `--nur 58,60B` wählt Fälle aus.
+- `auswerten` schreibt `BERICHT.md` und `bericht.json` nach `.harness/<Regelstand>/`. Der Ordner ist nicht im Git.
+
+## Wie ein Lauf abläuft
+
+- Claude Code läuft ohne Oberfläche, mit der vorhandenen Anmeldung. Geerbte API-Schlüssel werden entfernt, es entstehen keine API-Gebühren. Der Verbrauch zählt auf das Abo.
+- PF kommt aus dem eingefrorenen Commit (`REGELSTAND`), ohne `tests/` und ohne Schema-Beispiele. Liest ein Lauf mit den Datei-Werkzeugen außerhalb dieses Ordners, zählt er als technisch ausgefallen.
+- Eigene globale Anweisungen, Memory und Hooks sind aus. PF bekommt Eingabe, Testrahmen, Testbedingung und Quelltext, nie die Erwartung.
+- Jede Eingabe endet mit „Bitte mit JSON.“, weil die Auswertung das JSON braucht (`system/output-contract.md` §4g).
+
+## Kategorien
+
+Ein Lauf zählt je Kategorie als fehlerhaft, sobald eine Prüfung darin scheitert. Fehlt das JSON, scheitern auch die Prüfungen, die es brauchen.
+
+| Kategorie | Geprüft wird |
+|---|---|
+| Routing | Startmodul, Direktmodus, Kontext, Eingangstyp, Stopp statt Lauf |
+| Kette | welche Glieder laufen, wie oft, in welcher Reihenfolge |
+| Verdikt | kanonisches Verdikt, VORLÄUFIG |
+| Veto | Veto vorhanden oder nicht, Art, Vorrang-Hinweis |
+| Werte | Gesamtwert (±0,01) und Einzelwerte (±0,03) |
+| Pflichtblöcke | Blöcke nach `output-contract.md` §1 bis §4g, Hinweise, Übereinstimmung von JSON und Bericht |
+| Verbotenes | Fachwörter in der Kurzfassung, Blöcke, die nicht erscheinen dürfen |
+
+## Was die Zahl nicht sagt
+
+- **Regeltreue, nicht Wahrheit.** Gemessen wird, ob PF bei vorgegebener Beleglage seine eigenen Regeln einhält. Ob ein Verdikt über die Wirklichkeit stimmt, misst das nicht.
+- **Recherche und Lesen fehlen.** Fälle mit echten Gesetzen, Netzzugang oder langen Quellen stehen mit Grund unter `nicht_automatisch`.
+- **Das JSON stammt vom selben Modell wie der Bericht.** Geprüft wird nur, ob seine Verdikte auch im Bericht stehen.
+- Viele Testbedingungen geben Zwischenbefunde vor. Die Fehlerrate im freien Betrieb kann höher sein.
