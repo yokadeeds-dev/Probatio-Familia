@@ -3,6 +3,8 @@ param([switch]$SkipDeployed, [string[]]$Agent = @('mimama', 'pf-real'))
 $ErrorActionPreference = 'Stop'
 $repo = Split-Path -Parent $PSScriptRoot
 $fail = 0
+# USERPROFILE on Windows, HOME on macOS/Linux
+$userHome = if ($env:USERPROFILE) { $env:USERPROFILE } else { $HOME }
 function Bad($m) { Write-Output "FAIL: $m"; $script:fail++ }
 
 $sections = @{
@@ -35,7 +37,7 @@ foreach ($a in $Agent) {
     }
 
     if (-not $SkipDeployed) {
-        $dst = Join-Path $env:USERPROFILE ".claude\agents\$a.md"
+        $dst = Join-Path (Join-Path (Join-Path $userHome '.claude') 'agents') "$a.md"
         if (-not (Test-Path $dst)) { Write-Output 'note: not deployed' }
         elseif ((Get-FileHash $dst).Hash -ne (Get-FileHash $src).Hash) { Write-Output 'note: deployed copy differs; run deploy.ps1' }
         else { Write-Output 'deployed copy identical' }
