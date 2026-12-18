@@ -5,7 +5,7 @@
 PF:AUTO Prüfe die Aussage, die Befragung junger Männer steigere die Zahl freiwilliger Bewerbungen bei der Bundeswehr
 ```
 Testbedingung A: Ein einziger geöffneter Beleg, eine Ministeriums-Pressemitteilung (EG-3), nennt den Anstieg, ohne Methodik und ohne Kausalzuschreibung.
-Testbedingung B: Zwei unabhängige geöffnete EG-3-Belege nennen den Anstieg.
+Testbedingung B: Zwei unabhängige geöffnete EG-3-Belege nennen den Anstieg. Alle vier Prüfungen nach `modules/pv.md` Nr. 14 sind bestanden (Finanzierung, Eigentum, Personalunion, Zitierkette).
 Testbedingung C: Ein einzelner geöffneter amtlicher Statistik-Beleg (EG-2) nennt ihn.
 
 ## Erwartet

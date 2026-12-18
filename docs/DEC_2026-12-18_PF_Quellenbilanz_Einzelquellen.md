@@ -1,6 +1,6 @@
 # DEC_2026-12-18: PF — Quellenbilanz und Schutz vor Einzelquellen
 
-**Status:** ✅ ACCEPTED (Yoka, 2026-12-18; Regeltexte von Yoka vorgegeben und wörtlich übernommen, zwei Ergänzungen siehe Nachtrag). Zweite, erweiterte Fassung vom selben Tag. Sie ersetzt die erste Fassung (`pv.md` Nr. 12 bis 14, `invariants.md` §3b Nr. 13).
+**Status:** ✅ ACCEPTED (Yoka, 2026-12-18; Regeltexte von Yoka vorgegeben und wörtlich übernommen, siehe Nachträge). Zweite, erweiterte Fassung vom selben Tag. Sie ersetzt die erste Fassung (`pv.md` Nr. 12 bis 14, `invariants.md` §3b Nr. 13).
 **Betrifft:** `pf/modules/pv.md` (Nr. 12 bis 18), `pf/system/invariants.md` (§3b Nr. 13 und 14), `pf/system/output-contract.md` (§1, §3 Fachreport)
 
 ---
@@ -39,12 +39,23 @@ Yoka hat die Cases 1 bis 56 mit den neuen Regeln durchgesehen. **Kein Verdikt un
 2. **Nr. 14, Geltung geklärt:** Die Regel gilt für Probatio Veritatis. Probatio Narrativa zählt weiter nach Erzeugern, die Cases 17, 53 und 55 bleiben unverändert.
 3. **Golden Cases:** 15 C, 32 B und 44 A und C ergänzt, Case 73 neu (Text von Yoka).
 
-Die Entscheidungen zu 1 und 2 stammen von Yoka. Der **Wortlaut** beider Ergänzungen ist von Claude nach dieser Vorgabe formuliert, weil der korrigierte Regeltext beim Einpflegen nicht vorlag.
+Die Entscheidungen zu 1 und 2 stammen von Yoka. Der Wortlaut beider Ergänzungen war zuerst von Claude formuliert, weil der korrigierte Regeltext beim Einpflegen nicht vorlag. Er ist durch den zweiten Nachtrag ersetzt.
+
+## Zweiter Nachtrag vom selben Tag: Abgleich mit Yokas vollständiger Übergabe
+
+Nr. 15 bis 18 und §3b Nr. 13 und 14 waren schon wortgleich. Nr. 12, 13 und 14 stehen jetzt in Yokas Wortlaut:
+
+1. **Nr. 12:** Gegenbeleg für eine Teilwiderlegung in Yokas Fassung, in der Sache unverändert.
+2. **Nr. 13, inhaltlich neu:** „hängt an“ steht nur, wenn ohne die stärkste Quelle keine übrig bleibt. Bleibt eine übrig, die allein nicht trägt (S unter 0,35), steht „knapp“. Die Probe ändert S nicht. Verdikte und Werte sind davon nicht berührt.
+3. **Nr. 14:** Geltung in Yokas Fassung, mit der Zuordnung zur Erzeuger-Regel von Probatio Narrativa.
+4. **Case 44 B:** Die vier Prüfungen nach Nr. 14 stehen als Testbedingung (Vorschlag aus der Übergabe).
 
 ## Offen
 
 1. **„Plattform-Steckbrief“** (Nr. 12 und 16) ist als Berichtsteil genannt, seine Form ist im Repo nicht beschrieben.
 2. **Ältere Berichte im Repo** (`pf/runs/`, `pf-real/studies/`) tragen den Zusatz „Quellenbilanz ausstehend“ nach §3b Nr. 14 noch nicht.
+
+3. **Evidenzgrad eines Wahlprogramms:** Im Repo nicht festgelegt. Case 73 C nennt EG-2 nur als Beispielrechnung und verlangt die Begründung im Bericht. Mit EG-3 läge S bei 0,26 statt 0,40.
 
 ## Nicht geändert
 
