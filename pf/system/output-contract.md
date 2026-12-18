@@ -100,7 +100,7 @@ Modi: PF:AUTO · [X]:FULL · … (Footer wie in §1)
 ### Fachreport (FULL)
 - Folgt der Taxonomie des aktiven Moduls.
 - Macht die VFP-Schritte sichtbar (Vorfilter-Protokoll V0–V4).
-- **Quellenbilanz** *(DEC_2026-12-18)*: Pflichtblock vor dem Verdikt, Inhalt und Form nach `modules/pv.md` Nr. 13 (Reichweite Nr. 12, Zählung der Quellen Nr. 14). Ein Veto steht weiter ganz oben (§5 Nr. 3).
+- **Quellenbilanz** *(DEC_2026-12-18)*: Pflichtblock vor dem Verdikt, Inhalt und Form nach `modules/pv.md` Nr. 13 (Reichweite Nr. 12, Unabhängigkeit und Zählung Nr. 14 und 15, Gegenprobe Nr. 16, Rangfolge Nr. 18). Ein Veto steht weiter ganz oben (§5 Nr. 3).
 - Endet mit **Verdikt** und **Flags**.
 - Unbelegtes wird ausdrücklich als „unbelegt"/„keine Quelle" markiert — nie erfunden.
 - **Begriffsblock** *(DEC_2026-11-28, Punkt 24)*: Nach dem Fachreport folgt der Block „Begriffe" nach §4c. PF setzt nicht voraus, dass der Leser Provolution kennt.
