@@ -3,7 +3,9 @@
 param([string[]]$Agent = @('mimama', 'pf-real'))
 $ErrorActionPreference = 'Stop'
 $repo = Split-Path -Parent $PSScriptRoot
-$dstDir = Join-Path $env:USERPROFILE '.claude\agents'
+# USERPROFILE on Windows, HOME on macOS/Linux
+$userHome = if ($env:USERPROFILE) { $env:USERPROFILE } else { $HOME }
+$dstDir = Join-Path (Join-Path $userHome '.claude') 'agents'
 
 & (Join-Path $PSScriptRoot 'check.ps1') -SkipDeployed -Agent $Agent
 if ($LASTEXITCODE -ne 0) { Write-Output 'check failed, not deploying'; exit 1 }
