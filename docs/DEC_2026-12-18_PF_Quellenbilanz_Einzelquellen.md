@@ -55,7 +55,7 @@ Nr. 15 bis 18 und §3b Nr. 13 und 14 waren schon wortgleich. Nr. 12, 13 und 14 s
 1. **„Plattform-Steckbrief“** (Nr. 12 und 16) ist als Berichtsteil genannt, seine Form ist im Repo nicht beschrieben.
 2. **Ältere Berichte im Repo** (`pf/runs/`, `pf-real/studies/`) tragen den Zusatz „Quellenbilanz ausstehend“ nach §3b Nr. 14 noch nicht.
 
-3. **Evidenzgrad eines Wahlprogramms:** Im Repo nicht festgelegt. Case 73 C nennt EG-2 nur als Beispielrechnung und verlangt die Begründung im Bericht. Mit EG-3 läge S bei 0,26 statt 0,40.
+3. **Evidenzgrad eines Wahlprogramms** *(erledigt, Entscheidung von Yoka am selben Tag)*: EG-2 für die Frage, was die Partei fordert (`pv.md` Nr. 11). Eine Quelle ergibt bei Bandmitte 0,40, wie in Case 73 C gerechnet. Verworfen: EG-3 (0,26, unbelegt). Wortlaut von Claude. Die Abgrenzung zu Tatsachenbehauptungen im Programm ist von Claude ergänzt, sie folgt aus Nr. 15.
 
 ## Nicht geändert
 
