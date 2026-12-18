@@ -341,7 +341,7 @@ CC0 1.0 Universal + Open Humanity License. See LICENSE.md.
 
 ---
 
-*CANON-Referenz: 07_Probatio_Veritatis_v2.0.md · Version 2.0 · 2026-04-09 · Yoka*
+*CANON-Referenz: 07_Probatio_Veritatis_v2.0_2.md · Version 2.0 · 2026-04-09 · Yoka*
 *Vorgänger: 07_Probatio_Veritatis_v1.0.md*
 
 ---

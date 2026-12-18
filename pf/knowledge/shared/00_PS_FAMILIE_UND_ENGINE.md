@@ -271,7 +271,7 @@ PP prüft ob ein Argument die eigenen Regeln einhält.
 | 04_Band4_Anwendungen_v4.2.md | Provolution |
 | 05_Band5_Steuerung_Score.md | Band 5 |
 | **06_framework_extensions_v2.0_SECJ.md** | **PS-U 2.0 (STANDARD + JUSTICE)** *(seit 2026-05-10)* |
-| 07_Probatio_Veritatis_v2.0.md | PV v2.0 |
+| 07_Probatio_Veritatis_v2.0_2.md | PV v2.0 |
 | 11_Probatio_Deliberativa_v1.0.md | PD |
 | 12_Probatio_Institutionalis_v1.0.md | PI |
 | 13_Probatio_Narrativa_v1.0.md | PN |

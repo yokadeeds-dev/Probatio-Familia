@@ -2,6 +2,9 @@
 
 Details je Version stehen im Kopf von `agent/pf-real.md`.
 
+## 0.5.4 – 2026-12-18
+- Wissens-Anker: `SECJ_SPEC_v1.0.md` liegt jetzt in `canon/legacy/` und ist als abgelöst gekennzeichnet (`docs/DEC_2026-12-18_Kanon-Altfassungen_legacy.md`). Kein Eingriff in Regeln, Schwellen oder Ausgabeformat.
+
 ## 0.5.3 – 2026-12-18
 - Regel 18: Kanon-Pfad `06_CANON/06_framework_extensions_v2.0_SECJ.md` auf `canon/06_framework_extensions_v2.0_SECJ.md` korrigiert. Die `06_CANON/`-Pfade unter „Nicht im Familia-Repo“ bleiben, sie bezeichnen den Provolution-Kanon.
 - Changelog-Block v0.4, J-Zeile: als „historisch, ersetzt durch v0.5, Regel 18“ markiert, damit sie nicht als geltende Veto-Regel gelesen wird.

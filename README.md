@@ -8,7 +8,7 @@ Alle Bestandteile der Probatio-Familie in einem Repo: Kanon-Spezifikationen, lau
 |---|---|---|---|
 | MiMaMa | Mikro-Makro-Maschine | Vor-Linse aller Module: Skalen-Karte, PASS/FAIL, kein Verdict | `mimama/` (v1.1.3, Spec `MMM_spec_v1.0`) |
 | J-Nature | Natur-Gerechtigkeit | Natur-Veto `J_wirksam = min(J_Mensch, 1 − J_Natur)` | `j-nature/` |
-| PS | Probatio Systemica | Entry-Auditor, E1–E8-Kaskade | `canon/00_PS_Familie_Uebersicht.md`, `canon/SECJ_SPEC_v1.0.md` |
+| PS | Probatio Systemica | Entry-Auditor, E1–E8-Kaskade | `canon/00_PS_Familie_Uebersicht.md`, `canon/06_framework_extensions_v2.0_SECJ.md` |
 | PS-U | Probatio Systemica Universal | SEC-J auf 10 Achsen (STANDARD / JUSTICE) | `pf/modules/psu-*.md`, `gem/GEM_SYSTEM_PROMPT_PS_Universal_v1.1.md` |
 | PV | Probatio Veritatis | Faktencheck | `canon/07_Probatio_Veritatis_v2.0_2.md` |
 | PD | Probatio Deliberativa | Politikprozess | `canon/11_…`, `canon/PD_Probatio_Module_Handbuch.md` |
@@ -16,7 +16,7 @@ Alle Bestandteile der Probatio-Familie in einem Repo: Kanon-Spezifikationen, lau
 | PN | Probatio Narrativa | Mediendiskurs / Framing | `canon/13_…` |
 | PP | Probatio Philosophica | Argumentationsstruktur | `canon/14_…` |
 | PT | Probatio Temporalis | Zeitreihen / Drift | `canon/15_…` |
-| PF:REAL | Probatio · Im Realbetrieb | Orchestriert MiMaMa + Modul + J-Nature für reale Maßnahmen | `pf-real/` (v0.5.3) |
+| PF:REAL | Probatio · Im Realbetrieb | Orchestriert MiMaMa + Modul + J-Nature für reale Maßnahmen | `pf-real/` (v0.5.4) |
 
 Nicht Teil der Familie: Probatio Technica (PTc), eigenes Repo `yokadeeds-dev/Probatio-Technica` (dort D1).
 
@@ -24,7 +24,7 @@ Nicht Teil der Familie: Probatio Technica (PTc), eigenes Repo `yokadeeds-dev/Pro
 
 | Ordner | Inhalt |
 |---|---|
-| `canon/` | Kanon-Specs der Module, Familien-Übersicht v1.1, Framework-Extensions v2.0 (SEC-J / PS-U 2.0), SEC-J-Spec v1.0 (deprecated), PD-Handbuch |
+| `canon/` | Kanon-Specs der Module, Familien-Übersicht v1.1, Framework-Extensions v2.0 (SEC-J / PS-U 2.0), PD-Handbuch. Abgelöste Fassungen in `canon/legacy/` |
 | `pf/` | Probatio Familia v1.1.0 als Claude-Code-Runtime: `system/`, `modules/`, `knowledge/`, `tests/`, `examples/`; PF-Läufe auf dem Vollwerk in `runs/`. `pf/CLAUDE.md` ist die Runtime-Verfassung |
 | `mimama/` | Subagent MiMaMa (`agent/`), CANON-Spec `spec/MMM_spec_v1.0.md`, Entscheidung `docs/`, Quellarchiv `reference/` |
 | `pf-real/` | Subagent PF:REAL (`agent/pf-real.md`, CHANGELOG) und Realbetrieb-Läufe in `studies/` |
@@ -38,8 +38,12 @@ Nicht Teil der Familie: Probatio Technica (PTc), eigenes Repo `yokadeeds-dev/Pro
 ## Benutzung
 
 ```powershell
-.\scripts\check.ps1     # Subagenten prüfen
+.\scripts\check.ps1     # Subagenten prüfen (läuft auch als GitHub-Workflow)
 .\scripts\deploy.ps1    # mimama + pf-real nach ~/.claude/agents/ kopieren
 ```
 
 PF-Runtime direkt nutzen: Claude Code im Ordner `pf/` starten, dann `PF:AUTO`, `PV:FULL "…"`, `PF:STATUS` usw. (siehe `pf/README.md`).
+
+## Lizenz
+
+CC0 1.0 Universal + Open Humanity License, siehe [LICENSE.md](LICENSE.md). Das gilt für Texte und Skripte. Zitate und Auszüge Dritter sind ausgenommen.
