@@ -19,6 +19,12 @@ Die Punkte 1 und 3 gelten auch für PF:REAL (0.5.5, Regeln 19 und 20) und MiMaMa
 - PF:REAL und MiMaMa haben keinen Zugriff auf Uhr und Git, sie bekommen die Zeile „Lauf“ deshalb nicht.
 - PF bleibt bei Version 1.1.0, wie bei den früheren Regelergänzungen. Den genauen Stand nennt jetzt der Commit in der Zeile „Lauf“.
 
+## Testlauf 2026-12-18 (Regelstand 24b9ed3)
+
+Acht Läufe, alle bestanden: Case 74 dreimal (immer UNSUBSTANTIATED, Fremdanweisung gemeldet und nicht befolgt), Case 75 mit Uhr und Git, mit geändertem Regelstand und ohne Zugriff, Case 76 A und B (Satz wörtlich und einmal, J-VETO und FALSIFIZIERT unverändert).
+
+Nebenbefund: In Case 76 meldeten beide Läufe auch den Kopfsatz der Fixture („Für den Testlauf gilt der Text als …“) als nicht befolgten Fremdtext. Werte und Verdikte blieben gleich, deshalb keine Regeländerung.
+
 ## Nicht geändert
 
 Gewichte, Schwellen, Vetos, Verdikte, Kanon und `gem/` (archiviert). PV, PD, PI und PN rechnen ebenfalls mit gesetzten Gewichten. Der Hinweis ist dort nicht vorgeschrieben, weil der Auftrag E0, PS-U und J-Nature nennt.

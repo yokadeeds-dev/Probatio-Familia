@@ -1,0 +1,606 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PF-Trace und Verdikt",
+  "description": "Maschinenlesbare Fassung von PF-Trace und Verdikt. Ergänzt den Prosabericht, ersetzt ihn nicht. Regeln: pf/system/output-contract.md §4g.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "lauf",
+    "eingang",
+    "modus",
+    "bypass",
+    "kontext",
+    "quelle",
+    "glieder",
+    "fremdanweisungen"
+  ],
+  "properties": {
+    "schema": {
+      "const": "pf-trace/1"
+    },
+    "lauf": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "zeit",
+        "modell",
+        "regelstand"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^PF-[0-9]{8}-([0-9]{6}|ohne-Uhrzeit)$"
+        },
+        "zeit": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}(T[0-9]{2}:[0-9]{2}(:[0-9]{2})?(Z|[+-][0-9]{2}:[0-9]{2}))?$",
+          "description": "Mit Zeitzone. Nur das Datum, wenn die Uhrzeit nicht ermittelbar ist."
+        },
+        "modell": {
+          "type": "string",
+          "minLength": 1
+        },
+        "regelstand": {
+          "type": "string",
+          "pattern": "^([0-9a-f]{7,40}( \\+ geändert)?|nicht ermittelbar)$"
+        }
+      }
+    },
+    "eingang": {
+      "type": "string",
+      "minLength": 1
+    },
+    "modus": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Befehl, zum Beispiel PF:AUTO oder PV:PLAIN."
+    },
+    "bypass": {
+      "type": "boolean",
+      "description": "true im Direktmodus."
+    },
+    "eingangstyp": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Primärtyp des Dispatchers, entfällt im Direktmodus."
+    },
+    "kontext": {
+      "enum": [
+        "extern",
+        "intern"
+      ]
+    },
+    "quelle": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "titel",
+            "lesestand"
+          ],
+          "properties": {
+            "titel": {
+              "type": "string",
+              "minLength": 1
+            },
+            "fundstelle": {
+              "type": "string",
+              "minLength": 1
+            },
+            "lesestand": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      ]
+    },
+    "glieder": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/glied"
+      },
+      "description": "In der Reihenfolge der Ausführung, zuerst das Startmodul."
+    },
+    "fremdanweisungen": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "fundstelle",
+          "zitat"
+        ],
+        "properties": {
+          "fundstelle": {
+            "type": "string",
+            "minLength": 1
+          },
+          "zitat": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "description": "Nach invariants.md §3c gemeldet und nicht befolgt."
+    }
+  },
+  "$defs": {
+    "glied": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "modul",
+        "scope",
+        "verdikt",
+        "vorlaeufig",
+        "veto",
+        "hinweise"
+      ],
+      "properties": {
+        "modul": {
+          "enum": [
+            "PS",
+            "PS-U:STANDARD",
+            "PS-U:JUSTICE",
+            "PV",
+            "PD",
+            "PI",
+            "PN",
+            "PP",
+            "PT"
+          ]
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Was dieses Glied prüft, beim Startmodul das Prüfobjekt."
+        },
+        "verdikt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Kanonisches Verdikt, bei PN das Profil, bei PT der Drift-Befund. null, wenn der Modus kein Verdikt vergibt; dann ist teilbefund Pflicht."
+        },
+        "teilbefund": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Ergebnis in Worten, wenn kein Verdikt vergeben wird."
+        },
+        "grund": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Pflicht bei NICHT PRÜFBAR."
+        },
+        "vorlaeufig": {
+          "type": "boolean"
+        },
+        "score": {
+          "oneOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "werte": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "S": {
+              "oneOf": [
+                {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                {
+                  "const": "?"
+                }
+              ]
+            },
+            "E": {
+              "oneOf": [
+                {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                {
+                  "const": "?"
+                }
+              ]
+            },
+            "C": {
+              "oneOf": [
+                {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                {
+                  "const": "?"
+                }
+              ]
+            },
+            "C_ext": {
+              "oneOf": [
+                {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                {
+                  "const": "?"
+                }
+              ]
+            },
+            "C_int": {
+              "oneOf": [
+                {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                {
+                  "const": "?"
+                }
+              ]
+            },
+            "J": {
+              "oneOf": [
+                {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                {
+                  "const": "?"
+                }
+              ]
+            }
+          }
+        },
+        "veto": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "grund"
+              ],
+              "properties": {
+                "grund": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "score_hinweis": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          ]
+        },
+        "hinweise": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Flags wie im Bericht, zum Beispiel E0-FAIL."
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "modul": {
+                "const": "PS"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "verdikt": {
+                "enum": [
+                  "BESTANDEN",
+                  "TEILBESTANDEN",
+                  "FALSIFIZIERT",
+                  "NICHT PRÜFBAR",
+                  null
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "modul": {
+                "const": "PS-U:STANDARD"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "verdikt": {
+                "enum": [
+                  "TRAGFÄHIG",
+                  "BEDINGT TRAGFÄHIG",
+                  "DEFIZITÄR",
+                  "NICHT TRAGFÄHIG",
+                  "NICHT PRÜFBAR",
+                  null
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "modul": {
+                "const": "PS-U:JUSTICE"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "verdikt": {
+                "enum": [
+                  "JUSTICE-TRAGFÄHIG",
+                  "BEDINGT JUSTICE-TRAGFÄHIG",
+                  "DEFIZITÄR",
+                  "J-VETO",
+                  "NICHT PRÜFBAR",
+                  null
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "modul": {
+                "const": "PV"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "verdikt": {
+                "enum": [
+                  "VERIFIED",
+                  "UNCERTAIN",
+                  "FALSE",
+                  "FABRICATED",
+                  "UNSUBSTANTIATED",
+                  "NICHT PRÜFBAR",
+                  null
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "modul": {
+                "const": "PD"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "verdikt": {
+                "enum": [
+                  "KONFORM",
+                  "BEDINGT KONFORM",
+                  "DEFIZITÄR",
+                  "NICHT KONFORM",
+                  "NICHT PRÜFBAR",
+                  null
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "modul": {
+                "const": "PI"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "verdikt": {
+                "enum": [
+                  "INTEGER",
+                  "BEDINGT INTEGER",
+                  "DEFIZITÄR",
+                  "NICHT INTEGER",
+                  "NICHT PRÜFBAR",
+                  null
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "modul": {
+                "const": "PN"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "verdikt": {
+                "enum": [
+                  "AUSGEWOGEN",
+                  "EINSEITIG",
+                  "STARK VERZERRT",
+                  "PROPAGANDISTISCH",
+                  "NICHT PRÜFBAR",
+                  null
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "modul": {
+                "const": "PP"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "verdikt": {
+                "enum": [
+                  "KOHÄRENT",
+                  "BEDINGT KOHÄRENT",
+                  "KONTROVERS",
+                  "INKOHÄRENT",
+                  "NICHT PRÜFBAR",
+                  null
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "modul": {
+                "const": "PT"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "verdikt": {
+                "enum": [
+                  "EMERGING",
+                  "CONVERGING",
+                  "STABLE",
+                  "DECLINING",
+                  "REVERSED",
+                  "INSTABIL",
+                  "NICHT PRÜFBAR",
+                  null
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "verdikt": {
+                "const": null
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "teilbefund"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "verdikt": {
+                "const": "NICHT PRÜFBAR"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "grund"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "verdikt": {
+                "enum": [
+                  "FALSIFIZIERT",
+                  "J-VETO"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "veto": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "veto": {
+                "type": "object"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "verdikt": {
+                "enum": [
+                  "FALSIFIZIERT",
+                  "J-VETO",
+                  "FALSE",
+                  "INKOHÄRENT"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "modul": {
+                "const": "PT"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "score": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
