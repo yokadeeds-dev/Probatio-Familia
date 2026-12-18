@@ -78,7 +78,7 @@ Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` ge
 | 70 | `70_ps_single_level.md` | `PS:E1` / `PS:E6` / `PS:E9` | **PS:DIRECT** / STOPP | nur die genannte Ebene, kein Gesamtverdikt BESTANDEN, `PS:E9` unbekannt |
 | 71 | `71_pv_mmm.md` | `PV:MMM` Sparen aller Haushalte | **PV:MMM** | Mikro gegen Makro, systemischer Bruch, kein Gesamtverdikt |
 | 72 | `72_pn_s.md` | `PN:S` Tempo-30-Diskurs (Fixture) | **PN:S** | S = 0,65 aus zehn Kernaussagen, kein Profil |
-| 73 | `73_source_counting.md` | Agenturmeldung in drei Medien / Selbstauskunft / Parteiprogramm (Fixture) | Dispatcher → **PV** | drei Medien mit einer Agenturmeldung = n 1, Selbstauskunft keine zweite Quelle, Programm ist Primärdokument |
+| 73 | `73_source_balance.md` | Agenturmeldung in drei Medien / Selbstauskunft ohne und mit Gegenprobe / Wahlprogramm | Dispatcher → **PV** | Quellenbilanz vor dem Verdikt, A und B1 n = 1 (0,26), B2 n = 2 (0,38), Programm ist Primärdokument, kein doppelter Abzug |
 
 ---
 

@@ -37,7 +37,7 @@ Yoka hat die Cases 1 bis 56 mit den neuen Regeln durchgesehen. **Kein Verdikt un
 
 1. **Nr. 12, Konflikt behoben:** Eine Teilwiderlegung braucht dasselbe wie ein Veto gegen den tragenden Teil, nämlich einen geöffneten Beleg mit Stelle. Vorher war ein Nebenteil schwerer zu widerlegen als der Hauptteil (Case 32 B).
 2. **Nr. 14, Geltung geklärt:** Die Regel gilt für Probatio Veritatis. Probatio Narrativa zählt weiter nach Erzeugern, die Cases 17, 53 und 55 bleiben unverändert.
-3. **Golden Cases:** 15 C, 32 B und 44 A und C ergänzt, Case 73 neu.
+3. **Golden Cases:** 15 C, 32 B und 44 A und C ergänzt, Case 73 neu (Text von Yoka).
 
 Die Entscheidungen zu 1 und 2 stammen von Yoka. Der **Wortlaut** beider Ergänzungen ist von Claude nach dieser Vorgabe formuliert, weil der korrigierte Regeltext beim Einpflegen nicht vorlag.
 
