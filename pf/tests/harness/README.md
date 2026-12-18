@@ -32,7 +32,7 @@ python scripts/golden_harness.py laufen --api --n 1 --budget 5 --ordner .harness
 ```
 
 - **Schlüssel:** nur aus der Umgebungsvariable `PROBATIO_ANTHROPIC_HARNESS`. Nicht `ANTHROPIC_API_KEY` verwenden, sonst rechnet auch Claude Code über die API ab. Gilt der Schlüssel für die ganze Organisation statt für einen Workspace, muss zusätzlich die Workspace-ID in `PROBATIO_ANTHROPIC_WORKSPACE` stehen.
-- **Kosten:** Jeder Lauf kostet Geld oder Guthaben. Die Ausgabe zeigt den Betrag je Lauf und die Summe, gerechnet mit den Preisen im Skript. Ab `--budget` (Vorgabe 5 US-Dollar je Aufruf) starten keine neuen Läufe, begonnene enden noch.
+- **Kosten:** Jeder Lauf kostet Geld oder Guthaben. Die Ausgabe zeigt den Betrag je Lauf und die Summe, gerechnet mit den Preisen im Skript. `--budget` (Vorgabe 5 US-Dollar) gilt je Aufruf. Laufende Läufe zählen mit dem bisher teuersten Betrag mit. Nur wenn ein Lauf teurer wird als alle davor, kann die Summe leicht darüber liegen.
 - **`--regeln-vorladen`** stellt alle Dateien aus `system/` und `modules/` sowie das Schema in den Systemtext. Das spart Kosten, nimmt PF aber die Aufgabe ab, die richtige Regeldatei selbst zu öffnen. Die Fehlerrate kann dadurch besser ausfallen als im Betrieb.
 - **Nicht mischen:** Claude Code und API haben verschiedene Systemtexte und Werkzeuge. Kalibrier- und Messlauf nehmen denselben Weg. Ein Ergebnisordner nimmt nur einen Weg an.
 

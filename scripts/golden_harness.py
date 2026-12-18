@@ -336,6 +336,9 @@ def selbsttest():
         erg, ist_fehler = werkzeug(REPO / "pf", name, ein)
         if ist_fehler != fehler or not erg:
             schlecht.append(f"Werkzeug {name} {ein}: {erg[:80]}")
+    for usd, laufend, teuerster, erwartet in [(0, 0, 0, True), (2.5, 0, 0.5, True), (2.5, 3, 0.5, False), (3.0, 0, 0.5, False)]:
+        if passt_ins_budget({"usd": usd, "laufend": laufend, "teuerster": teuerster}, 3.0) != erwartet:
+            schlecht.append(f"Budgetgrenze: {usd} $ und {laufend} laufende Läufe falsch bewertet")
     if "README" in werkzeug(REPO / "pf", "Glob", {"pattern": "../*.md"})[0]:
         schlecht.append("Glob verlässt den Arbeitsordner")
     return schlecht
@@ -533,6 +536,11 @@ def ein_lauf_api(client, modell, ordner, prompt, limit, system, aufwand):
     return text, meta
 
 
+def passt_ins_budget(zahl, budget):
+    """Darf noch ein Lauf starten? Laufende und der neue Lauf zaehlen mit dem bisher teuersten Betrag, anfangs 1 US-Dollar."""
+    return zahl["usd"] + (zahl["laufend"] + 1) * (zahl["teuerster"] or 1.0) <= budget
+
+
 def laufen(a):
     faelle = lade()["faelle"]
     if a.nur:
@@ -562,7 +570,7 @@ def laufen(a):
             if alt.get("technisch", "fehlt") or alt.get("eingabe") != kennung:
                 offen.append((e, k, prompt, kennung))
     print(f"{len(offen)} Läufe offen, Regelstand {stand[:7]}, {a.parallel} gleichzeitig", flush=True)
-    halt, sperre, zahl = threading.Event(), threading.Lock(), {"fertig": 0, "folge": 0, "usd": 0.0}
+    halt, sperre, zahl = threading.Event(), threading.Lock(), {"fertig": 0, "folge": 0, "usd": 0.0, "laufend": 0, "teuerster": 0.0}
 
     with tempfile.TemporaryDirectory(prefix="pf-harness-", ignore_cleanup_errors=True) as tmp:
         ordner = export(Path(tmp), stand)
@@ -570,8 +578,13 @@ def laufen(a):
 
         def arbeite(auftrag):
             e, k, prompt, kennung = auftrag
-            if halt.is_set():
-                return
+            with sperre:
+                if a.api and not halt.is_set() and not passt_ins_budget(zahl, a.budget):
+                    print(f"Budget von {a.budget:.2f} $ lässt keinen weiteren Lauf zu, begonnene Läufe enden noch", flush=True)
+                    halt.set()
+                if halt.is_set():
+                    return
+                zahl["laufend"] += 1
             if a.api:
                 text, meta = ein_lauf_api(client, modell, ordner, prompt, a.limit, system, a.aufwand)
             else:
@@ -582,12 +595,11 @@ def laufen(a):
             with sperre:
                 zahl["fertig"] += 1
                 zahl["folge"] = zahl["folge"] + 1 if meta["technisch"] else 0
+                zahl["laufend"] -= 1
                 zahl["usd"] += meta.get("rechenwert_usd") or 0
+                zahl["teuerster"] = max(zahl["teuerster"], meta.get("rechenwert_usd") or 0)
                 geld = f" {meta['rechenwert_usd']:.2f} $, zusammen {zahl['usd']:.2f} $" if a.api else ""
                 print(f"{time.strftime('%H:%M:%S')} {zahl['fertig']}/{len(offen)} {e['id']}_r{k} {meta['sekunden']}s{geld} {meta['technisch'] or 'ok'}", flush=True)
-                if a.api and zahl["usd"] >= a.budget and not halt.is_set():
-                    print(f"Budget von {a.budget:.2f} $ erreicht, laufende Läufe enden noch", flush=True)
-                    halt.set()
                 if zahl["folge"] >= 3:  # zum Beispiel Nutzungslimit erreicht
                     halt.set()
 
@@ -682,7 +694,7 @@ def main():
             s.add_argument("--stand", default=REGELSTAND)
             s.add_argument("--limit", type=int, default=1500, help="Sekunden je Lauf")
             s.add_argument("--api", action="store_true", help="Claude API statt Claude Code")
-            s.add_argument("--budget", type=float, default=5.0, help="nur --api: ab diesem Betrag in US-Dollar keine neuen Läufe")
+            s.add_argument("--budget", type=float, default=5.0, help="nur --api: Obergrenze in US-Dollar, laufende Läufe eingerechnet")
             s.add_argument("--aufwand", default="medium", choices=["low", "medium", "high", "max"], help="nur --api, medium ist auch die Vorgabe in Claude Code")
             s.add_argument("--regeln-vorladen", action="store_true", help="nur --api: alle Regel- und Moduldateien stehen schon im Systemtext")
     a = q.parse_args()
