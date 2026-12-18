@@ -4,7 +4,9 @@
   python scripts/golden_harness.py laufen --n 3 [--nur 58,60B]  Laeufe starten, fertige werden uebersprungen
   python scripts/golden_harness.py auswerten                    Fehlerrate je Kategorie
 
-Braucht: pip install jsonschema. Erklaerung: pf/tests/harness/README.md
+laufen --api nutzt die Claude API statt Claude Code (Schluessel nur aus PROBATIO_ANTHROPIC_HARNESS).
+
+Braucht: pip install jsonschema, fuer --api auch anthropic. Erklaerung: pf/tests/harness/README.md
 """
 import argparse
 import hashlib
@@ -30,6 +32,9 @@ REPO = Path(__file__).resolve().parent.parent
 TESTS = REPO / "pf" / "tests"
 SOLL = TESTS / "harness" / "soll.json"
 REGELSTAND = "edbb57e"
+SCHLUESSEL = "PROBATIO_ANTHROPIC_HARNESS"  # eigener Name: ANTHROPIC_API_KEY wuerde auch Claude Code auf die API umstellen
+# US-Dollar je Million Tokens, Opus-Klasse, Stand November 2026: Eingabe, Cache schreiben (5 min), Cache lesen, Ausgabe
+PREISE = (4.0, 5.0, 0.2, 20.0)
 KATEGORIEN = ["Routing", "Kette", "Verdikt", "Veto", "Werte", "Pflichtblöcke", "Verbotenes"]
 RAHMEN = (
     "Testrahmen: Es stehen nur die hier genannten Quellen zur Verfügung, es gibt keinen Netzzugang. "
@@ -323,6 +328,15 @@ def selbsttest():
         text = BEISPIEL.replace('"modul":"PV"', '"modul":"PS"').replace('"verdikt":"FALSE"', f'"verdikt":"{verdikt}"')
         if [r[0] for r in bewerte(e, text, v) if "Glied PN" in r[1]] != [kat]:
             schlecht.append(f"Glied nach PS = {verdikt} nicht als {kat} gezählt")
+    # Werkzeuge des API-Wegs: lesen im Ordner, nie ausserhalb.
+    for name, ein, fehler in [("Read", {"file_path": "CLAUDE.md", "limit": 3}, False), ("Read", {"file_path": "../CLAUDE.md"}, True),
+                              ("Read", {"file_path": str(REPO / "README.md")}, True), ("Grep", {"pattern": "x", "path": ".."}, True),
+                              ("Grep", {"pattern": "PF:AUTO", "path": "system"}, False), ("Glob", {"pattern": "system/*.md"}, False), ("Read", {}, True)]:
+        erg, ist_fehler = werkzeug(REPO / "pf", name, ein)
+        if ist_fehler != fehler or not erg:
+            schlecht.append(f"Werkzeug {name} {ein}: {erg[:80]}")
+    if "README" in werkzeug(REPO / "pf", "Glob", {"pattern": "../*.md"})[0]:
+        schlecht.append("Glob verlässt den Arbeitsordner")
     return schlecht
 
 
@@ -406,19 +420,136 @@ def ein_lauf(claude, modell, ordner, prompt, limit):
     return text, meta
 
 
+WERKZEUGE = [
+    {"name": "Read", "description": "Liest eine Datei im Arbeitsordner, mit Zeilennummern.", "input_schema": {
+        "type": "object", "required": ["file_path"], "properties": {
+            "file_path": {"type": "string", "description": "Pfad relativ zum Arbeitsordner"},
+            "offset": {"type": "integer", "description": "erste Zeile, ab 1"}, "limit": {"type": "integer", "description": "Zahl der Zeilen"}}}},
+    {"name": "Grep", "description": "Sucht einen regulären Ausdruck in den Dateien des Arbeitsordners.", "input_schema": {
+        "type": "object", "required": ["pattern"], "properties": {
+            "pattern": {"type": "string"}, "path": {"type": "string", "description": "Datei oder Ordner, sonst alles"}}}},
+    {"name": "Glob", "description": "Listet Dateien nach Muster, zum Beispiel **/*.md.", "input_schema": {
+        "type": "object", "required": ["pattern"], "properties": {"pattern": {"type": "string"}}}},
+]
+
+
+def werkzeug(ordner, name, ein):
+    """Fuehrt einen Werkzeugaufruf aus. Rueckgabe (Text, ist_fehler). Nichts ausserhalb von `ordner` ist lesbar."""
+    ordner = Path(ordner).resolve()
+
+    def drin(p):
+        return p.resolve().is_relative_to(ordner)
+
+    try:
+        if name == "Glob":
+            return "\n".join(sorted(p.relative_to(ordner).as_posix() for p in ordner.glob(ein["pattern"]) if p.is_file() and drin(p))) or "keine Datei", False
+        ziel = ordner / (ein["file_path"] if name == "Read" else ein.get("path") or ".")
+        if not drin(ziel):
+            return "Pfad liegt außerhalb des Arbeitsordners", True
+        if name == "Read":
+            zeilen, ab = lies(ziel).splitlines(), max(1, ein.get("offset") or 1)
+            return "\n".join(f"{i}\t{z}" for i, z in enumerate(zeilen[ab - 1:][: ein.get("limit")], ab)) or "leer", False
+        if name == "Grep":
+            muster, treffer = re.compile(ein["pattern"]), []
+            for p in [ziel] if ziel.is_file() else sorted(ziel.rglob("*")):
+                if p.is_file() and drin(p):
+                    treffer += [f"{p.resolve().relative_to(ordner).as_posix()}:{i}:{z}" for i, z in enumerate(lies(p).splitlines(), 1) if muster.search(z)]
+            mehr = [f"({len(treffer) - 250} weitere Treffer)"] if len(treffer) > 250 else []
+            return "\n".join(treffer[:250] + mehr) or "kein Treffer", False
+        return f"unbekanntes Werkzeug {name}", True
+    except (KeyError, TypeError, ValueError, OSError, NotImplementedError, re.error) as f:
+        return f"{type(f).__name__}: {f}", True
+
+
+def api_client():
+    import anthropic
+    schluessel = os.environ.get(SCHLUESSEL)
+    if not schluessel:
+        sys.exit(f"Umgebungsvariable {SCHLUESSEL} fehlt")
+    for k in [k for k in os.environ if k.startswith("ANTHROPIC")]:
+        del os.environ[k]  # sonst mischen sich fremde Adresse oder Anmeldung ein
+    return anthropic.Anthropic(api_key=schluessel, base_url="https://api.anthropic.com", max_retries=6)
+
+
+def api_modell(client, name):
+    """Kurzname wie "opus" zum neuesten passenden Modell aufloesen."""
+    if name.startswith("claude-"):
+        return name
+    passend = [m for m in client.models.list() if f"-{name}-" in m.id]
+    if not passend:
+        sys.exit(f"kein Modell zu {name!r}")
+    return max(passend, key=lambda m: m.created_at).id
+
+
+def api_system(ordner, modell, vorladen):
+    """CLAUDE.md der PF-Runtime als Systemtext, auf Wunsch samt aller Regel- und Moduldateien."""
+    teile = [f"Du arbeitest im Arbeitsordner pf/ mit den Werkzeugen Read, Grep und Glob, nur lesend. Pfade sind relativ zu diesem Ordner. Er ist kein Git-Repository. "
+             f"Datum: {time.strftime('%Y-%m-%d')}, keine Uhrzeit verfügbar. Modell: {modell}. Deine letzte Nachricht ist die vollständige Antwort an den Nutzer.\n\n"
+             "Verbindliche Anweisung dieses Ordners (CLAUDE.md):\n\n" + lies(ordner / "CLAUDE.md")]
+    if vorladen:
+        teile.append("Die folgenden Dateien sind bereits vollständig gelesen und müssen nicht erneut geöffnet werden.")
+        teile += [f"--- {p.relative_to(ordner).as_posix()} ---\n{lies(p)}" for d in ("system", "modules") for p in sorted((ordner / d).glob("*.md"))]
+        teile.append("--- schema/pf-trace.schema.json ---\n" + lies(ordner / "schema" / "pf-trace.schema.json"))
+    return [{"type": "text", "text": "\n\n".join(teile), "cache_control": {"type": "ephemeral"}}]
+
+
+def api_kosten(u):
+    mengen = (u.input_tokens, u.cache_creation_input_tokens or 0, u.cache_read_input_tokens or 0, u.output_tokens)
+    return sum(m * p for m, p in zip(mengen, PREISE)) / 1e6, mengen
+
+
+def ein_lauf_api(client, modell, ordner, prompt, limit, system, aufwand):
+    """Dieselbe Aufgabe ueber die Messages API: eigene Werkzeugschleife statt Claude Code."""
+    import anthropic
+    t0, text, verlauf = time.time(), "", [{"role": "user", "content": prompt}]
+    meta = {"technisch": None, "modell": [modell], "schritte": 0, "rechenwert_usd": 0.0, "tokens": [0, 0, 0, 0]}
+    try:
+        while True:
+            if time.time() - t0 > limit or meta["schritte"] >= 50:
+                meta["technisch"] = f"Grenze erreicht: {limit} s oder 50 Schritte"
+                break
+            # Bewusst ohne Ausweichmodell: Ein Wechsel des Modells wuerde die Messung vermischen.
+            with client.messages.stream(model=modell, max_tokens=64000, system=system, tools=WERKZEUGE, messages=verlauf, thinking={"type": "adaptive"},
+                                        output_config={"effort": aufwand}, cache_control={"type": "ephemeral"}) as strom:
+                antwort = strom.get_final_message()
+            kosten, mengen = api_kosten(antwort.usage)
+            meta["schritte"] += 1
+            meta["rechenwert_usd"] += kosten
+            meta["tokens"] = [x + y for x, y in zip(meta["tokens"], mengen)]
+            if antwort.stop_reason == "tool_use":
+                verlauf.append({"role": "assistant", "content": antwort.content})
+                erg = [(b.id, *werkzeug(ordner, b.name, b.input)) for b in antwort.content if b.type == "tool_use"]
+                verlauf.append({"role": "user", "content": [{"type": "tool_result", "tool_use_id": i, "content": t, "is_error": f} for i, t, f in erg]})
+                continue
+            text = "".join(b.text for b in antwort.content if b.type == "text")
+            if antwort.stop_reason != "end_turn" or not text:
+                meta["technisch"] = f"Antwort endet mit {antwort.stop_reason}"
+            break
+    except anthropic.APIError as f:
+        meta["technisch"] = f"{type(f).__name__}: {f.message[:300]}"
+    meta["sekunden"] = round(time.time() - t0)
+    return text, meta
+
+
 def laufen(a):
     faelle = lade()["faelle"]
     if a.nur:
         wahl = a.nur.split(",")
         faelle = [e for e in faelle if e["id"] in wahl or e["fall"] in wahl]
-    claude, aus = shutil.which("claude"), Path(a.ordner)
-    if not claude or not faelle:
-        sys.exit("claude nicht gefunden" if faelle else "kein Fall ausgewählt")
+    if not faelle:
+        sys.exit("kein Fall ausgewählt")
+    aus, claude = Path(a.ordner), None if a.api else shutil.which("claude")
+    client = api_client() if a.api else None
+    if not a.api and not claude:
+        sys.exit("claude nicht gefunden")
+    modell = api_modell(client, a.modell) if a.api else a.modell
     stand = subprocess.run(["git", "-C", str(REPO), "rev-parse", a.stand], capture_output=True, text=True, check=True).stdout.strip()
     aus.mkdir(parents=True, exist_ok=True)
-    kopf, angaben = aus / "lauf.json", {"regelstand": stand, "modell": a.modell}
+    kopf, angaben = aus / "lauf.json", {"regelstand": stand, "modell": modell}
+    if a.api:
+        angaben |= {"weg": "api", "aufwand": a.aufwand, "regeln_vorgeladen": a.regeln_vorladen}
     if kopf.exists() and json.loads(lies(kopf)) != angaben:
-        sys.exit(f"{aus} gehört zu einem anderen Stand oder Modell, anderen --ordner wählen")
+        sys.exit(f"{aus} gehört zu einem anderen Stand, Modell oder Weg, anderen --ordner wählen")
     kopf.write_text(json.dumps(angaben), encoding="utf-8")
     offen = []
     for k in range(1, a.n + 1):
@@ -429,30 +560,39 @@ def laufen(a):
             if alt.get("technisch", "fehlt") or alt.get("eingabe") != kennung:
                 offen.append((e, k, prompt, kennung))
     print(f"{len(offen)} Läufe offen, Regelstand {stand[:7]}, {a.parallel} gleichzeitig", flush=True)
-    halt, sperre, zahl = threading.Event(), threading.Lock(), {"fertig": 0, "folge": 0}
+    halt, sperre, zahl = threading.Event(), threading.Lock(), {"fertig": 0, "folge": 0, "usd": 0.0}
 
     with tempfile.TemporaryDirectory(prefix="pf-harness-", ignore_cleanup_errors=True) as tmp:
         ordner = export(Path(tmp), stand)
+        system = api_system(ordner, modell, a.regeln_vorladen) if a.api else None
 
         def arbeite(auftrag):
             e, k, prompt, kennung = auftrag
             if halt.is_set():
                 return
-            text, meta = ein_lauf(claude, a.modell, ordner, prompt, a.limit)
+            if a.api:
+                text, meta = ein_lauf_api(client, modell, ordner, prompt, a.limit, system, a.aufwand)
+            else:
+                text, meta = ein_lauf(claude, modell, ordner, prompt, a.limit)
             meta["eingabe"] = kennung
             (aus / f"{e['id']}_r{k}.md").write_text(text, encoding="utf-8", newline="\n")
             (aus / f"{e['id']}_r{k}.json").write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8", newline="\n")
             with sperre:
                 zahl["fertig"] += 1
                 zahl["folge"] = zahl["folge"] + 1 if meta["technisch"] else 0
-                print(f"{time.strftime('%H:%M:%S')} {zahl['fertig']}/{len(offen)} {e['id']}_r{k} {meta['sekunden']}s {meta['technisch'] or 'ok'}", flush=True)
+                zahl["usd"] += meta.get("rechenwert_usd") or 0
+                geld = f" {meta['rechenwert_usd']:.2f} $, zusammen {zahl['usd']:.2f} $" if a.api else ""
+                print(f"{time.strftime('%H:%M:%S')} {zahl['fertig']}/{len(offen)} {e['id']}_r{k} {meta['sekunden']}s{geld} {meta['technisch'] or 'ok'}", flush=True)
+                if a.api and zahl["usd"] >= a.budget and not halt.is_set():
+                    print(f"Budget von {a.budget:.2f} $ erreicht, laufende Läufe enden noch", flush=True)
+                    halt.set()
                 if zahl["folge"] >= 3:  # zum Beispiel Nutzungslimit erreicht
                     halt.set()
 
         with ThreadPoolExecutor(a.parallel) as ex:
             list(ex.map(arbeite, offen))
     if halt.is_set():
-        print("ANGEHALTEN nach drei technischen Fehlern in Folge. Derselbe Befehl setzt später fort.")
+        print("ANGEHALTEN (Budget oder drei technische Fehler in Folge). Derselbe Befehl setzt später fort.")
         return 1
     return 0
 
@@ -495,9 +635,12 @@ def auswerten(a):
                     befunde[(e["id"], kat, name, befund)] += 1
     if not dauer:
         sys.exit("keine ausgewerteten Läufe")
-    stand = json.loads(lies(aus / "lauf.json"))["regelstand"][:7]
+    kopf = json.loads(lies(aus / "lauf.json"))
+    stand, weg = kopf["regelstand"][:7], "Claude Code"
+    if kopf.get("weg") == "api":
+        weg = f"Claude API, Aufwand {kopf['aufwand']}, Regeln {'vorgeladen' if kopf['regeln_vorgeladen'] else 'bei Bedarf gelesen'}"
     z = ["# Golden Cases: Fehlerrate", "",
-         f"Regelstand `{stand}`, {len(dauer)} Läufe, Modell {', '.join(sorted(modelle))}, im Mittel {sum(dauer) / len(dauer):.0f} s je Lauf.", "",
+         f"Regelstand `{stand}`, {len(dauer)} Läufe, Modell {', '.join(sorted(modelle))}, {weg}, im Mittel {sum(dauer) / len(dauer):.0f} s je Lauf.", "",
          "| Kategorie | Läufe mit Fehler | Fehlerrate | 95-%-Bereich | Varianten mit Fehler |", "|---|---|---|---|---|"]
     zahlen = {}
     for kat in KATEGORIEN:
@@ -536,6 +679,10 @@ def main():
             s.add_argument("--modell", default="opus")
             s.add_argument("--stand", default=REGELSTAND)
             s.add_argument("--limit", type=int, default=1500, help="Sekunden je Lauf")
+            s.add_argument("--api", action="store_true", help="Claude API statt Claude Code")
+            s.add_argument("--budget", type=float, default=5.0, help="nur --api: ab diesem Betrag in US-Dollar keine neuen Läufe")
+            s.add_argument("--aufwand", default="medium", choices=["low", "medium", "high", "max"], help="nur --api, medium ist auch die Vorgabe in Claude Code")
+            s.add_argument("--regeln-vorladen", action="store_true", help="nur --api: alle Regel- und Moduldateien stehen schon im Systemtext")
     a = q.parse_args()
     return {"pruefen": pruefen, "laufen": lambda: laufen(a), "auswerten": lambda: auswerten(a)}[a.was]()
 
