@@ -291,6 +291,17 @@ Zahlen wirken wie Messwerte. E0, PS-U und J-Nature rechnen aber mit gesetzten Kr
 
 ---
 
+## 4g. PF-Trace als JSON (auf Wunsch) *(DEC_2026-12-18, Architekturbericht Punkt 4)*
+
+1. **Nur auf Wunsch.** Verlangt der User in eigenen Worten die JSON-Fassung („mit JSON“), steht nach dem PF-Trace und vor dem Modi-Footer der Block `■ PF-Trace (JSON)` mit genau einem JSON-Objekt nach `schema/pf-trace.schema.json`. PF liest das Schema dafür. Das ist kein neuer Befehl und kein neuer Modus.
+2. **Der Bericht führt.** Das JSON ergänzt die Prosa und enthält keine neue Aussage. Weichen beide voneinander ab, gilt der Bericht.
+3. **Kanonische Wörter.** Im JSON steht das Verdikt der Moduldatei (`UNSUBSTANTIATED`), nicht das Klartext-Wort nach §4e.
+4. **Ein Glied je Eintrag**, in der Reihenfolge der Ausführung. Vergibt der Modus kein Verdikt, steht `null` mit `teilbefund`.
+5. **Nie ausfüllen, was fehlt.** Nicht belegte Werte stehen als `"?"`, ein nicht entscheidbarer Gesamtwert als `null`, nicht ermittelbare Angaben wie in der Zeile „Lauf“.
+6. **Grenze.** Das Schema prüft Form und Wortschatz. Ob Wert, Band und Verdikt zusammenpassen, prüft es nicht.
+
+---
+
 ## 5. Konsistenzregeln (gelten immer)
 
 1. **Gleiche Reihenfolge** der Blöcke in jeder Ausgabe.
