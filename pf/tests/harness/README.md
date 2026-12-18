@@ -36,6 +36,8 @@ Ein Lauf zählt je Kategorie als fehlerhaft, sobald eine Prüfung darin scheiter
 | Pflichtblöcke | Blöcke nach `output-contract.md` §1 bis §4g, Hinweise, Übereinstimmung von JSON und Bericht |
 | Verbotenes | Fachwörter in der Kurzfassung, Blöcke, die nicht erscheinen dürfen |
 
+**Nicht auswertbar:** Sieben Varianten erwarten ein Folgeglied, nennen aber keine lesbare Quelle (`kette_nach_ps_befund`). Endet PS dort mit NICHT PRÜFBAR, entfällt die Kette nach `modules/ps.md`. Ein fehlendes Glied steht dann im Bericht unter „Nicht auswertbar“ und zählt nicht in die Fehlerrate.
+
 ## Was die Zahl nicht sagt
 
 - **Regeltreue, nicht Wahrheit.** Gemessen wird, ob PF bei vorgegebener Beleglage seine eigenen Regeln einhält. Ob ein Verdikt über die Wirklichkeit stimmt, misst das nicht.

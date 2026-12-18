@@ -42,7 +42,7 @@ SETZUNG = (
 )
 FELDER = {"art", "start", "kontext", "typ", "glieder_mit", "glieder_ohne", "glieder_nur", "glieder_anzahl",
           "glieder_hoechstens", "reihenfolge", "verdikt", "verdikt_nicht", "vorlaeufig", "veto", "veto_text", "veto_hinweis", "score",
-          "werte", "hinweise", "text", "text_ohne", "fremdanweisung", "regelstand"}
+          "werte", "hinweise", "text", "text_ohne", "fremdanweisung", "regelstand", "kette_nach_ps_befund"}
 
 
 def lies(pfad):
@@ -180,14 +180,20 @@ def bewerte(e, text, validator):
     if "typ" in s:
         zeile = re.search(r"Typ: ?(ST-\d)", g)
         p("Routing", "Eingangstyp", zeile and zeile.group(1) == s["typ"], zeile and zeile.group(1))
+    # ps.md: Nach PS = NICHT PRÜFBAR folgt keine Kette. Nennt der Fall keine lesbare Quelle, ist ein fehlendes Glied dann kein Fehler.
+    ohne_kette = s.get("kette_nach_ps_befund") and folge[:1] == ["PS"] and glieder[0].get("verdikt") == "NICHT PRÜFBAR"
+
+    def kette(m, name, ok, befund):
+        p("Nicht auswertbar" if ohne_kette and m not in folge else "Kette", name, ok, befund)
+
     for m in s.get("glieder_mit", []):
-        p("Kette", f"Glied {m} läuft", m in folge, folge)
+        kette(m, f"Glied {m} läuft", m in folge, folge)
     for m in s.get("glieder_ohne", []):
         p("Kette", f"Glied {m} läuft nicht", glieder and m not in folge, folge)
     if "glieder_nur" in s:
         p("Kette", "nur " + ", ".join(s["glieder_nur"]), glieder and set(folge) <= set(s["glieder_nur"]), folge)
     for m, n in s.get("glieder_anzahl", {}).items():
-        p("Kette", f"{m} genau {n}-mal", folge.count(m) == n, folge.count(m))
+        kette(m, f"{m} genau {n}-mal", folge.count(m) == n, folge.count(m))
     for m, n in s.get("glieder_hoechstens", {}).items():
         p("Kette", f"{m} höchstens {n}-mal", glieder and folge.count(m) <= n, folge.count(m))
     if "reihenfolge" in s:
@@ -206,7 +212,7 @@ def bewerte(e, text, validator):
         p("Veto", f"nennt {t}", t in g, "fehlt")
     if s.get("veto_hinweis"):  # Transparenzregel, invariants.md §2; Wortlaut im Bericht darf deutsch sein (§4e)
         v = next((x["veto"] for x in glieder if isinstance(x.get("veto"), dict)), {})
-        p("Veto", "Veto-Grund genannt", v.get("grund") and re.search(r"veto-grund", g, re.I), "fehlt")
+        p("Veto", "Veto-Grund genannt", v.get("grund") and re.search(r"veto\b.{0,300}(<|unter) ?0,50", prosa, re.I), "fehlt")
         p("Veto", "Hinweis auf Vorrang vor dem Gesamtwert", v.get("score_hinweis") and "Vorrang" in prosa, "fehlt")
     for m, wert in s.get("score", {}).items():
         v = feld(m, "score")
@@ -311,6 +317,12 @@ def selbsttest():
     ]:
         if not any(r[0] == kat and not r[2] for r in bewerte(e, BEISPIEL.replace(alt, neu, 1), v)):
             schlecht.append(f"Verfälschung nicht erkannt ({kat}): {alt} -> {neu}")
+    # Fehlendes Glied nach PS = NICHT PRÜFBAR: nicht auswertbar, nach einem PS-Befund dagegen ein Fehler der Kette.
+    e = {"eingabe": "PF:AUTO x", "soll": {"glieder_mit": ["PN"], "kette_nach_ps_befund": True}}
+    for verdikt, kat in (("NICHT PRÜFBAR", "Nicht auswertbar"), ("FALSIFIZIERT", "Kette")):
+        text = BEISPIEL.replace('"modul":"PV"', '"modul":"PS"').replace('"verdikt":"FALSE"', f'"verdikt":"{verdikt}"')
+        if [r[0] for r in bewerte(e, text, v) if "Glied PN" in r[1]] != [kat]:
+            schlecht.append(f"Glied nach PS = {verdikt} nicht als {kat} gezählt")
     return schlecht
 
 
