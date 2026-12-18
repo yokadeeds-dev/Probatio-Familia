@@ -1,6 +1,6 @@
 # DEC_2026-12-18: PN — „Kein numerisches Verdict“ gegen Profilstufen
 
-**Status:** ⏳ OFFEN, zur Entscheidung durch Yoka (vorbereitet im Pflegezug 2026-12-18, Punkt 9). Am Kanon ist nichts geändert.
+**Status:** ✅ ACCEPTED, **Option A** (Yoka, 2026-12-18). Umgesetzt am selben Tag.
 **Betrifft:** `canon/13_Probatio_Narrativa_v1.0.md` und die wortgleichen Kopien `pf/knowledge/subgems/PN_spec_v1.0.md` und `gem/knowledge_base/subgems/PN_spec_v1.0.md`
 
 ---
@@ -56,6 +56,9 @@ Wie A, dazu wird nur das Klartext-Wort der untersten Stufe geändert, etwa in FA
 
 Gewichte, Schwellen und die Formel. Die Einsatzgrenze (Diskursmuster aus mindestens 3 Quellen, keine Einzelperson) ist seit 2026-12-18 in `pf/modules/pn.md` sichtbar. Sie gibt nur wieder, was die Spec schon verlangt.
 
-## Nach der Entscheidung
+## Umsetzung (Option A)
 
-Status und gewählte Option hier eintragen, die Spec in `canon/` ändern, die beiden Kopien wortgleich nachziehen, Abgleich mit dem Provolution-Repo (`canon/de/`).
+- **Spec** (`canon/13_…` und beide Kopien, weiter byte-gleich): Kopfzeile, §0 und Abgrenzungstabelle §1 („Framing-Karte + Profilstufe“). Der Abschnitt „Kontext“ oben zitiert den Wortlaut davor.
+- **Gems:** `gem/PN_2.0.1.md` (Identität, Verhaltensregel 2) und `gem/PF_1.0.md`.
+- **Unverändert:** Formel, Gewichte, Schwellen, Stufennamen und das Klartext-Wort IRREFÜHREND.
+- **Offen:** Abgleich mit dem Provolution-Repo (`canon/de/`), dort steht noch der alte Wortlaut. Upload der geänderten Dateien in Gemini.

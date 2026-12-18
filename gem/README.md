@@ -197,7 +197,7 @@ Dann in Gemini: alte Konsolidate löschen, neue hochladen *(in jedem Gem, das da
 
 ## Bekannte Baustellen
 
-- **Re-Deployment in Gemini erforderlich (2026-12-18):** `MiMaMa_1.1.3.md` und `PF_REAL_0.5.3.md` in den Gem-Editor übernehmen, außerdem die Konsolidate `01a` und `01b` neu hochladen (SUPERSEDED-Hinweise an den alten SEC-Formeln, `docs/DEC_2026-12-18_SEC-Altformeln_SUPERSEDED.md`).
+- **Re-Deployment in Gemini erforderlich (2026-12-18):** `MiMaMa_1.1.3.md` und `PF_REAL_0.5.3.md` in den Gem-Editor übernehmen, außerdem die Konsolidate `01a` und `01b` neu hochladen (SUPERSEDED-Hinweise an den alten SEC-Formeln, `docs/DEC_2026-12-18_SEC-Altformeln_SUPERSEDED.md`). Dazu `PN_2.0.1.md`, `PF_1.0.md` und `subgems/PN_spec_v1.0.md` (Wortlaut „Profil statt Verdict“).
 - **Re-Deployment in Gemini erforderlich (2026-05-11):** alle 6 Sub-Module + PS sind defensiv gepatcht (hardcoded Modul-Liste + R-Architektur-Reflex + PS-U:STANDARD/JUSTICE-Split in ABGRENZUNG). In Gemini-Gem-Editor jeweils komplette Anleitung ersetzen. Smoke-Test danach mit Architektur-Folgefrage *(„welche Module gibt es?")* — sollte mit Verweis auf README + 00_PS_Familie_Uebersicht antworten, nicht halluzinieren.
 - **Hub-Datei `00_PS_Familie_Uebersicht.md` neu uploaden:** wurde 2026-05-11 auf v1.1 aktualisiert (PS-U 2.0 STANDARD/JUSTICE-Modi + PS-Entry + Versions-Spalte). Sie sollte in JEDEN Gem-Wissensbasis hochgeladen sein, damit R-Architektur-Reflex korrekt verweisen kann.
 - **PV 2.0.2 Gem in Gemini** hat PN-Anleitung fälschlich drin → muss mit `PV_2.0.3.md` überschrieben werden (URGENT)

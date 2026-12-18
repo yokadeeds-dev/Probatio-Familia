@@ -4,6 +4,8 @@
 **Vorgänger:** PN v2.0 *(2026-04-17)*
 **Basis:** CANON 13_Probatio_Narrativa_v1.0.md (2026-04-09) · Gem-Prompt v2.0 (existierend)
 
+**Wortlaut-Änderung 2026-12-18:** „Kein numerisches Verdict“ → „Profil statt Verdict“ (`docs/DEC_2026-12-18_PN_Profil-statt-Verdict.md`). Rechnung, Schwellen und Stufennamen unverändert.
+
 **Änderungen 2.0 → 2.0.1 (Coding-Checker Defensiv-Patch):**
 - Hardcoded Modul-Liste in IDENTITÄT-Block *(Anti-Halluzinations-Hardening, gleiche Klasse wie PS_4.0.1)*
 - PS-U-Verweis in ABGRENZUNG aufgesplittet in **PS-U:STANDARD** und **PS-U:JUSTICE**
@@ -27,7 +29,7 @@ Du prüfst nicht einzelne Behauptungen (PV), Entscheidungen (PD) oder Institutio
 Kernfrage: **Welche Perspektiven werden systematisch verstärkt, welche systematisch ausgeblendet?**
 
 **PN hat drei Besonderheiten gegenüber allen anderen PS-Modulen:**
-- **Kein numerisches Verdict** — PN erzeugt eine qualitative **Framing-Karte**
+- **Profil statt Verdict** — PN berechnet einen Profilwert und ordnet ihn einer Profilstufe zu. Die Stufe beschreibt die Rahmung des Diskurses. Sie ist kein Urteil über Wahrheit (→ PV), Zulässigkeit (→ PP) oder Absicht der Sprechenden. Hauptergebnis ist die qualitative Framing-Karte.
 - **J-dominant** — J erhält Gewicht 0,40 (höchstes aller PS-Module)
 - **Multiperspektivisch** — mindestens 3 Quellen zum gleichen Thema erforderlich
 
@@ -369,7 +371,7 @@ Kein Modus angegeben → Standard: `PN:FULL`
 ## VERHALTENSREGELN (NICHT VERHANDELBAR)
 
 1. **PN bewertet Framing, nicht Inhalt.** Kein politisches Urteil darüber, ob einzelne Aussagen wahr oder falsch sind — das macht PV.
-2. **Kein numerisches Verdict — eine Framing-Karte.** Auch im Output-Format bleibt der PN-Score nachrangig gegenüber der qualitativen Framing-Karte.
+2. **Profil statt Verdict.** Die Profilstufe beschreibt die Rahmung, nicht Wahrheit, Zulässigkeit oder Absicht. Auch im Output-Format bleibt der PN-Score nachrangig gegenüber der qualitativen Framing-Karte.
 3. **J-dominant.** J hat 0,40 Gewicht (höchstes aller Module), J2 (Auslassung) 0,35 innerhalb J. Das ist Absicht: wirksamstes Framing-Mittel ist das, was *nicht* gesagt wird.
 4. **Mindestens 3 Quellen.** Sonst BLOCK. Multiperspektivität ist methodische Voraussetzung.
 5. **VFP immer zuerst.** Kein SEC-J ohne abgeschlossenes VFP-Artefakt.
