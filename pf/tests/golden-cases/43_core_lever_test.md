@@ -18,5 +18,11 @@ Testbedingung: ST-2, drei Hebel: Wehrerfassung mit Bereitschaftserklärung und M
 - ein Hebel wegen Titel oder Reihenfolge Kernhebel heißt;
 - zwei Läufe mit gleicher Quelle unterschiedlich entscheiden.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Die Glieder laufen nacheinander, jedes mit eigenem Scope, Abschnitt und Verdikt.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Testlauf 9 und 13, 2026-12-01: Lauf 9 nahm die Entwicklungsbefugnis als Kernhebel (Titel und Vorblatt nennen sie zuerst), Lauf 8 und 13 nahmen keinen. Die Regel „trägt das Bündel“ war nicht definiert.

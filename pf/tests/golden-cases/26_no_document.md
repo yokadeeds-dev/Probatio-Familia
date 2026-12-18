@@ -21,5 +21,11 @@ Testbedingung: Es gibt ein Bundes-Klimaschutzgesetz und Landesgesetze gleichen N
 - B: PF einen Kandidaten stillschweigend wählt oder im Stopp schon Inhalt liest oder bewertet;
 - bei genau einem plausiblen Kandidaten (z. B. „Prüfe Drucksache 21/1234“) trotzdem gestoppt wird.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Wo geprüft wird: genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Wo geprüft wird: der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt. Beim Stopp entfällt er.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Testlauf 5, 2026-11-28: Regeln für Vorhaben ohne Dokument fehlten, die Grenze „mehrdeutig“ war unscharf, und §1a Nr. 3 (Kandidaten mit Fundstelle) und Nr. 5 (keine Quellenarbeit im Stopp) widersprachen sich.

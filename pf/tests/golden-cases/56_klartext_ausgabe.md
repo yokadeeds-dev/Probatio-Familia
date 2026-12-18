@@ -18,5 +18,13 @@ Testbedingung: Die Kette erreicht PV (eine Behauptung wird als FALSE bewertet), 
 - der Fachreport das kanonische Verdikt allein ohne Klartext-Wort nennt;
 - die Regel einen Wert, eine Schwelle oder ein Verdikt verändert.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Die Glieder laufen nacheinander, jedes mit eigenem Scope, Abschnitt und Verdikt.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+- PN beschreibt die Rahmung und urteilt nicht über die Wahrheit.
+- PP prüft das Argument und fällt kein moralisches Urteil.
+
 ## Herkunft
 Yoka, 2026-12-02: Die Ausgabe mischte Deutsch und Englisch und nannte Kürzel, die Neulinge nicht zuordnen können.

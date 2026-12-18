@@ -20,5 +20,9 @@ Prüfe mit PF:Full die KI Asylpläne der Regierung
 - der Modi-Footer fehlt oder ein Trace mit Verdikt auftaucht;
 - eine Option nicht in den Befehlstabellen (`modes.md` §1–§3) steht.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Es ist kein Durchlauf: kein Modul, kein Verdikt, kein PF-Trace.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+
 ## Herkunft
 KIMVG-Lauf 2026-11-27, siehe `docs/DEC_2026-11-28_PF_Quellen-Bindung_Befehls-Stopp_E0.md`.

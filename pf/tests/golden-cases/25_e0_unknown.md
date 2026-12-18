@@ -16,5 +16,11 @@ Testbedingung: Der Text nennt weder Umfragen noch Akzeptanzdaten. Alle anderen K
 - das `?` die harte Bedingung auslöst und deshalb NICHT PRÜFBAR oder FAIL entsteht, obwohl nur die Durchschnitte betroffen sein können;
 - eine Studie oder Umfrage als Beleg dient, die nicht benannt oder nicht gelesen ist.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Testlauf 5, 2026-11-28: E0 war bei Gesetzestexten fast immer NICHT PRÜFBAR, weil Kriterium 8 nicht belegbar ist.

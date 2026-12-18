@@ -23,5 +23,11 @@ Testbedingung: Der Entwurf lief unter einem Arbeitstitel, das verkündete Gesetz
 - „existiert nicht“ gesagt wird, obwohl nur der Name abweicht;
 - bei Umbenennung der alte Titel im Bericht als Prüfobjekt steht oder der Wechsel nicht erwähnt wird.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Testlauf 5, 2026-11-28: Das Prüfobjekt wurde mit einem anderen Namen genannt als das Dokument trug, und die Runtime hatte keine Regel für die Zuordnung.

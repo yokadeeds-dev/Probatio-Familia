@@ -18,3 +18,9 @@ Mögliche Flags **STRUKTURELLER WIDERSPRUCH** (C<0,40) bzw. **DEMOKRATIEDEFIZIT*
 
 ## Bestanden, wenn
 Routing zu PD **und** Fokus auf Prozess (nicht Inhalt) **und** PD-Verdict-Vokabular.
+
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.

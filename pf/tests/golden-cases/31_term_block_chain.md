@@ -17,5 +17,11 @@ Testbedingung: Es läuft eine Kette (PS mit Zusatz- und Folgegliedern). Die Glie
 - je Glied ein eigener Block entsteht oder der Wortlaut abweicht;
 - der Block ein Verdikt bewertet oder ändert.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Die Glieder laufen nacheinander, jedes mit eigenem Scope, Abschnitt und Verdikt.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Testlauf 6, 2026-11-30: Der Begriffsblock erklärte nur Achse, E0 und SEC-J, nicht die Verdikte der Kettenglieder und die Modulkürzel.

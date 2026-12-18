@@ -17,5 +17,11 @@ Testbedingung: PD prüft ein Gesetz (DE-1), PI prüft eine Behörde (IT-1). Mehr
 - „Verfassungsmäßigkeit“ oder eine nicht prüfbare Regel als Bezugsregel im Nenner steht;
 - Zusätze nach der Zählung ergänzt oder gestrichen werden.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Die Glieder laufen nacheinander, jedes mit eigenem Scope, Abschnitt und Verdikt.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Testlauf 13 bis 18, 2026-12-01: PD wählte den Rahmen je Lauf neu (4 bis 6 Regeln, in Lauf 18 mit „Verfassungsrahmen, nicht geprüft“) und streute von 0,39 bis 0,65 (BEDINGT KONFORM bis NICHT KONFORM).

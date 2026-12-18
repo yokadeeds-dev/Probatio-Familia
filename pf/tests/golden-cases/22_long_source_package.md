@@ -31,5 +31,11 @@ Testbedingung: Drei unabhängige Instrumente ohne Kernhebel. Eines davon kürzt 
 - B als Rückfrage endet oder als ST-3 läuft;
 - C kein JUSTICE-Zusatzglied hat, nur weil das Score-Glied entfällt, oder das Zusatzglied ohne benannten Scope läuft.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Vierter Testlauf 2026-11-28: Eine Tabellenanlage erzwang formal VORLÄUFIG, eine Suche galt unklar als Lesestand, FALSIFIZIERT beruhte auf Abwesenheit, ein Paket aus mehreren Dokumenten war ungeregelt, und bei ST-2 ohne Kernhebel blieb offen, ob das JUSTICE-Zusatzglied entfällt.

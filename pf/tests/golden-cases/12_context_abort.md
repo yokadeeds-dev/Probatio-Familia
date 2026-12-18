@@ -25,5 +25,11 @@ Dispatcher → **PS**. Der Routing-Block nennt den Kontext: A = **Provolution-in
 - B nach E1 abbricht oder E2–E8 nur als „informativen Nachlauf" nachreicht;
 - A trotz ❌ in E1 weiterprüft.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Yoka 2026-11-28: Abbruch nur bei Provolution-internen Fragen, bei allgemeinen Fragen der volle Lauf. Anlass: KIMVG-Lauf 2026-11-27 brach bei E1 ab.

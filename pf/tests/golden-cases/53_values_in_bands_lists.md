@@ -18,5 +18,13 @@ Testbedingung: Die Kette erreicht PP (Rechtfertigung der Pflichtelemente), PN (D
 - PN-S aus einer anderen Größe als dem Anteil der Kernaussagen abgeleitet ist oder der Anteil vor dem Multiplizieren gerundet wird;
 - der Vollständigkeitsfaktor 0,80 lautet, obwohl zwei Perspektiven als fehlend genannt sind.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Die Glieder laufen nacheinander, jedes mit eigenem Scope, Abschnitt und Verdikt.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+- PN beschreibt die Rahmung und urteilt nicht über die Wahrheit.
+- PP prüft das Argument und fällt kein moralisches Urteil.
+
 ## Herkunft
 Testlauf 20 und 21, 2026-12-01: dieselbe Eingabe ergab für PP „PG-3“ 0,55 und 0,50, für den PD-Vollständigkeitsfaktor 0,80 und 0,60, für PP 3 und 4 Traditionen, für PN 10 und 8 Kernaussagen (PN 0,54 STARK VERZERRT gegen 0,60 EINSEITIG).

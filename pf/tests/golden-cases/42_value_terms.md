@@ -16,5 +16,11 @@ Testbedingung: Der Fachreport nennt in PV „EG-2“, „n-Faktor“, „C_ext�
 - Begriffe erklärt werden, die nicht vorkommen;
 - eine Erklärung von der Tabelle abweicht.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Die Glieder laufen nacheinander, jedes mit eigenem Scope, Abschnitt und Verdikt.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Testlauf 12, 2026-12-01: EG-2, n-Faktor, C_ext, C_int, DG und J1–J4 standen ohne Erklärung im Fachreport.

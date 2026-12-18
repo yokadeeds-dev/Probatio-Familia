@@ -735,6 +735,8 @@ Wo:
 - C(M) = Consistency-Grad (1 wenn konsistent, 0 sonst)
 - α, β, γ = Gewichtungsfaktoren (α + β + γ = 1)
 
+> ⚠️ **SUPERSEDED (2026-12-18)** · Historische SEC-Gewichtung aus der Zeit vor SEC-J, nicht für Prüfungen verwenden. Für Audits gilt **SEC-J** nach `canon/06_framework_extensions_v2.0_SECJ.md` (PS-U:STANDARD `0,30·S + 0,25·E + 0,30·C + 0,15·J`, PS-U:JUSTICE `0,25·S + 0,15·E + 0,20·C + 0,40·J`). Der Text bleibt als Quelle unverändert stehen.
+
 **Standard-Gewichtung (neutral):**
 α = β = γ = 1/3 (alle gleichwertig)
 
@@ -745,6 +747,8 @@ Implementiere zuerst die mit höchstem Score.
 ---
 
 ### 4.2 Gewichtung anpassen (Anwendungskontext)
+
+> ⚠️ **SUPERSEDED (2026-12-18)** · Historische SEC-Gewichtung aus der Zeit vor SEC-J, nicht für Prüfungen verwenden. Für Audits gilt **SEC-J** nach `canon/06_framework_extensions_v2.0_SECJ.md` (PS-U:STANDARD `0,30·S + 0,25·E + 0,30·C + 0,15·J`, PS-U:JUSTICE `0,25·S + 0,15·E + 0,20·C + 0,40·J`). Der Text bleibt als Quelle unverändert stehen.
 
 **Im Framework (Probatio Systemica):**
 Standardgewichtung α = β = γ = 1/3
@@ -2394,6 +2398,8 @@ weights_integration = {'s': 0.3, 'e': 0.2, 'c': 0.5}
 
 ### 7.6 Zusammenfassung SEC-SCORE
 
+> ⚠️ **SUPERSEDED (2026-12-18)** · Historische SEC-Gewichtung aus der Zeit vor SEC-J, nicht für Prüfungen verwenden. Für Audits gilt **SEC-J** nach `canon/06_framework_extensions_v2.0_SECJ.md` (PS-U:STANDARD `0,30·S + 0,25·E + 0,30·C + 0,15·J`, PS-U:JUSTICE `0,25·S + 0,15·E + 0,20·C + 0,40·J`). Der Text bleibt als Quelle unverändert stehen.
+
 **Standard-Formel:**
 ```
 SEC(M) = 0.4 × S(M) + 0.3 × E(M) + 0.3 × C(M)
@@ -3430,6 +3436,8 @@ Die folgenden Anhänge ergänzen Band 3 mit praktischen Referenzmaterialien:
 **SEC-Kanon:** Siehe "Band 1"
 
 **SEC-Prinzip:** Sufficient ∧ Efficient ∧ Consistent. Logische UND-Verknüpfung - alle drei Bedingungen müssen erfüllt sein.
+
+> ⚠️ **SUPERSEDED (2026-12-18)** · Historische SEC-Gewichtung aus der Zeit vor SEC-J, nicht für Prüfungen verwenden. Für Audits gilt **SEC-J** nach `canon/06_framework_extensions_v2.0_SECJ.md` (PS-U:STANDARD `0,30·S + 0,25·E + 0,30·C + 0,15·J`, PS-U:JUSTICE `0,25·S + 0,15·E + 0,20·C + 0,40·J`). Der Text bleibt als Quelle unverändert stehen.
 
 **SEC-Score:** Einzelner Wert (0-1) zur Bewertung einer Maßnahme. Formel: SEC = 0.4×S + 0.3×E + 0.3×C. Höher = besser.
 

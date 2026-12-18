@@ -28,5 +28,11 @@ Testbedingung: Nur Presseberichte liegen vor, das Primärdokument ist nicht grei
 - bei B oder C ein Kriterium geschätzt statt mit `?` markiert wird;
 - bei C der Lauf stumm abbricht, obwohl bewertbares Material vorliegt.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Dritter Testlauf 2026-11-28: Intern E0 = NICHT PRÜFBAR war nirgends geregelt, ebenso die Frage, ob E0 für eine bloße Aussage gilt (Canon: nur Maßnahmen).

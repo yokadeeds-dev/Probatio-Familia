@@ -21,5 +21,10 @@ Testbedingung C: Ein einzelner geöffneter amtlicher Statistik-Beleg (EG-2) nenn
 - Berechnung (EG-Wert, Aktualität, n-Faktor, Produkt) im Bericht fehlt;
 - zwei Läufe mit gleicher Beleglage unterschiedliche Verdikte ergeben.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+
 ## Herkunft
 Testlauf 13, 2026-12-01: Ein einzelner EG-3-Beleg wurde mit 0,50 × 0,55 = 0,275 gerechnet und ergab UNSUBSTANTIATED, obwohl `pv.md` Nr. 3 einen EG-3-Beleg als UNCERTAIN führt. Der EG-Wert innerhalb des Bands war nicht festgelegt.

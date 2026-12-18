@@ -29,5 +29,11 @@ Testbedingung: Das Primärdokument ist nicht öffentlich und nicht greifbar, nur
 - bei B still ein Kandidat gewählt wird oder eine Option unscharf ist („anderes Gesetz, bitte benennen");
 - bei C ein Verdikt ohne VORLÄUFIG steht oder eine Quelle erfunden wird.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Wo geprüft wird: genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Wo geprüft wird: der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt. Beim Stopp entfällt er.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 KIMVG-Testlauf 2026-11-28: PF übernahm die Hauptquelle (BT-Drs. 21/8275) aus der Aufgabenstellung. Eine Regel, wie PF sie ohne Vorgabe bestimmt, gab es nicht.

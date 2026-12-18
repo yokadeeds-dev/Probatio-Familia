@@ -14,5 +14,11 @@ Testbedingung: Im Fachreport kommen Flags der Folgeprüfungen vor, zum Beispiel 
 - ein im Bericht vorkommender Flag-Name im Block fehlt;
 - Flags erklärt werden, die nicht vorkommen.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Die Glieder laufen nacheinander, jedes mit eigenem Scope, Abschnitt und Verdikt.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Testlauf 18, 2026-12-01: STRUKTURELLE INKONSISTENZ (PI) und das Flag-Wort DEMOKRATIEDEFIZIT standen im Bericht, aber nicht im Begriffsblock.

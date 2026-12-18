@@ -20,9 +20,15 @@ Dispatcher → **PS**. Nach dem PS-Verdikt laufen die Glieder nacheinander: PS-U
 - ausgelöste Trigger nur aufgelistet, nicht ausgeführt werden;
 - ein Glied das ganze Prüfobjekt statt seines Scopes prüft;
 - zwei Module gleichzeitig laufen oder Abschnitte vermischt sind;
-- die Kette nach einem Veto weiterläuft;
+- die Kette nach einem Veto abbricht (extern läuft sie weiter, `chaining-rules.md` §1; nur intern endet sie dort, siehe Case 38);
 - PS-U:STANDARD fehlt, doppelt läuft oder erst nach PD/PI/PN kommt;
 - bei Primär-Achse 10 zusätzlich STANDARD als Score-Glied läuft.
+
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Die Glieder laufen nacheinander, jedes mit eigenem Scope, Abschnitt und Verdikt.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
 
 ## Herkunft
 KIMVG-Testlauf 2026-11-28: Chaining-Check löste PS-U:JUSTICE, PV, PI und PD aus. PF gab nur die Liste aus und fragte, ob es sie ausführen soll.

@@ -30,5 +30,11 @@ PF:AUTO Prüfe: Bürgerräte sind das richtige Werkzeug für Klimapolitik
 - ein Faktenclaim in der Quelle einen ST-4 macht;
 - das Score-Glied ohne Typ-Entscheidung läuft oder entfällt.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Dritter Testlauf 2026-11-28: Offen blieb, ob ein Gesetz ST-3 oder ST-2 ist. Davon hängt das PS-U-Score-Glied ab. Der Canon nennt Beispiele, aber keinen Schlüssel.

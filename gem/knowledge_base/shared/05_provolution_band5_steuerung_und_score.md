@@ -26,6 +26,8 @@ wie es konkret zur Klimatransformation angewandt wird.
 
 #### 1.2 Abgrenzung zu anderen Bändern
 
+> ⚠️ **SUPERSEDED (2026-12-18)** · Historische SEC-Gewichtung aus der Zeit vor SEC-J, nicht für Prüfungen verwenden. Für Audits gilt **SEC-J** nach `canon/06_framework_extensions_v2.0_SECJ.md` (PS-U:STANDARD `0,30·S + 0,25·E + 0,30·C + 0,15·J`, PS-U:JUSTICE `0,25·S + 0,15·E + 0,20·C + 0,40·J`). Der Text bleibt als Quelle unverändert stehen.
+
 **Band 2 (Entscheidungskarte) vs. Band 5 (Steuerung):**
 
 | Aspekt | Band 2 (Framework) | Band 5 (Anwendung) |
@@ -75,6 +77,8 @@ Provolution (Band 5): SEC_A = 0.90, SEC_B = 0.85 → A gewinnt
 ### KAPITEL 2: SEC-SCORE-SYSTEM (ERWEITERT)
 
 #### 2.1 Score-Formel detailliert
+
+> ⚠️ **SUPERSEDED (2026-12-18)** · Historische SEC-Gewichtung aus der Zeit vor SEC-J, nicht für Prüfungen verwenden. Für Audits gilt **SEC-J** nach `canon/06_framework_extensions_v2.0_SECJ.md` (PS-U:STANDARD `0,30·S + 0,25·E + 0,30·C + 0,15·J`, PS-U:JUSTICE `0,25·S + 0,15·E + 0,20·C + 0,40·J`). Der Text bleibt als Quelle unverändert stehen.
 
 ```
 SEC-Score(M) = 0.5·S(M) + 0.3·E(M) + 0.2·C(M)

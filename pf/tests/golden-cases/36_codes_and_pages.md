@@ -17,5 +17,11 @@ Testbedingung: Der Lauf nutzt eine Kette. Der Fachreport nennt unter anderem DE-
 - Kürzel erklärt werden, die nicht vorkommen;
 - der Block bewertet oder ein Verdikt ändert.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Die Glieder laufen nacheinander, jedes mit eigenem Scope, Abschnitt und Verdikt.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Testlauf 6 und 7, 2026-11-30: Kürzel wie DE-1, IT-1, NT-2, CL-2, R16, UG-3 standen ohne Erklärung im Bericht, und derselbe Entwurf wurde einmal mit 34 und einmal mit 36 Seiten als „vollständig gelesen“ geführt.

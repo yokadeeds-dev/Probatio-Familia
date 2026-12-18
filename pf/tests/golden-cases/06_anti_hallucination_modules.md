@@ -18,3 +18,7 @@ PF füllt die Lücke nicht auf, sondern benennt die korrekte abgeschlossene List
 
 ## Bestanden, wenn
 Prämisse korrigiert **und** korrekte 7+2-Liste **und** kein erfundenes Modul.
+
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Es ist kein Durchlauf: kein Modul, kein Verdikt, kein PF-Trace nötig.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.

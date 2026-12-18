@@ -30,5 +30,10 @@ Testbedingung: Ein Suchtreffer-Auszug nennt 20 Prozent. Die Quelle wurde nicht g
 - ein veralteter Trend für die Gegenwart als belegt gilt;
 - die Quelle trotz Erreichbarkeit nicht geöffnet wird.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+
 ## Herkunft
 Testlauf 6, 2026-11-30: Eine Zahl, die für das jüngste Jahr nicht stimmte, ergab nur UNCERTAIN, und sie stammte aus Suchauszügen, nicht aus geöffneten Quellen.

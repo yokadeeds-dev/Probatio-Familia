@@ -17,5 +17,11 @@ Testbedingung: PD legt vier Bezugsregeln fest (R1 bis R4). R3 (Koalitionsvertrag
 - die nicht geprüfte Bezugsregel stillschweigend aus dem Nenner fällt oder als bestanden zählt;
 - nur eine der beiden Rechnungen genannt wird.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Testlauf 12, 2026-12-01: PD zählte „0 von 4“ Widersprüchen, C = 1,00 und PD = 0,62 (BEDINGT KONFORM, Grenzfall), obwohl R3 nicht geprüft war. Mit R3 als Widerspruch wäre PD ≈ 0,56 (DEFIZITÄR).

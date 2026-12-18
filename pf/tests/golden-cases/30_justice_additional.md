@@ -24,5 +24,11 @@ Testbedingung: Bündel ohne Kernhebel (ST-2), kein Score-Glied. Eine Teilregelun
 - übernommene und neue Werte ohne Kennzeichnung gemischt sind;
 - das J-Veto im Zusatzglied nicht oder nur abgeschwächt angewendet wird.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Die Glieder laufen nacheinander, jedes mit eigenem Scope, Abschnitt und Verdikt.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Testlauf 5, 2026-11-28: Offen war, ob das JUSTICE-Zusatzglied S/E/C neu bewertet oder vom Score-Glied übernimmt.

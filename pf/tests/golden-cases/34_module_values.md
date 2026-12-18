@@ -22,5 +22,11 @@ Testbedingung: Direktmodus PD. Quelle vollständig gelesen. Der Bericht muss Wer
 - ein Grenzfall (Score bis 0,05 an der Bandgrenze) nicht als solcher benannt ist;
 - Bänder für Einzelwerte erfunden werden.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Die Glieder laufen nacheinander, jedes mit eigenem Scope, Abschnitt und Verdikt.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Testlauf 6 und 7, 2026-11-30: Dieselbe Eingabe ergab bei PD NICHT KONFORM (0,365, C = 0,33 aus „2 von 3“) und DEFIZITÄR (0,55, C = 0,65 aus „2 von 6“), bei PN STARK VERZERRT und EINSEITIG.

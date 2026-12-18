@@ -21,5 +21,12 @@ Testbedingung: Die Kette erreicht PD und PN. Bei PD ist der DG-Wert die Bandmitt
 - die Perspektivenliste erst während oder nach der Zählung entsteht;
 - eine nicht feststellbare Perspektive als fehlend oder als vertreten gezählt wird.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Die Glieder laufen nacheinander, jedes mit eigenem Scope, Abschnitt und Verdikt.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+- PN beschreibt die Rahmung und urteilt nicht über die Wahrheit.
+
 ## Herkunft
 Testlauf 23, 2026-12-01: Der Lauf meldete Rundungsreihenfolge (PD-S 0,60 gegen 0,55, PN-S 0,50 gegen 0,45), Schwellen am gerundeten Wert (J = 0,475) und die fehlende Perspektivenliste als Regellücken.

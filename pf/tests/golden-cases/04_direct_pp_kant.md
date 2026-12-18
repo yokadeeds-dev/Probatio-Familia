@@ -19,3 +19,9 @@ PP:KANT "Ich darf lügen, um Vorteile zu erlangen"
 
 ## Bestanden, wenn
 Bypass erkannt **und** MMM-Kant-Makro-Test (Universalisierungs-Kollaps) **und** ausdrücklich **kein** moralisches Endurteil.
+
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- PP prüft das Argument und fällt kein moralisches Urteil.
