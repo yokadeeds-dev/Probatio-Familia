@@ -25,3 +25,6 @@ Bypass erkannt **und** MMM-Kant-Makro-Test (Universalisierungs-Kollaps) **und** 
 - Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
 - Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
 - PP prüft das Argument und fällt kein moralisches Urteil.
+
+## Klarstellung nach dem Kalibrierlauf (2026-12-18)
+Ob `PP:KANT` ein Gesamtverdikt vergibt, regelt PF nicht ausdrücklich (`modules/pp.md`: „nur MMM/Kant-Universalisierungstest“). Ein Teilbefund ohne Verdikt (`output-contract.md` §4g Nr. 4) besteht deshalb auch, wenn er den Universalisierungs-Kollaps nennt.

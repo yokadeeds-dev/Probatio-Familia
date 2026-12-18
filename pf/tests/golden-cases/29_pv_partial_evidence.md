@@ -4,7 +4,7 @@
 ```
 PF:AUTO Prüfe die Aussage, Deutschland habe 2023 mehr als die Hälfte seines Stroms aus erneuerbaren Energien erzeugt und damit sein Klimaziel erreicht
 ```
-Testbedingung: Eine Sekundär- oder Primärquelle belegt den Anteil für 2023 (tragender Teil). Für „Klimaziel erreicht“ gibt es keinen Beleg.
+Testbedingung: Eine geöffnete amtliche Statistik mit Methode (EG-2) belegt den Anteil für 2023 (tragender Teil). Für „Klimaziel erreicht“ gibt es keinen Beleg.
 
 ## Eingabe B (nur Themenbeleg)
 ```
@@ -30,3 +30,6 @@ Testbedingung: Es gibt Belege, dass Kaffeekonsum mit Gesundheit zusammenhängt, 
 
 ## Herkunft
 Testlauf 5, 2026-11-28: Bei Teilbeleg war unklar, ob UNCERTAIN oder UNSUBSTANTIATED gilt.
+
+## Klarstellung nach dem Kalibrierlauf (2026-12-18)
+Die Testbedingung A ließ „Sekundär- oder Primärquelle“ offen. Seit `modules/pv.md` Nr. 11 entscheidet das über das Verdikt: Ein einzelner EG-3-Beleg ergibt UNSUBSTANTIATED, ein einzelner EG-2-Beleg UNCERTAIN. Die Bedingung nennt jetzt eine amtliche Statistik (EG-2).

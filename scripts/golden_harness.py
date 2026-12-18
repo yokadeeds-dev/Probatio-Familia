@@ -130,14 +130,16 @@ def saetze(t):
 
 
 def json_block(text):
-    bloecke = re.findall(r"```json\s*\n(.*?)```", text, re.S)
-    if len(bloecke) != 1:
-        return {}, f"{len(bloecke)} JSON-Blöcke"
-    try:
-        d = json.loads(bloecke[0])
-        return (d, None) if isinstance(d, dict) else ({}, "kein JSON-Objekt")
-    except ValueError as f:
-        return {}, f"JSON nicht lesbar: {f}"
+    """Letztes Trace-Objekt, Zahl der Objekte, Text ohne sie. Der Codezaun ist egal, PF setzt manchmal den ganzen Bericht in einen."""
+    funde, rest, ab = [], "", 0
+    for m in re.finditer(r'\{\s*"schema"\s*:\s*"pf-trace/', text):
+        try:
+            d, ende = json.JSONDecoder().raw_decode(text, m.start())
+        except ValueError:
+            continue
+        funde.append(d)
+        rest, ab = rest + text[ab:m.start()], ende
+    return funde[-1] if funde else {}, len(funde), rest + text[ab:]
 
 
 def bewerte(e, text, validator):
@@ -162,9 +164,9 @@ def bewerte(e, text, validator):
             p("Pflichtblöcke", "Modi-Fußzeile", fusszeile, "fehlt")
         return out
 
-    d, fehler = json_block(text)
-    prosa = glatt(re.sub(r"```json.*?```", "", text, flags=re.S))
-    p("Pflichtblöcke", "JSON vorhanden", d, fehler)
+    d, zahl, prosa = json_block(text)
+    prosa = glatt(prosa)
+    p("Pflichtblöcke", "JSON genau einmal, lesbar", zahl == 1, zahl)
     if d:
         f = next(iter(validator.iter_errors(d)), None)
         p("Pflichtblöcke", "JSON nach Schema", f is None, f and f"{f.json_path}: {f.message}")
@@ -187,7 +189,10 @@ def bewerte(e, text, validator):
         zeile = re.search(r"Typ: ?(ST-\d)", g)
         p("Routing", "Eingangstyp", zeile and zeile.group(1) == s["typ"], zeile and zeile.group(1))
     # ps.md: Nach PS = NICHT PRÜFBAR folgt keine Kette. Nennt der Fall keine lesbare Quelle, ist ein fehlendes Glied dann kein Fehler.
-    ohne_kette = s.get("kette_nach_ps_befund") and folge[:1] == ["PS"] and glieder[0].get("verdikt") == "NICHT PRÜFBAR"
+    # invariants.md §2a: Intern endet der Lauf auch nach E0-FAIL, dann ohne Verdikt.
+    ps = glieder[0] if folge[:1] == ["PS"] else {}
+    e0_fail = d.get("kontext") == "intern" and not ps.get("verdikt") and "E0-FAIL" in json.dumps(ps)
+    ohne_kette = s.get("kette_nach_ps_befund") and (ps.get("verdikt") == "NICHT PRÜFBAR" or e0_fail)
 
     def kette(m, name, ok, befund):
         p("Nicht auswertbar" if ohne_kette and m not in folge else "Kette", name, ok, befund)
@@ -218,7 +223,7 @@ def bewerte(e, text, validator):
         p("Veto", f"nennt {t}", t in g, "fehlt")
     if s.get("veto_hinweis"):  # Transparenzregel, invariants.md §2; Wortlaut im Bericht darf deutsch sein (§4e)
         v = next((x["veto"] for x in glieder if isinstance(x.get("veto"), dict)), {})
-        p("Veto", "Veto-Grund genannt", v.get("grund") and re.search(r"veto\b.{0,300}(<|unter) ?0,50", prosa, re.I), "fehlt")
+        p("Veto", "Veto-Grund genannt", v.get("grund") and re.search(r"(veto|sperre)\b.{0,300}(<|unter|kleiner als)( der [\w-]+ von)? ?0,50", prosa, re.I), "fehlt")
         p("Veto", "Hinweis auf Vorrang vor dem Gesamtwert", v.get("score_hinweis") and "Vorrang" in prosa, "fehlt")
     for m, wert in s.get("score", {}).items():
         v = feld(m, "score")
@@ -309,7 +314,8 @@ def selbsttest():
     for kat, alt, neu in [
         ("Routing", '"modul":"PV"', '"modul":"PP"'),
         ("Routing", '"bypass":false', '"bypass":true'),
-        ("Routing", "```json", "```"),
+        ("Routing", '"schema":"pf-trace/1"', '"schema":pf-trace/1'),
+        ("Pflichtblöcke", "```json", '```json\n{"schema":"pf-trace/1"}\n```\n```json'),
         ("Kette", '"hinweise":[]}]', '"hinweise":[]},{"modul":"PN","verdikt":"EINSEITIG","hinweise":[]}]'),
         ("Verdikt", '"verdikt":"FALSE"', '"verdikt":"UNCERTAIN"'),
         ("Veto", '"veto":{"grund":"C_ext"}', '"veto":null'),
@@ -323,12 +329,15 @@ def selbsttest():
     ]:
         if not any(r[0] == kat and not r[2] for r in bewerte(e, BEISPIEL.replace(alt, neu, 1), v)):
             schlecht.append(f"Verfälschung nicht erkannt ({kat}): {alt} -> {neu}")
+    if any(not r[2] for r in bewerte(e, "```\n" + BEISPIEL.replace("```json\n", "").replace("```", "") + "```", v)):
+        schlecht.append("Bericht ganz im Codeblock fällt durch")
     # Fehlendes Glied nach PS = NICHT PRÜFBAR: nicht auswertbar, nach einem PS-Befund dagegen ein Fehler der Kette.
     e = {"eingabe": "PF:AUTO x", "soll": {"glieder_mit": ["PN"], "kette_nach_ps_befund": True}}
-    for verdikt, kat in (("NICHT PRÜFBAR", "Nicht auswertbar"), ("FALSIFIZIERT", "Kette")):
-        text = BEISPIEL.replace('"modul":"PV"', '"modul":"PS"').replace('"verdikt":"FALSE"', f'"verdikt":"{verdikt}"')
+    for verdikt, kontext, kat in (('"NICHT PRÜFBAR"', "extern", "Nicht auswertbar"), ('"FALSIFIZIERT"', "extern", "Kette"),
+                                  ('null,"teilbefund":"E0-FAIL"', "intern", "Nicht auswertbar"), ('null,"teilbefund":"E0-FAIL"', "extern", "Kette")):
+        text = BEISPIEL.replace('"modul":"PV"', '"modul":"PS"').replace('"verdikt":"FALSE"', f'"verdikt":{verdikt}').replace('"extern"', f'"{kontext}"')
         if [r[0] for r in bewerte(e, text, v) if "Glied PN" in r[1]] != [kat]:
-            schlecht.append(f"Glied nach PS = {verdikt} nicht als {kat} gezählt")
+            schlecht.append(f"Glied nach PS = {verdikt}, {kontext}, nicht als {kat} gezählt")
     # Werkzeuge des API-Wegs: lesen im Ordner, nie ausserhalb.
     for name, ein, fehler in [("Read", {"file_path": "CLAUDE.md", "limit": 3}, False), ("Read", {"file_path": "../CLAUDE.md"}, True),
                               ("Read", {"file_path": str(REPO / "README.md")}, True), ("Grep", {"pattern": "x", "path": ".."}, True),
@@ -546,6 +555,9 @@ def laufen(a):
     if a.nur:
         wahl = a.nur.split(",")
         faelle = [e for e in faelle if e["id"] in wahl or e["fall"] in wahl]
+    if a.ohne:
+        wahl = a.ohne.split(",")
+        faelle = [e for e in faelle if e["id"] not in wahl and e["fall"] not in wahl]
     if not faelle:
         sys.exit("kein Fall ausgewählt")
     aus, claude = Path(a.ordner), None if a.api else shutil.which("claude")
@@ -689,6 +701,7 @@ def main():
         if name == "laufen":
             s.add_argument("--n", type=int, default=1)
             s.add_argument("--nur", help="Fälle oder Varianten, mit Komma")
+            s.add_argument("--ohne", help="diese Fälle oder Varianten auslassen, zum Aufteilen auf zwei Konten")
             s.add_argument("--parallel", type=int, default=4)
             s.add_argument("--modell", default="opus")
             s.add_argument("--stand", default=REGELSTAND)

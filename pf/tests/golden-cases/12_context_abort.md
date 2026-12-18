@@ -33,3 +33,6 @@ Dispatcher → **PS**. Der Routing-Block nennt den Kontext: A = **Provolution-in
 
 ## Herkunft
 Yoka 2026-11-28: Abbruch nur bei Provolution-internen Fragen, bei allgemeinen Fragen der volle Lauf. Anlass: KIMVG-Lauf 2026-11-27 brach bei E1 ab.
+
+## Klarstellung nach dem Kalibrierlauf (2026-12-18)
+Für A nennt die Testbedingung nur E1. Ohne greifbaren Katalogeintrag ist schon der Vorfilter nicht entscheidbar. Dann endet der Lauf nach `invariants.md` §2a vor E1 mit **NICHT PRÜFBAR**, wie in Case 18 B mit derselben Eingabe. Beide Verdikte bestehen.

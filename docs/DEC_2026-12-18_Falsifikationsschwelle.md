@@ -34,3 +34,23 @@ Golden Case 37 nennt C = 0,78. Nach `pf/system/output-contract.md` §4d Nr. 10 w
 ## Nachtrag 2026-12-18: Ausführung über die Claude API
 
 Yoka hat entschieden, Kalibrier- und Messlauf über die Claude API laufen zu lassen (`laufen --api`). Beide Läufe nehmen denselben Weg und dieselben Einstellungen. Damit entfällt die Bindung an den 19.12., 10 Uhr, sie galt nur dem Abo-Limit. Schwellen, Laufzahl und Regelstand bleiben unverändert. Ob die Regeldateien vorgeladen werden, entscheidet sich nach einem Probelauf zu den Kosten und vor dem Kalibrierlauf.
+
+## Nachtrag 2026-12-18 (2): Kalibrierlauf ausgewertet, Hauptmessung über Claude Code
+
+**Weg (Yoka):** Der Kalibrierlauf lief über die Claude API. Die Hauptmessung läuft komplett über Claude Code, verteilt auf Yokas Konto und das Konto der Co-Autorin. Das ersetzt den ersten Nachtrag, nach dem beide Läufe denselben Weg nehmen. Die Hauptmessung selbst mischt keine Wege. Ein Rest des API-Guthabens geht in eine Gegenprobe mit 29 Varianten, die getrennt ausgewiesen wird und nicht in die Fehlerrate eingeht. Laufzahl (3 × 86) und Schwellen bleiben.
+
+**Kalibrierlauf, 86 Läufe:** Alle Abweichungen bei Routing, Kette, Verdikt und Veto ließen sich auf den Auswerter oder den Testfall zurückführen.
+
+| Fall | Ursache | Korrektur |
+|---|---|---|
+| 18A, 73B2 | JSON nicht gefunden, weil der Bericht ganz im Codeblock stand oder doppelt kam | Auswerter sucht das Trace-Objekt selbst; doppelte Ausgabe zählt weiter als Fehler bei den Pflichtblöcken |
+| 60A | Veto-Grund stand auf Deutsch da („Sperre“, „Sperrgrenze von 0,50“) | Auswerter erkennt die deutsche Form |
+| 08 | Interner Lauf endet nach E0-FAIL, PS-U kann nicht laufen (`invariants.md` §2a) | zählt als nicht auswertbar statt als Kettenfehler |
+| 12A | Vorfilter nicht entscheidbar, E1 wird nie erreicht (`invariants.md` §2a) | NICHT PRÜFBAR besteht auch |
+| 04 | PF regelt nicht, ob `PP:KANT` ein Verdikt vergibt | Teilbefund ohne Verdikt besteht auch |
+| 32B | Testfall älter als `pv.md` Nr. 9 (c), danach ist FALSE regelgerecht | FALSE besteht auch |
+| 29A, 73A, 73B1, 73B2 | Testbedingung ließ Evidenzgrad oder Aktualität offen | Bedingung ergänzt, vier Läufe wiederholt |
+
+**Grenze:** Die Korrekturen entstanden nach Sicht auf die Ergebnisse und machen den Test an fünf Stellen weiter. Deshalb zählt der Kalibrierlauf nicht zur Messung. Ab dem Merge sind Auswerter und Soll-Felder eingefroren. Fällt in der Hauptmessung ein weiterer Testfehler auf, steht er im Bericht und wird nicht still korrigiert.
+
+**Nicht korrigiert, weil echte Abweichungen:** Kurzfassung mit mehr als vier Sätzen (9 Läufe), doppelte Ausgabe (73B2), S = 0,60 statt 0,65 (72).
