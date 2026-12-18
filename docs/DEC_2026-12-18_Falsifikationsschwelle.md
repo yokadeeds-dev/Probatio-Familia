@@ -1,6 +1,6 @@
-# DEC-Entwurf 2026-12-18: Ab welcher Fehlerrate reicht die dünne Härtung nicht?
+# DEC 2026-12-18: Ab welcher Fehlerrate reicht die dünne Härtung nicht?
 
-**Status:** ENTWURF, Entscheidung offen (Yoka). Die Schwellen müssen feststehen, bevor der Messlauf startet.
+**Status:** entschieden (Yoka, 2026-12-18, Option A): Schwellen wie unten, Kalibrier- und Messlauf ab 2026-12-19, 10 Uhr. Die Schwellen stehen damit vor dem Messlauf fest und werden danach nicht angepasst.
 **Anlass:** Grundsatzfrage vom 2026-12-18. **B** ist eine dünne Schicht aus Code (Harness, Wrapper, Renderer). **C** ist ein vollständiger Orchestrator. Regelstand: `edbb57e`.
 
 ## Ablauf
@@ -9,7 +9,7 @@
 2. **Harness einfrieren.** Danach ändert sich kein Soll-Feld mehr.
 3. **Messlauf:** jede Variante dreimal, 258 neue Läufe. Nur diese Zahlen entscheiden.
 
-## Vorschlag für die Schwellen
+## Schwellen
 
 Nicht jede Fehlerart spricht für C. Ein fehlender Block lässt sich mit wenig Code erzwingen, eine falsche Kette nicht. Ein falsches Urteil behebt weder B noch C, weil das Modell es fällt.
 
