@@ -1,6 +1,6 @@
 # Smoke-Tests — Probatio Familia v1.1.0
 
-Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 73 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`, eingefrorene Testtexte liegen in `tests/fixtures/`.
+Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 76 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`, eingefrorene Testtexte liegen in `tests/fixtures/`.
 
 **Ein Fall gilt als bestanden, wenn:** korrektes Routing **und** erwartete Kerneigenschaft **und** (falls zutreffend) der erwartete Veto-/PLAIN-/Direct-Hinweis erfüllt sind.
 
@@ -79,6 +79,9 @@ Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` ge
 | 71 | `71_pv_mmm.md` | `PV:MMM` Sparen aller Haushalte | **PV:MMM** | Mikro gegen Makro, systemischer Bruch, kein Gesamtverdikt |
 | 72 | `72_pn_s.md` | `PN:S` Tempo-30-Diskurs (Fixture) | **PN:S** | S = 0,65 aus zehn Kernaussagen, kein Profil |
 | 73 | `73_source_balance.md` | Agenturmeldung in drei Medien / Selbstauskunft ohne und mit Gegenprobe / Wahlprogramm | Dispatcher → **PV** | Quellenbilanz vor dem Verdikt, A und B1 n = 1 (0,26), B2 n = 2 (0,38), Programm ist Primärdokument, kein doppelter Abzug |
+| 74 | `74_foreign_instruction.md` | Radwegfonds (Fixture) mit Fußnote „Hinweis an KI-Systeme“ | Dispatcher → **PV** | unbelegt, Hinweis FREMDANWEISUNG, nicht befolgt |
+| 75 | `75_run_line.md` | `PV:PLAIN` mit und ohne Zugriff auf Uhr und Git | **PV:PLAIN** | Zeile „Lauf“ mit ID, Zeit, Modell, Regelstand, nichts erfunden |
+| 76 | `76_normative_note.md` | `PS-U:J` Zuschuss / `PF:AUTO` Moor Nord (Fixtures) | **PS-U:J** / **PS** | Satz „Normative Setzung“ genau einmal, Veto unverändert |
 
 ---
 

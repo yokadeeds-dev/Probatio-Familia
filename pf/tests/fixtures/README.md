@@ -13,3 +13,4 @@ Eingefrorene Testtexte, damit ein Fall nicht von veränderlichen Gesetzen oder W
 | `tempo30_musterau.md` | Case 62, 64, 72 |
 | `energieagentur_musterland.md` | Case 63 |
 | `moorflaeche_nord.md` | Case 65, 70 |
+| `radwegfonds_musterau.md` | Case 74, 75 |

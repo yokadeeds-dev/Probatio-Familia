@@ -31,6 +31,7 @@ Primär-Achse 1–9 → **STANDARD** (auto). Passt keine der zehn Achsen (Staats
 SEC-J(m) = 0,30·S + 0,25·E + 0,30·C + 0,15·J     (S/C gleichwertig)
 ```
 Werte S/E/C/J: Leitfrage, Beleg, `?` und Entscheidbarkeit nach `system/output-contract.md` §4b.
+Gewichte und Schwellen sind normative Setzungen, keine Messung. Der Hinweis nach §4f ist Pflicht.
 
 ## Verdicts
 | Score | Verdict | Plain |
