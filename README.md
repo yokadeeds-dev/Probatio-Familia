@@ -43,3 +43,7 @@ Nicht Teil der Familie: Probatio Technica (PTc), eigenes Repo `yokadeeds-dev/Pro
 ```
 
 PF-Runtime direkt nutzen: Claude Code im Ordner `pf/` starten, dann `PF:AUTO`, `PV:FULL "…"`, `PF:STATUS` usw. (siehe `pf/README.md`).
+
+## Lizenz
+
+CC0 1.0 Universal + Open Humanity License, siehe [LICENSE.md](LICENSE.md). Das gilt für Texte und Skripte. Zitate und Auszüge Dritter sind ausgenommen.
