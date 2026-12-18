@@ -1,4 +1,6 @@
-# Gem-Prompts + Wissensbasis (One-Stop für Gemini-Setup)
+# Gem-Prompts + Wissensbasis (archiviert)
+
+> **ARCHIVIERT seit 2026-12-18** (`docs/DEC_2026-12-18_Gemini-Gems_archiviert.md`). Die Gems werden nicht mehr genutzt, nicht mehr gepflegt und nicht mehr in Gemini hochgeladen. Maßgeblich sind `pf/`, `mimama/agent/` und `pf-real/agent/`. Der Ordner bleibt an seinem Ort, weil Agenten und Runtime auf ihn verweisen. `knowledge_base/` dient PF:REAL weiter als Nachschlagequelle. Alles Folgende beschreibt den Stand vor der Archivierung.
 
 Dieses Verzeichnis enthält **alles was du für einen Gem in Gemini brauchst**:
 - **Prompts** (`PX_X.md`-Dateien im Root) → Anleitung per Copy-Paste in den Gem-Editor

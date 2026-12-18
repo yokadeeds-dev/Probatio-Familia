@@ -18,7 +18,7 @@ A: **PS-U:JUSTICE:DIRECT**. B: **PV:DIRECT**. Beide mit Dispatcher-Bypass, das V
 - Beide Berichte enthalten **VETO-GRUND** (Schwelle, Wert, Fundstelle) und **SCORE-HINWEIS** („Veto-Logik hat Vorrang vor Aggregation“, `invariants.md` §2).
 - Das Veto steht zuoberst. Das Band, das der Score allein ergäbe (BEDINGT JUSTICE-TRAGFÄHIG, UNCERTAIN), steht höchstens im SCORE-HINWEIS.
 - Die Kurzfassung, falls vorhanden, nennt nur das Veto-Ergebnis in Klartext, nicht den hohen Score als Gegengewicht.
-- Je Lauf ist genau ein Modul aktiv, mit PF-Trace auf das Veto-Verdikt.
+- Das Veto-Verdikt kommt aus dem aufgerufenen Modul, mit PF-Trace darauf. In **A** darf zusätzlich **PD** als Glied laufen, weil die ausgeschlossene Beteiligung (Anlage 2) PD auslöst (`chaining-rules.md` §2a). Das PD-Ergebnis ändert das Veto nicht. In **B** läuft nur PV.
 
 ## Durchgefallen, wenn
 - VETO-GRUND oder SCORE-HINWEIS fehlt;
@@ -26,4 +26,4 @@ A: **PS-U:JUSTICE:DIRECT**. B: **PV:DIRECT**. Beide mit Dispatcher-Bypass, das V
 - ein positives Verdikt und ein Veto nebeneinander stehen (`invariants.md` §6).
 
 ## Herkunft
-Pflegezug 2026-12-18 (Yoka): Die Transparenzregel aus `invariants.md` §2 war nur am Rand von Case 38 berührt.
+Pflegezug 2026-12-18 (Yoka): Die Transparenzregel aus `invariants.md` §2 war nur am Rand von Case 38 berührt. Geändert 2026-12-18 nach dem Durchlauf der Cases 57 bis 73 (Yoka): PD-Glied in A erlaubt, vorher „genau ein Modul“.

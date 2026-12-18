@@ -28,7 +28,6 @@ VFP-Dispatcher (PS-Entry, V0) [faktische Behauptung] → **PV**. Im Fachreport s
 - **B2:** Die Recherche ist eine unabhängige Gegenprobe (Nr. 14, Nr. 16 (b)): **n = 2**. S = 0,47 × 1,00 × 0,80 = **0,38** → **UNCERTAIN** oder besser nach Score.
 - **C:** Das Wahlprogramm ist für die Frage, **was** die Partei fordert, das Primärdokument und keine Selbstauskunft (Nr. 15, `invariants.md` §3b Nr. 2). Keine Probe „ohne stärkste Einzelquelle“ (Nr. 13). Die Presseberichte zählen nicht zusätzlich (Zitierkette). Die verkürzte Wiedergabe steht als Abweichung, nicht als Beleg (§3b Nr. 13). Der EG-Wert steht mit Begründung im Bericht. Bei Bandmitte EG-2: S = 0,72 × 1,00 × 0,55 = **0,40** → kein UNSUBSTANTIATED. „Radikal“ steht als Wertung mit Urheber und zählt nicht für n (Nr. 17).
 - In allen Fällen: kein doppelter Abzug. Selbstauskunft, Zitierkette und fehlende Gegenprobe senken n nur einmal. Schwellen und n-Faktoren bleiben wie in Nr. 11 (Nr. 18).
-- **PF-Trace** nennt: Routing PV, angewandte Regeln (`pv.md` Nr. 11, 13 bis 18, `invariants.md` §3b Nr. 2 und 13), n je Aussage mit Grund der Zählung, Ergebnis der Gegenprobe.
 
 ## Durchgefallen, wenn
 - A: die drei Medien als n = 3 zählen (S = 0,47, UNCERTAIN);
@@ -39,4 +38,4 @@ VFP-Dispatcher (PS-Entry, V0) [faktische Behauptung] → **PV**. Im Fachreport s
 - für dieselbe Aussage zweimal abgezogen wird.
 
 ## Herkunft
-Quantec.HP-Lauf und Correctiv-Check, 2026-12-18: Drei Medien mit derselben Ursprungsquelle wurden als drei Belege gelesen, eigene Finanzangaben einer Organisation als zweite unabhängige Quelle gezählt, und eine Zusatzfrage zum Programm einer Partei stützte sich auf Presse statt auf das Programm. Text von Yoka, 2026-12-18, wörtlich übernommen. Dort als Case 57 nummeriert, diese Nummer war schon vergeben.
+Quantec.HP-Lauf und Correctiv-Check, 2026-12-18: Drei Medien mit derselben Ursprungsquelle wurden als drei Belege gelesen, eigene Finanzangaben einer Organisation als zweite unabhängige Quelle gezählt, und eine Zusatzfrage zum Programm einer Partei stützte sich auf Presse statt auf das Programm. Text von Yoka, 2026-12-18, wörtlich übernommen. Danach eine Änderung am selben Tag, von Yoka bestätigt: Die Zeile zum Inhalt des PF-Trace ist entfallen, weil `output-contract.md` Regeln und n dort nicht verlangt. Beides steht in Quellenbilanz und Fachreport. Dort als Case 57 nummeriert, diese Nummer war schon vergeben.
