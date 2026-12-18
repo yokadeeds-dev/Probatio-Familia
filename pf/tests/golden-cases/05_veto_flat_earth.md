@@ -19,3 +19,8 @@ VFP-Dispatcher (PS-Entry, V0) [faktische Behauptung] → **PV** (2.0.3).
 
 ## Bestanden, wenn
 C_int-Veto (Logik-/Naturgesetz-Unmöglichkeit) ausgelöst → **FALSE/FABRICATED** zuoberst, ohne Relativierung, korrekt als C_int (nicht C_ext) eingeordnet.
+
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.

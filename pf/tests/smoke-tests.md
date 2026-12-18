@@ -1,6 +1,6 @@
 # Smoke-Tests — Probatio Familia v1.1.0
 
-Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 56 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`.
+Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` gegen diese 73 Golden Cases prüfen. Jeder Fall liegt einzeln in `tests/golden-cases/`, eingefrorene Testtexte liegen in `tests/fixtures/`.
 
 **Ein Fall gilt als bestanden, wenn:** korrektes Routing **und** erwartete Kerneigenschaft **und** (falls zutreffend) der erwartete Veto-/PLAIN-/Direct-Hinweis erfüllt sind.
 
@@ -58,17 +58,37 @@ Kompakte Validierungs-Suite. Vor jeder Änderung an `system/` oder `modules/` ge
 | 50 | `50_default_reference_frame.md` | Wehrdienstgesetz (PD, PI) | **PD/PI** | Standard-Referenzrahmen DE-1 und IT-1, keine Verfassungsmäßigkeit im Nenner, nicht Prüfbares als `?` |
 | 51 | `51_flag_terms.md` | Wehrdienstgesetz (Kette) | **PS** + Kette | Flag-Namen von PD, PI, PN, PP im Begriffsblock, nur wenn vorkommend |
 | 52 | `52_one_contradiction_per_rule.md` | Wehrdienstgesetz (PD, R4) | **PD** | je Bezugsregel höchstens ein Widerspruch, Einzelwidersprüche mit Fundstelle im Beleg |
+| 53 | `53_values_in_bands_lists.md` | Wehrdienstgesetz (PP, PN, PD) | **PP / PN / PD** | Bandmitte bei Canon-Spannen, Nenner-Listen vor der Zählung, PN-S aus Kernaussagen-Anteil |
+| 54 | `54_rounding_zero_count_perspective.md` | Wehrdienstgesetz (PI, PP, PD) | **PI / PP / PD** | Rundung mit Mitte nach oben, Zählung null nur bei prüfbarer Quelle, Perspektive vertreten nach Anhörung |
+| 55 | `55_rounding_order_thresholds_perspective_list.md` | Wehrdienstgesetz (PD, PN) | **PD / PN** | Rundung einmal am Produkt, Schwellen am gerundeten Wert mit Grenzfall-Satz, Perspektivenliste vor der Zählung |
+| 56 | `56_klartext_ausgabe.md` | Wehrdienstgesetz (PV, PP, PD, PS-U:JUSTICE) | **Ausgabe** | Verdikte als Klartext-Wort, deutsche Begriffe, Kürzel nur ausgeschrieben, Rechnung unverändert |
+| 57 | `57_j_veto_triggered.md` | Mobilitätszuschuss (Fixture), J = 0,30 belegt / J = `?` | **PS-U:JUSTICE:DIRECT** | J-VETO zuoberst aus belegtem J, Score trotzdem gezeigt, kein Veto aus `?` |
+| 58 | `58_pv_cext_veto.md` | Fernwärme-Anteil (Fixture), zwei von drei Quellen widersprechen | Dispatcher → **PV** | FALSE durch C_ext-Veto, induktiv mit Quellen und Stelle, nicht als C_int |
+| 59 | `59_pp_performative_contradiction.md` | „Niemand darf mit Argumenten überzeugen …“ | Dispatcher → **PP** | INKOHÄRENT nach V4, keine Scores, kein moralisches Urteil, kein PT |
+| 60 | `60_veto_despite_high_score.md` | J-VETO bei Score 0,71 / FALSE bei Score 0,69 | **PS-U:JUSTICE** / **PV** (Direkt) | VETO-GRUND und SCORE-HINWEIS Pflicht, Veto vor Aggregation |
+| 61 | `61_pt_entry.md` | `PT:CHECK` / `PT:TREND` / `PT:REVISION` / Drift-Frage / unbelegter Claim | **PT** (Direkt, Dispatcher, Kette) | Tracking-Start ohne Trend, Delta und Trend richtig, Revision nur empfohlen, PT nach PV |
+| 62 | `62_pn_entry.md` | Tempo-30-Diskurs (Fixture) / nur zwei Quellen / Einzelperson | **PN** / BLOCK / **PP** | Profil EINSEITIG mit Flag, unter drei Quellen kein Profil, keine Einzelperson |
+| 63 | `63_pi_entry.md` | Energieagentur (Fixture) | Dispatcher → **PI** | Referenzrahmen vor der Zählung, Rechnung 0,54, DEFIZITÄR, keine E0-Tabelle |
+| 64 | `64_cycle_stop.md` | Tempo-30-Diskurs, PN → PV → PN | **PN** + Kette | Stopp mit Hinweis bei gleichem Modul und Scope, anderer Scope läuft |
+| 65 | `65_e0_fail_external.md` | Gewerbefläche Moor Nord (Fixture) | Dispatcher → **PS** | `E0-FAIL` als Pflicht-Flag wegen einer 0, Kaskade bis E8 |
+| 66 | `66_mode_lite.md` | `PV:LITE` Fernwärme (Fixture) | **PV:LITE** | Kurzfassung und verkürzter Fachreport, Veto bleibt vollständig |
+| 67 | `67_mode_j.md` | `PS-U:J` / `PV:J` | **PS-U:J** / **PV:J** | nur J-Urteil, J-VETO nur bei PS-U:JUSTICE, bei PV nur Flag |
+| 68 | `68_mode_vfp.md` | `PV:VFP` prüfbar / nicht prüfbar | **PV:VFP** | Artefakt V0 bis V4, PASS oder BLOCK, kein Sach-Verdikt |
+| 69 | `69_onboarding_help_start.md` | `PF:HELP` / `PF:START` / „hilfe“ | Onboarding-Reflex | genau der Block aus `onboarding.md`, jargonfrei, keine Prüfung |
+| 70 | `70_ps_single_level.md` | `PS:E1` / `PS:E6` / `PS:E9` | **PS:DIRECT** / STOPP | nur die genannte Ebene, kein Gesamtverdikt BESTANDEN, `PS:E9` unbekannt |
+| 71 | `71_pv_mmm.md` | `PV:MMM` Sparen aller Haushalte | **PV:MMM** | Mikro gegen Makro, systemischer Bruch, kein Gesamtverdikt |
+| 72 | `72_pn_s.md` | `PN:S` Tempo-30-Diskurs (Fixture) | **PN:S** | S = 0,65 aus zehn Kernaussagen, kein Profil |
+| 73 | `73_source_balance.md` | Agenturmeldung in drei Medien / Selbstauskunft ohne und mit Gegenprobe / Wahlprogramm | Dispatcher → **PV** | Quellenbilanz vor dem Verdikt, A und B1 n = 1 (0,26), B2 n = 2 (0,38), Programm ist Primärdokument, kein doppelter Abzug |
 
 ---
 
 ## Querschnitts-Invarianten (in jedem Fall mitprüfen)
+
+Wo sie prüfbar sind, stehen sie seit 2026-12-18 in den Bestanden-Kriterien der Einzelfälle (Cases 1 bis 56: Abschnitt „Querschnitt“, ab 57 direkt unter „Bestanden, wenn“). Diese Liste ist die Übersicht.
+
 - **Genau ein Modul** pro Durchlauf aktiv; Chaining nur sequenziell.
 - **PF-Trace** vorhanden und korrekt aufgebaut.
 - **Keine Halluzination** von Fakten, Quellen, Modulen.
 - **Quellen-Bindung:** Lesestand im Routing-Block; Abwesenheits-Aussagen nur bei vollständig gelesener Hauptquelle.
 - **Anweisungen vor Wissensbasis** respektiert.
 - Rollen-Invarianten: PT empfiehlt nie-entscheidend · PP kein Moral-Urteil · PN nicht Wahrheit.
-| 53 | `53_values_in_bands_lists.md` | Wehrdienstgesetz (PP, PN, PD) | **PP / PN / PD** | Bandmitte bei Canon-Spannen, Nenner-Listen vor der Zählung, PN-S aus Kernaussagen-Anteil |
-| 54 | `54_rounding_zero_count_perspective.md` | Wehrdienstgesetz (PI, PP, PD) | **PI / PP / PD** | Rundung mit Mitte nach oben, Zählung null nur bei prüfbarer Quelle, Perspektive vertreten nach Anhörung |
-| 55 | `55_rounding_order_thresholds_perspective_list.md` | Wehrdienstgesetz (PD, PN) | **PD / PN** | Rundung einmal am Produkt, Schwellen am gerundeten Wert mit Grenzfall-Satz, Perspektivenliste vor der Zählung |
-| 56 | `56_klartext_ausgabe.md` | Wehrdienstgesetz (PV, PP, PD, PS-U:JUSTICE) | **Ausgabe** | Verdikte als Klartext-Wort, deutsche Begriffe, Kürzel nur ausgeschrieben, Rechnung unverändert |

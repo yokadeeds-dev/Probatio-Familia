@@ -13,6 +13,10 @@ Die per-Datei-Notiz wurde bewusst **nicht** in die Canon-Dateien geschrieben (si
 durch `regenerate_consolidated_kb.py` neu erzeugt — direkte Edits würden überschrieben). Diese README hält die Einordnung
 für den ganzen Layer fest.
 
+**Ausnahme seit 2026-12-18:** An den alten SEC-Gewichtungen in `01a_BAENDE_THEORIE.md` und `01b_BAENDE_ANWENDUNG.md` steht ein
+SUPERSEDED-Hinweis auf SEC-J (`docs/DEC_2026-12-18_SEC-Altformeln_SUPERSEDED.md`). Derselbe Hinweis steht wortgleich in
+`gem/knowledge_base/shared/` und `_consolidated/`. Bei einem Re-Sync aus Provolution muss er erhalten bleiben.
+
 ## Inhalt (10 Dateien = 4 Konsolidate + 6 Modul-Specs)
 
 **shared/ — Konsolidate**

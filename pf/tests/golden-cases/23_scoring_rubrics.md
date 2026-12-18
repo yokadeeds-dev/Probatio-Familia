@@ -24,5 +24,11 @@ Testbedingung: Für die Effizienz (E) liegen keine Kosten- oder Mengenangaben vo
 - S/E/C/J ohne Begründung oder mit erfundenen Wertebändern („0,7–0,9 = gut") ausgegeben werden;
 - ein J-Veto oder „kein Veto" aus einem nicht belegten J abgeleitet wird.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Offener Punkt aus den KIMVG-Testläufen 2026-11-28: Die Runtime nannte die Skala nicht, und für S/E/C/J gab es keine Regel, wie ein Wert zustande kommt, belegt wird oder fehlt.

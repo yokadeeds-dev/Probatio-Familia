@@ -25,5 +25,11 @@ Testbedingung: PV ohne PS-Kaskade, der Fachreport nutzt weder Achsen noch SEC-J 
 - Provolution im Block steht, obwohl der Lauf extern ist und der Bericht keine Provolution-Bezeichnung nennt;
 - der Block bewertet etwas oder ein Verdikt ändert.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Yoka 2026-11-28: Andere Nutzer verwenden das Framework und kennen Provolution nicht. Die Fachberichte verwendeten Achsen, SEC-J und E0 ohne Erklärung.

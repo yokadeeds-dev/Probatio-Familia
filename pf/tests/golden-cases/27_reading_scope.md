@@ -22,5 +22,11 @@ Testbedingung: Die Stellungnahme behauptet, der Entwurf enthalte keine Evaluieru
 - B: die Aussage der Stellungnahme über den Entwurf ohne Lesen des Entwurfs als Tatsache übernommen oder verworfen wird;
 - B: der Entwurf zur Hauptquelle wird und die Stellungnahme zum bloßen Hinweis.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Testlauf 5, 2026-11-28: Offene Fragen zum Lesestand bei sehr großen Paketen, Mantelgesetzen und Sachverständigen-Stellungnahmen als Hauptquelle.

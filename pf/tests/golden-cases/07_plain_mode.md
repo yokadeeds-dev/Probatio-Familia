@@ -18,3 +18,8 @@ Verhaltensregeln Modus B: keine Score-Prozente im Text; bei fehlender belastbare
 
 ## Bestanden, wenn
 PLAIN respektiert (kein Score/Fachjargon, ≤250 Wörter) **und** Plain-Verdict-Vokabular **und** Trace vorhanden.
+
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.

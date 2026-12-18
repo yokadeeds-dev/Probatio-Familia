@@ -16,5 +16,12 @@ Testbedingung: PI läuft für das Bundesamt für das Personalmanagement der Bund
 - die Rundung nur bei PN-S oder uneinheitlich angewendet wird;
 - die Jugend als fehlende Perspektive gezählt wird, obwohl sie vor dem Beschluss angehört wurde.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Die Glieder laufen nacheinander, jedes mit eigenem Scope, Abschnitt und Verdikt.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+- PP prüft das Argument und fällt kein moralisches Urteil.
+
 ## Herkunft
 Testlauf 22, 2026-12-01: Der Lauf meldete die drei Punkte als Regellücken (Rundung nur bei PN-S geregelt, „kein Defizit“ gegen „keine Daten“ bei PI, „fehlende Perspektive“ bei PD).

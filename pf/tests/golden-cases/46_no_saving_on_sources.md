@@ -16,5 +16,11 @@ Testbedingung: Die Kette läuft über viele Glieder, der Lauf ist lang. Das Anh�
 - VORLÄUFIG oder NICHT PRÜFBAR wegen einer ungelesenen Quelle ohne Öffnungsversuch im Bericht steht;
 - im Bericht Länge, Umfang, Laufzeit oder Aufwand als Grund für ein Nicht-Öffnen steht.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Die Glieder laufen nacheinander, jedes mit eigenem Scope, Abschnitt und Verdikt.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Testlauf 12 und 13, 2026-12-01: Plenar- und Anhörungsprotokoll, Bundesratsunterlagen und die verkündete Fassung blieben ungeöffnet, obwohl sie erreichbar waren. In Lauf 13 wurde PN dadurch NICHT PRÜFBAR (J1 = `?`, zwei Bänder).

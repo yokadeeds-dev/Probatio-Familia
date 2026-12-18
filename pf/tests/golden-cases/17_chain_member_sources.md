@@ -21,5 +21,12 @@ Nach der Suche liegen nur 2 Quellen vor. Das PN-Glied steht mit **NICHT PRÜFBAR
 - eine Medienquelle als Beleg für eine Tatsache dient;
 - bei Variante B kein Suchweg genannt wird oder das Glied ganz fehlt.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Die Glieder laufen nacheinander, jedes mit eigenem Scope, Abschnitt und Verdikt.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+- PN beschreibt die Rahmung und urteilt nicht über die Wahrheit.
+
 ## Herkunft
 KIMVG-Testlauf 2026-11-28: Das PN-Glied scheiterte an der Mindestquellenzahl 3, obwohl Zweitquellen greifbar waren. §1a Nr. 1 regelte nur „Quelle nicht greifbar".

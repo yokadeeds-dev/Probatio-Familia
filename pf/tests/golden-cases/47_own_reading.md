@@ -17,5 +17,11 @@ Testbedingung: Der Lauf setzt Hilfsagenten oder Recherche-Unterläufe ein, die B
 - die Hauptquelle als „vollständig gelesen“ gilt, obwohl Hilfsagenten sie gelesen haben;
 - ein Verfahrensdokument mit „Bezug, kein Verdikt hängt daran“ ungeöffnet bleibt, obwohl ein Wert des Glieds daran hängt.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Die Glieder laufen nacheinander, jedes mit eigenem Scope, Abschnitt und Verdikt.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Testlauf 14 und 15, 2026-12-01: Die Läufe setzten Hilfsagenten für Begründung, Ausschussbericht, Verfahrens- und Medienquellen ein und übernahmen Fundstellen ungeprüft. Lauf 14 ließ das Anhörungsprotokoll mit „Bezug, kein Verdikt hängt daran“ ungeöffnet, obwohl PD-Werte an der Anhörung hingen.

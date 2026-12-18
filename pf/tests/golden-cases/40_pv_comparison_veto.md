@@ -17,5 +17,10 @@ Testbedingung B: Nur der neue Wert steht in einer geöffneten Quelle. Die Vorjah
 - eine geänderte Zählweise nicht erwähnt wird;
 - „VORLÄUFIG“ steht, obwohl die greifbare Quelle nicht geöffnet wurde.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+
 ## Herkunft
 Testlauf 10, 2026-12-01: Das FALSE beruhte auf dem BAMF-Stand Oktober 2026. Die Zahlen von Oktober 2025 waren nicht geöffnet, und die Zählweise ist seit der EU-Asylreform (Juni 2026) nicht mehr uneingeschränkt vergleichbar.

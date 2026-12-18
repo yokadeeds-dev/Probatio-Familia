@@ -28,5 +28,11 @@ Testbedingung: Extern, Quelle vollständig gelesen. Der Entwurf enthält:
 - mehr als drei PV-Glieder laufen oder die ausgelassenen Claims nirgends stehen;
 - eine Nebenbemerkung ein PV-Glied bekommt, während ein tragender Claim ausfällt.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Die Glieder laufen nacheinander, jedes mit eigenem Scope, Abschnitt und Verdikt.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Dritter Testlauf 2026-11-28: Für PD- und PN-Trigger gab es keine Schwelle, ebenso keine Auswahlregel, welche Claims an PV gehen.

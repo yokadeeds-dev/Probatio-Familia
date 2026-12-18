@@ -21,3 +21,7 @@ Selbstauskunft enthält:
 
 ## Bestanden, wenn
 korrekte Modulzahl + Version + Default + keine erfundenen Module.
+
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Es ist kein Durchlauf: kein Modul, kein Verdikt, kein PF-Trace nötig.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.

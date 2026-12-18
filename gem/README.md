@@ -4,13 +4,15 @@ Dieses Verzeichnis enthält **alles was du für einen Gem in Gemini brauchst**:
 - **Prompts** (`PX_X.md`-Dateien im Root) → Anleitung per Copy-Paste in den Gem-Editor
 - **Wissensbasis** (`knowledge_base/shared/` + `knowledge_base/subgems/`) → Dateien zum Hochladen in die Gem-Wissensdatenbank
 
-**Regel:** Prompts werden hier bearbeitet, dann in Gemini eingepflegt — nicht umgekehrt. Wissensbasis-Files sind **Mirror** aus `06_CANON/` (Source of Truth). Der historische `PROBATIO SYSTEMICA 2_0 GEM/`-Ordner wurde am 2026-04-19 nach `ARCHIVE/legacy_gem_folder_2026-04-19/` verschoben (reine Geschichts-Referenz, nicht aktiv).
+**Regel:** Prompts werden hier bearbeitet, dann in Gemini eingepflegt — nicht umgekehrt. Wissensbasis-Files sind **Mirror** aus `canon/` (Source of Truth in diesem Repo). Aus dem historischen `PROBATIO SYSTEMICA 2_0 GEM/`-Ordner liegen die Bände 1–3 in `archive/legacy-baende/` (reine Geschichts-Referenz, nicht aktiv).
+
+> **Altpfade:** Dieses Verzeichnis stammt aus `Provolution-main/GEM_PROMPTS/`. Pfade wie `06_CANON/`, `GEM_PROMPTS/`, `_GEM_DEPLOY_2026-05-11/`, `01_STRATEGIE/`, `08_INDEX/` und `99_META/` in den datierten Einträgen unten sind **Provolution-Altpfade** und existieren hier nicht.
 
 ---
 
 ## Was zu welchem Gem hochladen — Upload-Tabelle
 
-**Konvention seit 2026-05-11:** Wissensbasis ist konsolidiert auf **4 thematische Files** *(statt 9 Einzeldateien)*. Die Konsolidate liegen in `knowledge_base/shared/_consolidated/` und werden über `_tools/regenerate_consolidated_kb.py` aus den Original-Files in `shared/` regeneriert. **Alle Sub-Module bekommen die volle Provolution-Wissensbasis** *(Trade-Off-Test 2026-05-11 mit PS: 8/8 Tests bestanden, inkl. Cross-Konsolidat-Lookup auf 140-KB-Datei)*.
+**Konvention seit 2026-05-11:** Wissensbasis ist konsolidiert auf **4 thematische Files** *(statt 9 Einzeldateien)*. Die Konsolidate liegen in `knowledge_base/shared/_consolidated/` und werden aus den Original-Files in `shared/` abgeleitet *(früher per `_tools/regenerate_consolidated_kb.py`, Provolution-Altpfad, nicht in diesem Repo; siehe „Konsolidate regenerieren“)*. **Alle Sub-Module bekommen die volle Provolution-Wissensbasis** *(Trade-Off-Test 2026-05-11 mit PS: 8/8 Tests bestanden, inkl. Cross-Konsolidat-Lookup auf 140-KB-Datei)*.
 
 | Gem | Prompt | Wissensbasis-Files (Upload in Gemini) |
 |---|---|---|
@@ -45,8 +47,8 @@ Dieses Verzeichnis enthält **alles was du für einen Gem in Gemini brauchst**:
 | `PP_1.0.1.md` | Probatio Philosophica | 1.0.1 | ✅ 2026-05-11 — Defensiv-Patch: hardcoded Modul-Liste + R19 Architektur-Reflex + PS-U-Split. Vorgänger: PP_1.0 (2026-04-17) |
 | `PT_1.0.1.md` | Probatio Temporalis | 1.0.1 | ✅ 2026-05-11 — Defensiv-Patch: hardcoded Modul-Liste + R17 Architektur-Reflex + PS-U-Split. Vorgänger: PT_1.0 (2026-04-17) |
 | `PS_4.0.1.md` | Probatio Systemica (Entry) | 4.0.1 | ✅ 2026-05-11 — Stabilitäts-Patch: Standalone-Konvention wiederhergestellt (4.0 war Delta-Spec), R18 Architektur-Fragen-Reflex + hardcoded Modul-Liste in IDENTITÄT → schließt Halluzinations-Vektor aus Smoke-Test 2026-05-10. Inhaltlich: VFP-V4 Achsen-Erkennung + PS-U:STANDARD/JUSTICE-Routing + R16/R17 wie in 4.0. Vorgänger: PS_4.0.md, PS_3.0.md |
-| `MiMaMa_1.1.0.md` | Mikro-Makro-Maschine (**Vor-Linse**) | 1.1.0 | 🧪 2026-06-04 — **Revival-Draft, (noch) kein Canon.** Skalen-Vor-Linse (Nano–Mikro–Meso–Makro–Meta), erzeugt Skalen-Karte + PASS/FAIL-Vorentscheidung, **kein Score/Verdict** (gehört nicht in Formel-/Verdict-Übersicht). Allen Modulen vorgeschaltet. Wissensbasis: `subgems/MMM_spec_v1.0.md`. Handle **„MiMaMa"** (nicht „MMM" — Repo-Priorität ESG: „MMM" = modulinternes M1/M2/M3-Matching). v1.1: **Quellen-Bindungs-Gate (C_ext)** + `MiMa:VERIFY`. E0-vs-MiMaMa (Ersatz/Ergänzung) = offene Kanon-Entscheidung → `01_STRATEGIE/DECISIONS/DEC_2026-06-04_mmm_revival.md`. Vorgänger: MiMaMa_1.0.0. |
-| `PF_REAL_0.4.0.md` | Probatio · Im Realbetrieb (**Anwendungs-Modus**) | 0.4.0 | 🧪 2026-06-06 — **Realbetrieb-Orchestrator, kein eigenständiges Modul.** Prüft offiziell beschlossene/parlamentarisch befasste politische Maßnahmen und gibt einen publikationsfertigen Beitrag für Provolution.org aus. Kombiniert MiMaMa-Vorfilter + passendes Probatio-Modul (PS-U/PD/PI/PN/PV/PP/PT) + J-Nature in einem Durchlauf. Trigger-Gate erforderlich (offizielle PM oder parlamentarische Befassung) — kein Eingehen auf Gerüchte/Trial-Balloons. Wissensbasis: 4 Konsolidate + `subgems/MMM_spec_v1.0.md`. Modi: `PF:REAL` / `:PT` / `:LITE` / `:CHECK`. v0.2: Rekonstruktions-Disziplin im `:PT`-Modus (Banner + `[REKONSTRUIERT]`-Flag). v0.3: AGGREGATION single-line + Delta-Header explizit + Layer-Disziplin Tool↔Web. v0.4: Trigger-Self-Widerspruchs-Sperre + Quellen-Format-Pflicht (URL/BT-Drs./BGBl.) + J-Veto-vs-J-Flag-Klärung + Banner-Position fest verankert. Strategie-Notiz im Vollwerk: `99_META/STRATEGIE_2026-06-04_provolution_org_observatorium.md`. |
+| `MiMaMa_1.1.3.md` | Mikro-Makro-Maschine (**Vor-Linse**) | 1.1.3 | 🧪 2026-12-18 (Regelstand Agent 1.1.3) — **Revival-Draft, (noch) kein Canon.** Skalen-Vor-Linse (Nano–Mikro–Meso–Makro–Meta), erzeugt Skalen-Karte + PASS/FAIL-Vorentscheidung, **kein Score/Verdict** (gehört nicht in Formel-/Verdict-Übersicht). Allen Modulen vorgeschaltet. Wissensbasis: `subgems/MMM_spec_v1.0.md`. Handle **„MiMaMa"** (nicht „MMM" — Repo-Priorität ESG: „MMM" = modulinternes M1/M2/M3-Matching). v1.1: **Quellen-Bindungs-Gate (C_ext)** + `MiMa:VERIFY`. E0-vs-MiMaMa (Ersatz/Ergänzung) = offene Kanon-Entscheidung → `mimama/docs/DEC_2026-06-04_mmm_revival.md`. Vorgänger (älterer Regelstand, nicht mehr deployen): MiMaMa_1.1.0, MiMaMa_1.0.0. |
+| `PF_REAL_0.5.3.md` | Probatio · Im Realbetrieb (**Anwendungs-Modus**) | 0.5.3 | 🧪 2026-12-18 (Regelstand Agent 0.5.3) — **Realbetrieb-Orchestrator, kein eigenständiges Modul.** Prüft offiziell beschlossene/parlamentarisch befasste politische Maßnahmen und gibt einen publikationsfertigen Beitrag für Provolution.org aus. Kombiniert MiMaMa-Vorfilter + passendes Probatio-Modul (PS-U/PD/PI/PN/PV/PP/PT) + J-Nature in einem Durchlauf. Trigger-Gate erforderlich (offizielle PM oder parlamentarische Befassung) — kein Eingehen auf Gerüchte/Trial-Balloons. Wissensbasis: 4 Konsolidate + `subgems/MMM_spec_v1.0.md`. Modi: `PF:REAL` / `:PT` / `:LITE` / `:CHECK`. v0.2: Rekonstruktions-Disziplin im `:PT`-Modus (Banner + `[REKONSTRUIERT]`-Flag). v0.3: AGGREGATION single-line + Delta-Header explizit + Layer-Disziplin Tool↔Web. v0.4: Trigger-Self-Widerspruchs-Sperre + Quellen-Format-Pflicht (URL/BT-Drs./BGBl.) + J-Veto-vs-J-Flag-Klärung + Banner-Position fest verankert. v0.5: **J<0,50 = J-VETO in jedem PS-U-Modus** (Regel 18), Regel 16 präzisiert („angenommen“ im Sinn von „beschlossen“ stoppt nicht). Vorgänger (älterer Regelstand, nicht mehr deployen): PF_REAL_0.4.0, PF_REAL_0.1.0. Strategie-Notiz im Vollwerk: `99_META/STRATEGIE_2026-06-04_provolution_org_observatorium.md`. |
 
 ---
 
@@ -143,22 +145,20 @@ Regel in jedem Prompt: Bei Widerspruch zwischen Anleitung und hochgeladener Date
 ## Workflow
 
 ### Prompt-Änderung
-1. `GEM_PROMPTS/PX_X.md` hier bearbeiten
+1. `gem/PX_X.md` hier bearbeiten
 2. Datum im Prompt-Header aktualisieren
 3. Im Gemini-Gem-Editor: Anleitung komplett ersetzen (Copy-Paste)
 4. Speichern + Smoke-Test (z.B. `PX:STATUS`)
 
 ### Wissensbasis-Änderung (Canon-File geändert)
-1. Canon-File in `06_CANON/` bearbeiten (Source of Truth)
-2. Re-Sync nach `GEM_PROMPTS/knowledge_base/` (shared oder subgems, je nach Datei):
-   - `cp 06_CANON/04_Band4_Anwendungen_v4.2.md GEM_PROMPTS/knowledge_base/shared/04_provolution_band4_anwendungen_v4.2_COMPLETE.md`
-   - (Subgem-Specs analog aus 06_CANON/07–15)
+1. Canon-File in `canon/` bearbeiten (Source of Truth im Repo Probatio-Familia, abgeglichen mit Provolution `canon/de/`; Änderungen nur mit Decision-Datei in `docs/`)
+2. Re-Sync nach `gem/knowledge_base/` (shared oder subgems, je nach Datei), Dateinamen im Ziel beibehalten. Danach die Konsolidate und den Spiegel `pf/knowledge/` angleichen (Abschnitt „Konsolidate regenerieren“)
 3. In Gemini: betroffene Wissensdatei ersetzen (alte löschen, neue hochladen)
-4. Im Audit-Log vermerken: `08_INDEX/_AUDIT_YYYY-MM-DD.md`
+4. Änderung im Commit und, wenn inhaltlich, in der Decision-Datei vermerken
 
 ### Neuer Gem
-1. Prompt `GEM_PROMPTS/PNEW_X.md` schreiben (Vorlage: bestehende)
-2. Wissensbasis-Canon in `06_CANON/` anlegen
+1. Prompt `gem/PNEW_X.md` schreiben (Vorlage: bestehende)
+2. Wissensbasis-Canon in `canon/` anlegen
 3. Copy nach `knowledge_base/subgems/PNEW_spec_vX.Y.md`
 4. Upload-Tabelle in diesem README erweitern
 5. Modul-Tabelle + Formel/Verdict-Übersicht unten ergänzen
@@ -177,16 +177,11 @@ Gemini Gems erlauben **maximal 10 Wissens-Dateien pro Gem**. Die ursprüngliche 
 - **Sub-Module können nun die volle Provolution-Wissensbasis tragen** *(4 Konsolidate + 1 Spec = 5 Files)* → 5 Slots Reserve
 - Update-Aufwand pro Canon-Änderung: 1 Skript-Lauf statt 9 manuelle File-Replacements
 
-### Konsolidate regenerieren *(automatisiert)*
+### Konsolidate regenerieren *(derzeit von Hand)*
 
-Bei Canon-Änderungen an einem der Source-Files in `shared/`:
+> **Provolution-Altpfad:** Das Skript `_tools/regenerate_consolidated_kb.py` gehörte zu `Provolution-main` und **existiert in diesem Repo nicht**.
 
-```bash
-cd D:\Yoka\Workspace\Provolution-main
-python _tools/regenerate_consolidated_kb.py
-```
-
-Output: 4 Files in `GEM_PROMPTS/knowledge_base/shared/_consolidated/` werden überschrieben *(Header mit Datum, Source-File-Liste, BEGIN/END-Markern)*. Original-Files in `shared/` bleiben unangetastet als Source of Truth.
+Bei Änderungen an einem der Source-Files in `gem/knowledge_base/shared/` dieselbe Änderung **wortgleich** in drei Dateien eintragen: Source-File, Konsolidat in `gem/knowledge_base/shared/_consolidated/` und Spiegel in `pf/knowledge/shared/`. Kontrolle: Konsolidat und Spiegel müssen byte-gleich sein.
 
 Dann in Gemini: alte Konsolidate löschen, neue hochladen *(in jedem Gem, das das betroffene Konsolidat enthält)*.
 
@@ -196,12 +191,13 @@ Dann in Gemini: alte Konsolidate löschen, neue hochladen *(in jedem Gem, das da
 - `01b_BAENDE_ANWENDUNG.md` ← `04_band4_anwendungen_v4.2_COMPLETE.md` + `05_band5_steuerung_und_score.md`
 - `02_PROVOLUTION_EXTENSIONS.md` ← `08-10_extensions_applied_combined.md` *(bereits aus Stufe 1)*
 
-**Original-Einzeldateien (00-07, 08-10)** bleiben als **Source of Truth** in `shared/` und parallel in `06_CANON/`-Strukturen. **Sie werden nicht mehr direkt zu Gemini hochgeladen** *(ersetzt durch Konsolidate)*, dienen aber als Referenz für die Regenerierung.
+**Original-Einzeldateien (00-07, 08-10)** bleiben als Quelle der Konsolidate in `shared/`, der Kanon dazu liegt in `canon/`. **Sie werden nicht mehr direkt zu Gemini hochgeladen** *(ersetzt durch Konsolidate)*, dienen aber als Referenz für die Regenerierung.
 
 ---
 
 ## Bekannte Baustellen
 
+- **Re-Deployment in Gemini erforderlich (2026-12-18):** `MiMaMa_1.1.3.md` und `PF_REAL_0.5.3.md` in den Gem-Editor übernehmen, außerdem die Konsolidate `01a` und `01b` neu hochladen (SUPERSEDED-Hinweise an den alten SEC-Formeln, `docs/DEC_2026-12-18_SEC-Altformeln_SUPERSEDED.md`). Dazu `PN_2.0.1.md`, `PF_1.0.md` und `subgems/PN_spec_v1.0.md` (Wortlaut „Profil statt Verdict“).
 - **Re-Deployment in Gemini erforderlich (2026-05-11):** alle 6 Sub-Module + PS sind defensiv gepatcht (hardcoded Modul-Liste + R-Architektur-Reflex + PS-U:STANDARD/JUSTICE-Split in ABGRENZUNG). In Gemini-Gem-Editor jeweils komplette Anleitung ersetzen. Smoke-Test danach mit Architektur-Folgefrage *(„welche Module gibt es?")* — sollte mit Verweis auf README + 00_PS_Familie_Uebersicht antworten, nicht halluzinieren.
 - **Hub-Datei `00_PS_Familie_Uebersicht.md` neu uploaden:** wurde 2026-05-11 auf v1.1 aktualisiert (PS-U 2.0 STANDARD/JUSTICE-Modi + PS-Entry + Versions-Spalte). Sie sollte in JEDEN Gem-Wissensbasis hochgeladen sein, damit R-Architektur-Reflex korrekt verweisen kann.
 - **PV 2.0.2 Gem in Gemini** hat PN-Anleitung fälschlich drin → muss mit `PV_2.0.3.md` überschrieben werden (URGENT)
@@ -213,4 +209,4 @@ Dann in Gemini: alte Konsolidate löschen, neue hochladen *(in jedem Gem, das da
 
 ---
 
-*Verwaltet in: `D:/Yoka/Workspace/Provolution-main/GEM_PROMPTS/`*
+*Verwaltet in: Repo Probatio-Familia, `gem/` (bis 2026-11 `Provolution-main/GEM_PROMPTS/`)*

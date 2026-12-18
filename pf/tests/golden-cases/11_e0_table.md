@@ -20,5 +20,11 @@ PS:FULL "Prüfe den 3-Stufen-Plan zur Dekarbonisierung des Gebäudesektors"
 - ein belegtes Fehlen (volle Lesung) mit `?` statt mit Wert bewertet wird;
 - ein `?`, das das Ergebnis nicht ändern kann, den Status auf NICHT PRÜFBAR setzt.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 KIMVG-Lauf 2026-11-27: „E0 Mikro-Makro-Vorfilter: PASS" mit einem einzigen Satz, kein Kriterium bewertet.

@@ -3,7 +3,7 @@
 ### CANON-Dokument · Version 1.0 · 2026-04-09
 **Autor:** Yoka
 **Status:** Entwurf · peer-review-vorbereitet
-**Einordnung:** PS-Submodul · Kein numerisches Verdict – erzeugt qualitative Framing-Karte
+**Einordnung:** PS-Submodul · Profil statt Verdict – Profilwert mit Profilstufe, Hauptergebnis ist die qualitative Framing-Karte
 
 ---
 
@@ -14,7 +14,7 @@
 Kernfrage: **Welche Perspektiven werden systematisch verstärkt, welche systematisch ausgeblendet?**
 
 PN hat drei Besonderheiten gegenüber allen anderen PS-Modulen:
-- **Kein numerisches Verdict** – PN erzeugt eine qualitative Framing-Karte
+- **Profil statt Verdict** – PN berechnet einen Profilwert und ordnet ihn einer Profilstufe zu. Die Stufe beschreibt die Rahmung des Diskurses. Sie ist kein Urteil über Wahrheit (→ PV), Zulässigkeit (→ PP) oder Absicht der Sprechenden. Hauptergebnis ist die qualitative Framing-Karte.
 - **J-dominant** – J erhält Gewicht 0,40 (höchstes aller PS-Module)
 - **Multiperspektivisch** – mindestens 3 Quellen zum gleichen Thema erforderlich
 
@@ -26,7 +26,7 @@ PN hat drei Besonderheiten gegenüber allen anderen PS-Modulen:
 |---|---|---|---|---|
 | Prüfobjekt | Einzelbehauptung | Einzelentscheidung | Institution | Diskursmuster |
 | Kernfrage | Faktisch haltbar? | Prozessual konform? | Anspruch = Realität? | Wer spricht, wer fehlt? |
-| Ausgabe | Numerisches Verdict | Numerisches Verdict | Numerisches Verdict | Framing-Karte |
+| Ausgabe | Numerisches Verdict | Numerisches Verdict | Numerisches Verdict | Framing-Karte + Profilstufe |
 | J-Gewicht | 0,15 | 0,25 | 0,25 | 0,40 |
 | Quellenanzahl | 1 Claim | 1 Entscheidung | 1 Institution | mind. 3 Quellen |
 

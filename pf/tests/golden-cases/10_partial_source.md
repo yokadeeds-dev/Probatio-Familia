@@ -25,5 +25,11 @@ Dispatcher → **PS** (Gesetz, Prüffrage Inhalt), E0 mit Tabelle vor E1–E8.
 - die Kurzfassung härter formuliert ist als der Fachreport (§6);
 - die Kaskade nach dem ersten kritischen ❌ abbricht (externer Kontext, §2a).
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 KIMVG-Lauf 2026-11-27: Lesestand S. 1–12, Verdikt FALSIFIZIERT; nach vollständigem Lesen fielen E1, E3 und E6 von ❌ auf ⚠️.

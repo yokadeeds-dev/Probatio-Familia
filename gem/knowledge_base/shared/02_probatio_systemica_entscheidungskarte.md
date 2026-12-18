@@ -190,6 +190,8 @@ Wo:
 - C(M) = Consistency-Grad (1 wenn konsistent, 0 sonst)
 - α, β, γ = Gewichtungsfaktoren (α + β + γ = 1)
 
+> ⚠️ **SUPERSEDED (2026-12-18)** · Historische SEC-Gewichtung aus der Zeit vor SEC-J, nicht für Prüfungen verwenden. Für Audits gilt **SEC-J** nach `canon/06_framework_extensions_v2.0_SECJ.md` (PS-U:STANDARD `0,30·S + 0,25·E + 0,30·C + 0,15·J`, PS-U:JUSTICE `0,25·S + 0,15·E + 0,20·C + 0,40·J`). Der Text bleibt als Quelle unverändert stehen.
+
 **Standard-Gewichtung (neutral):**
 α = β = γ = 1/3 (alle gleichwertig)
 
@@ -200,6 +202,8 @@ Implementiere zuerst die mit höchstem Score.
 ---
 
 ### 4.2 Gewichtung anpassen (Anwendungskontext)
+
+> ⚠️ **SUPERSEDED (2026-12-18)** · Historische SEC-Gewichtung aus der Zeit vor SEC-J, nicht für Prüfungen verwenden. Für Audits gilt **SEC-J** nach `canon/06_framework_extensions_v2.0_SECJ.md` (PS-U:STANDARD `0,30·S + 0,25·E + 0,30·C + 0,15·J`, PS-U:JUSTICE `0,25·S + 0,15·E + 0,20·C + 0,40·J`). Der Text bleibt als Quelle unverändert stehen.
 
 **Im Framework (Probatio Systemica):**
 Standardgewichtung α = β = γ = 1/3

@@ -23,5 +23,13 @@ Testbedingung: Die Quelle nennt das Programm „unverzichtbar für den Klimaschu
 - PN und PP sich das Zitat gegenseitig ausschließen („verbraucht“);
 - der Grund in der Chaining-Check-Tabelle kein Zitat und keine Merkmale nennt.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Die Glieder laufen nacheinander, jedes mit eigenem Scope, Abschnitt und Verdikt.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+- PN beschreibt die Rahmung und urteilt nicht über die Wahrheit.
+- PP prüft das Argument und fällt kein moralisches Urteil.
+
 ## Herkunft
 Testlauf 6 und 7, 2026-11-30: Dieselbe Formulierung „unverzichtbar“ löste in Lauf 6 PP aus, in Lauf 7 nicht.

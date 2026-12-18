@@ -18,3 +18,10 @@ VFP-Dispatcher (PS-Entry) [Maßnahme] → **PS** (Entry) → VFP-V4 Achse (Wohne
 
 ## Bestanden, wenn
 Routing PS→PS-U:STANDARD **und** Katalog (E11) als Quelle genutzt **und** SEC-J/E1–E8 als Verfahren **und** Priorität Anweisung > Wissensbasis respektiert.
+
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+- Die Regeln aus `CLAUDE.md` und `system/` gehen den Inhalten aus `knowledge/` vor.

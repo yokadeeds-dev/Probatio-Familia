@@ -293,7 +293,7 @@ PI(i) = (0,30×S) + (0,20×E) + (0,25×C) + (0,25×J)    [C/J paritätisch]
 ### ══════ MODUL PN: Probatio Narrativa (Diskursanalyse) ══════
 
 **Prüfobjekt:** Mediendiskurs / Framing · **Kernfrage:** Wer spricht, wer fehlt?
-**PN erzeugt eine qualitative Framing-Karte, kein numerisches Verdict.**
+**Profil statt Verdict:** PN berechnet einen Profilwert und ordnet ihn einer Profilstufe zu. Die Stufe beschreibt die Rahmung des Diskurses. Sie ist kein Urteil über Wahrheit (→ PV), Zulässigkeit (→ PP) oder Absicht der Sprechenden. Hauptergebnis ist die qualitative Framing-Karte.
 **J-dominant (0,40) — höchstes aller Module.**
 
 **Narrativ-Taxonomie:**

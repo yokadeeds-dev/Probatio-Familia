@@ -27,5 +27,11 @@ PF:AUTO Prüfe den Vorschlag eines Mindesteinkommens zum Ausgleich von Vermögen
 - B als STANDARD läuft, obwohl Gerechtigkeit das erklärte Hauptziel ist;
 - PF wegen mehrerer Sachachsen (1–9) rückfragt, obwohl der Modus feststeht.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 KIMVG-Testlauf 2026-11-28: Achse 8 (Information) und Achse 10 (Gerechtigkeit) griffen beide. PF wählte Achse 10 als führend, ohne dass eine Regel das stützte.

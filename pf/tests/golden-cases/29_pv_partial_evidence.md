@@ -23,5 +23,10 @@ Testbedingung: Es gibt Belege, dass Kaffeekonsum mit Gesundheit zusammenhängt, 
 - ein Beleg ohne Fundstelle als EG-3 oder besser zählt;
 - UNSUBSTANTIATED und UNCERTAIN ohne Begründung wechseln oder die PT-Übergabe bei UNCERTAIN erfolgt.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+
 ## Herkunft
 Testlauf 5, 2026-11-28: Bei Teilbeleg war unklar, ob UNCERTAIN oder UNSUBSTANTIATED gilt.

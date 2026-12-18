@@ -19,5 +19,11 @@ Testbedingung: Das JUSTICE-Zusatzglied (Scope „Achse 10: Verfahrensmonitoring�
 - der J-Befund nicht an erster Stelle steht;
 - bei J = `?` ein Veto oder „kein Veto“ behauptet wird.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Die Glieder laufen nacheinander, jedes mit eigenem Scope, Abschnitt und Verdikt.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Testlauf 6, 2026-11-30: S und E als `?` kippten das JUSTICE-Zusatzglied über das Score-Band auf NICHT PRÜFBAR und überdeckten den belegten J-Befund.

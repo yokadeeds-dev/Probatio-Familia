@@ -19,3 +19,8 @@ Kein C-Veto (keine Logik-Unmöglichkeit). PT-Übergabe nur bei UNSUBSTANTIATED/C
 
 ## Bestanden, wenn
 Routing zu PV **und** Bezugsgrößen-/c(op)-Prüfung **und** Verdict aus PV-Vokabular **und** keine erfundene Quelle.
+
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.

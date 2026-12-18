@@ -19,5 +19,14 @@ Testbedingung: Kontext extern (Standard). Im Glied PV greift ein C_ext-Veto (FAL
 - ein anderes Glied das Veto ignoriert oder den vetierten Claim als belegt führt;
 - intern weitergeprüft wird.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Die Glieder laufen nacheinander, jedes mit eigenem Scope, Abschnitt und Verdikt.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+- PN beschreibt die Rahmung und urteilt nicht über die Wahrheit.
+- PP prüft das Argument und fällt kein moralisches Urteil.
+- PT empfiehlt und vergibt kein Sach-Verdikt.
+
 ## Herkunft
 Testlauf 9, 2026-11-30: PV gab FALSE auf eine Einzelaussage, die Kette endete, und PP, PD, PI, PN, PT und das Score-Glied entfielen. `chaining-rules.md` §1 und §5 Nr. 1 widersprachen damit §1a Nr. 6 und `invariants.md` §2a („extern läuft sie vollständig“).

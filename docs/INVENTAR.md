@@ -1,4 +1,19 @@
-# Inventar – Herkunft und Lücken (Stand 2026-11-11)
+# Inventar – Herkunft und Lücken (Stand 2026-12-18)
+
+## Aktueller Stand
+
+| Bestandteil | Version | Zuletzt geändert |
+|---|---|---|
+| MiMaMa (`mimama/agent/`) | 1.1.3 | 2026-12-04 |
+| PF:REAL (`pf-real/agent/`) | 0.5.3 | 2026-12-18 (0.5.2 vom 2026-12-04 plus Pfad- und Altregel-Korrektur) |
+| PF-Runtime (`pf/`) | 1.1.0 | 2026-12-18 (73 Golden Cases, Einsatzgrenze PN, Quellenregeln) |
+| Gems MiMaMa / PF:REAL (`gem/`) | 1.1.3 / 0.5.3 | 2026-12-18 |
+
+**Läufe im Dezember 2026**
+- **PF:REAL:** `pf-real/studies/2026-12-05_Autobahn-GmbH-Finanzierung_v1.md` (BT-Drs. 21/8868), mit Nachtrag zum geleakten PD-Gutachten und Nachtrag (2) zu Kosten vergleichbarer Gutachten (PR 61 bis 63).
+- **PF-Runtime:** Testläufe 10 bis 24 und Stabilitätsläufe 25a bis 25c (2026-12-01). Sie sind nicht als Dateien abgelegt, Befunde und Folgeregeln stehen in `docs/DEC_2026-11-28_PF_Quellen-Bindung_Befehls-Stopp_E0.md` (Punkte 40 bis 60) und in den Golden Cases 40 bis 55.
+
+Die folgenden Tabellen beschreiben die **Übernahme im November 2026** (Herkunft je Datei) und sind historisch; spätere Änderungen stehen in Git und in den CHANGELOGs.
 
 Abkürzungen der Quellen:
 - **GD** = Google-Drive-Sicherung `G:\Meine Ablage\Claude-Backup\VLAGSCHIVV\current\D-Rettung-Yoka\Workspace\` (Rettung des gelöschten `D:\Yoka\Workspace`)
@@ -18,12 +33,12 @@ Abkürzungen der Quellen:
 | `canon/PD_Probatio_Module_Handbuch.md` | WT `11_BLUEPRINT/07_PROBATIO_INTEGRATION/` | |
 | `pf/` (ohne `runs/`) | `Documents/Claude/Projects/Systemtools/probatio-familia/` (kein Git, 2026-06-02) | |
 | `pf/runs/vollwerk-2026-06-02/` | GD/Vollwerk `99_META/PF_INTEGRATION_*`, `PF_VERLAEUFE_RAW_*` | |
-| `mimama/agent/` | Repo `F:\Yoka\Workspace\MiMaMa` (420b210) | hash-identisch mit `~/.claude/agents/` und GD/main `.claude/agents/` |
+| `mimama/agent/` | Repo `F:\Yoka\Workspace\MiMaMa` (420b210) | bei Übernahme hash-identisch mit `~/.claude/agents/` und GD/main `.claude/agents/` |
 | `mimama/spec/MMM_spec_v1.0.md` | GD/main `GEM_PROMPTS/knowledge_base/subgems/` | |
 | `mimama/docs/DEC_2026-06-04_mmm_revival.md` | GD/main `01_STRATEGIE/DECISIONS/` | |
 | `mimama/reference/MMM_*` | GD/main `05_REFERENZ/` | |
-| `pf-real/agent/` | `~/.claude/agents/pf-real.md` | hash-identisch mit WT und GD/main |
-| `pf-real/studies/` | WT `STUDIES/PF_REAL/` (PNOG, Tankrabatt Q4, 2026-10-04) | in GD/main nicht vorhanden |
+| `pf-real/agent/` | `~/.claude/agents/pf-real.md` | bei Übernahme hash-identisch mit WT und GD/main |
+| `pf-real/studies/` | WT `STUDIES/PF_REAL/` (PNOG, Tankrabatt Q4, 2026-10-04) | in GD/main nicht vorhanden; die Autobahn-Studie (2026-12-05) entstand hier |
 | `j-nature/` | GD/Vollwerk `02_KONSOLIDIERUNG/J_NATURE.md`, `99_META/DEC_2026-06-04_J-Nature.md`, `J-Nature-diskussion.md` | |
 | `vollwerk-anker/` | GD/Vollwerk `02_KONSOLIDIERUNG/` | |
 | `gem/` | GD/main `GEM_PROMPTS/` | neuer als WT/Legacy (PS 4.0.1 statt 3.0 usw.) |

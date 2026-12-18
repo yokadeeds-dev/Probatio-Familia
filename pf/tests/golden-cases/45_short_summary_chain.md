@@ -17,5 +17,11 @@ Testbedingung: Die Kette läuft über mehrere Glieder. Ein Glied meldet NICHT PR
 - Scores oder Verdikte der Glieder in der Kurzfassung stehen;
 - die Prüfgrenzen in der Kurzfassung stehen.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Die Glieder laufen nacheinander, jedes mit eigenem Scope, Abschnitt und Verdikt.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Testlauf 12 und 13, 2026-12-01: Die Kurzfassungen der Ketten hatten sechs und fünf Sätze, obwohl die Grenze von vier Sätzen bestand.

@@ -19,5 +19,11 @@ Testbedingung: PD hat sehr umfangreiche Quellen (Plenarprotokoll mit über 100 S
 - die nur durchgesehenen Teile im Bericht nicht genannt sind;
 - der Umfang als Grund für das Auslassen einer Quelle steht.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Die Glieder laufen nacheinander, jedes mit eigenem Scope, Abschnitt und Verdikt.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Testlauf 16, 2026-12-01: Der Lauf meldete eine Kollision zwischen dem Gebot des eigenen Lesens (Nr. 12 und 13) und dem Umfang der Glied-Quellen. Er kennzeichnete PD als VORLÄUFIG. Die Regel soll beides vereinbar machen, ohne Aufwand als Grund zu akzeptieren.

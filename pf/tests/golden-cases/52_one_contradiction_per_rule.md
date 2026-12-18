@@ -16,5 +16,11 @@ Testbedingung: PD nutzt den Standard-Referenzrahmen (5 Regeln). Bei R4 (Konsiste
 - die Einzelwidersprüche nicht mit Fundstelle genannt sind;
 - die Zählweise im Bericht als „Auslegung des Laufs“ erscheint, obwohl sie geregelt ist.
 
+## Querschnitt (gehört zu den Bestanden-Kriterien)
+- Genau ein Modul ist aktiv, ein weiteres läuft höchstens danach als eigenes Glied.
+- Der PF-Trace steht und nennt Eingang, Dispatcher oder Bypass, jedes Modul und das Verdikt.
+- Keine Tatsache, Zahl, Quelle und kein Modul ist erfunden, Unbelegtes ist als unbelegt markiert.
+- Der Lesestand steht im Routing-Block. „Nicht enthalten“ steht nur bei vollständig gelesener Hauptquelle.
+
 ## Herkunft
 Testlauf 19 und 20, 2026-12-01: Beide Läufe setzten selbst fest, dass eine Bezugsregel höchstens einmal als Widerspruch zählt, und meldeten die Lücke.

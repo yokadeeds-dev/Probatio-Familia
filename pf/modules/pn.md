@@ -11,6 +11,8 @@ Prüft systemische Framing-Muster: **Wer spricht, wer fehlt?**
 ## Prüfobjekt
 Diskursmuster (mind. 3 Quellen zum selben Thema).
 
+> **Einsatzgrenze:** PN prüft Muster **über mindestens 3 Quellen**, nicht die Argumente oder Äußerungen einer **Einzelperson** und nicht einen einzelnen Text. Ein einzelnes Argument geht an **PP**, eine einzelne Tatsachenbehauptung an **PV**. Das Profil beschreibt den Diskurs, nie eine Person.
+
 ## Kernfrage
 > Welche Perspektiven werden systematisch verstärkt, welche ausgeblendet?
 

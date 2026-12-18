@@ -2,6 +2,12 @@
 
 Details je Version stehen im Kopf von `agent/pf-real.md`.
 
+## 0.5.3 – 2026-12-18
+- Regel 18: Kanon-Pfad `06_CANON/06_framework_extensions_v2.0_SECJ.md` auf `canon/06_framework_extensions_v2.0_SECJ.md` korrigiert. Die `06_CANON/`-Pfade unter „Nicht im Familia-Repo“ bleiben, sie bezeichnen den Provolution-Kanon.
+- Changelog-Block v0.4, J-Zeile: als „historisch, ersetzt durch v0.5, Regel 18“ markiert, damit sie nicht als geltende Veto-Regel gelesen wird.
+- Anker-Basis: Repo-Wurzel (relativ) statt fester Pfad, der absolute Pfad steht nur noch als Beispiel.
+- Kein Eingriff in Regeln, Schwellen oder Ausgabeformat. Der Stempel im Beitrag bleibt `PF:REAL v0.5`. Anlass: Pflegezug 2026-12-18.
+
 ## 0.5.2 – 2026-12-04
 - WISSENS-ANKER, Repo-Kontext und J-Nature-Anker auf das Repo Probatio-Familia umgestellt (`canon/`, `gem/`, `mimama/spec/`, `j-nature/`, `vollwerk-anker/`). Nicht dort: ANTIFRAGILITY, HEBEL_KATALOG, Strategie 2026-06-04; als offen markiert (Systemaudit 2026-12-01, R9).
 
