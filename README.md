@@ -1,6 +1,6 @@
 # Probatio Familia
 
-Alle Bestandteile der Probatio-Familie in einem Repo: Kanon-Spezifikationen, lauffähige Claude-Code-Runtime, Subagenten, Gemini-Gem-Prompts, Realbetrieb-Läufe und Archiv. Autor der Fachlogik: Yoka.
+Alle Bestandteile der Probatio-Familie in einem Repo: Kanon-Spezifikationen, lauffähige Claude-Code-Runtime, Subagenten, Realbetrieb-Läufe, archivierte Gemini-Gem-Prompts und Archiv. Autor der Fachlogik: Yoka.
 
 ## Familie
 
@@ -30,7 +30,7 @@ Nicht Teil der Familie: Probatio Technica (PTc), eigenes Repo `yokadeeds-dev/Pro
 | `pf-real/` | Subagent PF:REAL (`agent/pf-real.md`, CHANGELOG) und Realbetrieb-Läufe in `studies/` |
 | `j-nature/` | J-Nature (Natur-Veto): Konsolidat, Entscheidung, Diskussion |
 | `vollwerk-anker/` | Von PF:REAL referenzierte Vollwerk-Konsolidate: Score-Modell, Bewertungsmacht-Sicherung, Robustheits-Stresstest |
-| `gem/` | Gemini-Gem-Prompts (PS 4.0.1, PV 2.0.3, PD/PI/PP/PT 1.0.1, PN 2.0.1, MiMaMa, PF:REAL, PF 1.0, PS-Universal) mit `knowledge_base/` |
+| `gem/` | **Archiviert** (seit 2026-12-18, `docs/DEC_2026-12-18_Gemini-Gems_archiviert.md`): Gemini-Gem-Prompts (PS 4.0.1, PV 2.0.3, PD/PI/PP/PT 1.0.1, PN 2.0.1, MiMaMa, PF:REAL, PF 1.0, PS-Universal) mit `knowledge_base/`, das PF:REAL weiter als Nachschlagequelle dient |
 | `archive/` | Ältere Gem-Prompts, System-Prompts (NotebookLM-Export), Legacy-Bände 1–3, Gem-Audits 2026-04-21 |
 | `scripts/` | `check.ps1` (statische Prüfung der Subagenten), `deploy.ps1` (nach `~/.claude/agents/`) |
 | `docs/` | Inventar mit Herkunft und Lücken, Entscheidungen |

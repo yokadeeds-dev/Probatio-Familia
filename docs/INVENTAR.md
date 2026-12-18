@@ -7,7 +7,7 @@
 | MiMaMa (`mimama/agent/`) | 1.1.3 | 2026-12-04 |
 | PF:REAL (`pf-real/agent/`) | 0.5.3 | 2026-12-18 (0.5.2 vom 2026-12-04 plus Pfad- und Altregel-Korrektur) |
 | PF-Runtime (`pf/`) | 1.1.0 | 2026-12-18 (73 Golden Cases, Einsatzgrenze PN, Quellenregeln) |
-| Gems MiMaMa / PF:REAL (`gem/`) | 1.1.3 / 0.5.3 | 2026-12-18 |
+| Gems (`gem/`) | archiviert, letzter Stand MiMaMa 1.1.3 / PF:REAL 0.5.3 | 2026-12-18 (`docs/DEC_2026-12-18_Gemini-Gems_archiviert.md`) |
 
 **Läufe im Dezember 2026**
 - **PF:REAL:** `pf-real/studies/2026-12-05_Autobahn-GmbH-Finanzierung_v1.md` (BT-Drs. 21/8868), mit Nachtrag zum geleakten PD-Gutachten und Nachtrag (2) zu Kosten vergleichbarer Gutachten (PR 61 bis 63).

@@ -61,4 +61,4 @@ Gewichte, Schwellen und die Formel. Die Einsatzgrenze (Diskursmuster aus mindest
 - **Spec** (`canon/13_…` und beide Kopien, weiter byte-gleich): Kopfzeile, §0 und Abgrenzungstabelle §1 („Framing-Karte + Profilstufe“). Der Abschnitt „Kontext“ oben zitiert den Wortlaut davor.
 - **Gems:** `gem/PN_2.0.1.md` (Identität, Verhaltensregel 2) und `gem/PF_1.0.md`.
 - **Unverändert:** Formel, Gewichte, Schwellen, Stufennamen und das Klartext-Wort IRREFÜHREND.
-- **Offen:** Abgleich mit dem Provolution-Repo (`canon/de/`), dort steht noch der alte Wortlaut. Upload der geänderten Dateien in Gemini.
+- **Offen:** Abgleich mit dem Provolution-Repo (`canon/de/`), dort steht noch der alte Wortlaut. Der Upload in Gemini entfällt, die Gems sind archiviert (`docs/DEC_2026-12-18_Gemini-Gems_archiviert.md`).
