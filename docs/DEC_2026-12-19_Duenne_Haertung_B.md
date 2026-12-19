@@ -110,4 +110,19 @@ Der Nachtest nimmt absichtlich die schwierigen Fälle. Seine Fehlerrate ist desh
 - **Offene Punkte gelöst:** Der Aufruf versucht `python3`, dann `python`, und endet ohne beides still. Den Modus liest das Skript aus dem Bericht, nicht aus der Sitzungsdatei.
 - **Nachrechnen im Harness ist nicht gebaut.** Alle 39 nachprüfbaren Gesamtwerte waren richtig, es gibt dafür keinen Anlass.
 - **Testfälle 57A und 73B2 berichtigt.** Das ändert die Messung vom 2026-12-19 nicht.
-- **Offen:** Nachtest (Schritt 4), 27 Varianten mit Fehlern aus Teil 1 und 2, je 3 Läufe, zusammen 81. Befehl in `pf/tests/harness/README.md`.
+
+## Ergebnis des Nachtests 2026-12-20
+
+81 Läufe, 27 Varianten, Regelstand `eaff3df`, Zweig `nachtest-coautorin` (`53c353f`), alle technisch gültig.
+
+| Erfolgsmaß | Ergebnis |
+|---|---|
+| Kurzfassung: höchstens 5 % mit mehr als vier Sätzen | erfüllt, 0 von 72 Läufen mit Kurzfassung in `PF:AUTO` (Hauptmessung, gleiche Varianten: 35 von 72) |
+| Begrenzte Modi: kein Folgeglied | erfüllt, 0 von 9 (Hauptmessung, gleiche Varianten: 4 von 9) |
+| Keine Nebenwirkung in korrigierten Läufen | nicht ganz erfüllt: 1 korrigierter Lauf (14B r1), Verdikt gleich, aber der Hinweis auf die offene Gerechtigkeitssperre verschwand |
+
+Routing, Kette, Verdikt, Veto und Verbotenes ohne Fehler. Übrig bleiben 44A (S-Wert, auch in der Hauptmessung 3 von 3) und 26A r1 (Wortlaut „nach Eingabebeschreibung“).
+
+**Was der Nachtest nicht zeigt:** Das Skript griff bei der Kurzfassung nur einmal ein, und das zu Unrecht. Die übrigen 71 Kurzfassungen waren von sich aus kurz genug. Der Rückgang von 35 auf 0 ist also nicht dem Skript zuzuschreiben, die Ursache ist offen. Die Läufe entstanden auf einem anderen Rechner. Eine Gegenprobe mit sechs Läufen auf dem Rechner der Hauptmessung: ohne Skript 2 von 4 zu lang, mit Skript 0 von 2, beide ohne Eingriff. Dass die Korrektur funktioniert, belegen nur die zwei Probeläufe vom 2026-12-19 (35A, 62A).
+
+**Behoben:** In 14B r1 zählte das Skript die Nummern einer Liste als Sätze (8 statt 4) und verlangte deshalb eine neue Fassung. Beim Vergleich erkannte es das Wort „Gerechtigkeitssperre“ nicht. Beides ist korrigiert und im Selbsttest. An den 258 Läufen bleibt es bei 35 Funden.

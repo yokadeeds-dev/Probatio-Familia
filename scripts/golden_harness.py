@@ -315,6 +315,8 @@ def selbsttest():
         schlecht.append(f"Formprüfung der Kurzfassung: {erste} {zweite}")
     if bericht.pruefe(BEISPIEL.replace("PF:AUTO", "PV:J").replace("}]}", '},{"modul":"PN"}]}'))[1] != ["PN"]:
         schlecht.append("Folgeglied im begrenzten Modus nicht erkannt")
+    if saetze("1. Eins.\n2. Zwei.") != 2 or bericht.fehlende("Ob eine Gerechtigkeitssperre greift, ist offen.", "Offen.") != ["Veto"]:
+        schlecht.append("Listennummern oder Gerechtigkeitssperre falsch gelesen")
     for ein, erwartet in [("PS:E6 \"x\"", "PS:E6"), ("PN:S x", "PN:S"), ("PS-U:J x", "PS-U:J"), ("PV:VFP x", "PV:VFP"),
                           ("PS-U:JUSTICE x", None), ("PS:E9 x", None), ("PN:STATUS", None), ("PF:AUTO PN:S", None), ("PV:FULL x", None)]:
         if bericht.begrenzt(ein) != erwartet:

@@ -15,7 +15,7 @@ from pathlib import Path
 HOECHSTENS = 4
 BEGRENZT = re.compile(r"\b(?:(?:PS-U|PS|PV|PD|PI|PN|PP|PT):(?:J|VFP)|PV:MMM|PP:KANT|PN:S|PS:E[1-8])(?![\w:-])")
 # Muss nach einer Korrektur noch dastehen, wenn es vorher da war.
-PFLICHT = {"Veto": r"\bveto|\bsperr", "vorläufig": r"vorläufig", "nicht prüfbar": r"nicht (?:prüfbar|beurteilbar)"}
+PFLICHT = {"Veto": r"veto|sperre", "vorläufig": r"vorläufig", "nicht prüfbar": r"nicht (?:prüfbar|beurteilbar)"}
 
 
 # ---------------------------------------------------------------- Bericht lesen
@@ -36,6 +36,7 @@ def abschnitt(text, name):
 
 
 def saetze(t):
+    t = re.sub(r"(?m)^([ \t>]*)\d+[.)][ \t]+", r"\1", t)  # Listennummern sind keine Saetze
     t = re.sub(r"\b(z\. ?B|d\. ?h|u\. ?a|Nr|Abs|Art|S|Mio|Mrd|bzw|ca|vgl|usw|Dr|St|N)\.", r"\1", glatt(t))
     t = re.sub(r"(\d)\.(?=\s?\d|\s[A-ZÄÖÜ][a-zä]+ \d{4})", r"\1", t)
     return len(re.findall(r"[.!?][“\"”)]*(?=\s|$)", t.strip()))
