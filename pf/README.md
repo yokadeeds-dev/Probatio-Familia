@@ -69,6 +69,15 @@ probatio-familia/
 
 ---
 
+### Automatische Formprüfung
+
+Läuft PF mit Claude Code im Ordner `pf/`, ruft Claude Code das Skript `pruefung/bericht.py` auf (eingetragen in `.claude/settings.json`). **Damit führt dein Rechner Code aus diesem Repo aus**, lies ihn vorher. Das Skript liest nur Eingabe und Bericht, braucht kein Netz und ändert nie ein Verdikt, einen Wert oder ein Veto:
+
+- Hat die Kurzfassung in `PF:AUTO` mehr als vier Sätze, verlangt es einmal eine kürzere. Sie steht dann unter dem Bericht und ersetzt die alte.
+- In begrenzten Modi (`system/modes.md` §4) gibt es vor, keine Kette auszuführen, und weist auf überzählige Glieder hin.
+
+Ohne Python läuft PF ohne diese Prüfung. Im Chat, über die API und in den Agenten `mimama` und `pf-real` greift sie nicht.
+
 ## Module auf einen Blick
 
 | Kürzel | Canon-Ver. | Prüft |

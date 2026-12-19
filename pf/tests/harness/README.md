@@ -56,6 +56,16 @@ python scripts/golden_harness.py laufen --n 3 --ordner .harness/messung --ohne 1
 - Bricht der Lauf am Nutzungslimit ab, später denselben Befehl wiederholen. Fertige Läufe bleiben.
 - Am Ende alle Dateien `<Variante>_r<Nr>.md` und `.json` der Co-Autorin in den Ordner `.harness/messung` bei Yoka kopieren, dann `auswerten --ordner .harness/messung`. Der Bericht nennt alle Modelle. Steht dort mehr als eines, ist die Messung gemischt und der abweichende Teil wird wiederholt.
 
+## Nachtest mit Formprüfung
+
+`--haken` schaltet die Formprüfung aus `pf/.claude/settings.json` ein, ohne den Schalter bleibt sie aus. Verlangt sie eine neue Kurzfassung, setzt der Harness sie in den Bericht ein und hält die alte unter `korrektur` in der JSON-Datei fest. Erfolgsmaß: `docs/DEC_2026-12-19_Duenne_Haertung_B.md`.
+
+```powershell
+python scripts/golden_harness.py laufen --haken --stand eaff3df --n 3 --ordner .harness/nachtest-b --nur "08,12A,13,14B,18B,21C,25,26A,35A,35B,38,39,40A,44A,44B,59,61E,62A,63,65,67B,70B,72,73A,73B2,73C,74"
+```
+
+Die Liste braucht Anführungszeichen, sonst macht PowerShell aus `08` eine `8`. `eaff3df` ist der geprüfte Stand und bleibt fest, damit alle 81 Läufe dieselben Regeln sehen.
+
 ## Kategorien
 
 Ein Lauf zählt je Kategorie als fehlerhaft, sobald eine Prüfung darin scheitert. Fehlt das JSON, scheitern auch die Prüfungen, die es brauchen.
