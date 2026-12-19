@@ -1,6 +1,6 @@
-# DEC-Entwurf 2026-12-19: Plan für die dünne Härtung (B)
+# DEC 2026-12-19: Dünne Härtung (B)
 
-**Status:** ENTWURF, nicht in Kraft. Planung von Yoka beauftragt (2026-12-19). Gebaut ist nichts, `pf/` und der Harness sind unverändert.
+**Status:** gebaut, Bau von Yoka freigegeben (2026-12-19). Die Regel „begrenzte Modi ohne Kette“ gilt mit dem Merge. Ob B als wirksam gilt, entscheidet der Nachtest unten. Stand der Umsetzung am Ende.
 **Anlass:** Hauptmessung, `docs/DEC_2026-12-18_Falsifikationsschwelle.md`: B reicht, C ist nicht nötig.
 **Stand:** `main` = `bfac66a`, Regelstand `edbb57e`, 258 Läufe.
 
@@ -56,7 +56,7 @@ Claude Code kann Skripte an festen Stellen eines Laufs aufrufen (Hooks). Ein Ver
 
 ### Teil 2: Begrenzter Modus ohne Kette
 
-**Regel, braucht Yokas Entscheidung.** `modes.md` §3 sagt „nur eine Kaskaden-Ebene“, §4 sagt, die Kette sei im Direktmodus aktiv. Vorschlag für §4:
+**Regel** (mit dem Merge in Kraft). `modes.md` §3 sagt „nur eine Kaskaden-Ebene“, §4 sagt, die Kette sei im Direktmodus aktiv. Neu in §4:
 
 > **Begrenzte Modi führen keine Kette aus.** Das sind `[X]:J`, `[X]:VFP`, `PV:MMM`, `PP:KANT`, `PN:S` und `PS:E1` bis `PS:E8`. Ausgelöste Trigger stehen als Liste „nicht geprüft (begrenzter Modus)“ im Bericht. `FULL`, `LITE` und `PLAIN` sind nicht begrenzt, dort läuft die Kette wie bisher.
 
@@ -101,3 +101,13 @@ Der Nachtest nimmt absichtlich die schwierigen Fälle. Seine Fehlerrate ist desh
 
 - **Renderer, der den Bericht aus JSON baut:** Nur zwei Läufe hatten echte Lücken bei den übrigen Pflichtblöcken (12B, 26A). Dafür wäre er zu viel Umbau.
 - **Grenze auf sechs Sätze anheben:** Alle 35 Läufe wären bestanden, aber die Kurzfassung würde länger. Sie soll schnell lesbar sein.
+
+## Umsetzung 2026-12-19
+
+- Schritt 1 bis 3 sind in einem Pull Request gebaut statt in dreien, weil Prüfskript und Harness dieselben Lesefunktionen nutzen. Sie stehen jetzt nur noch in `pf/pruefung/bericht.py`.
+- **An den 258 Läufen:** alle 35 zu langen Kurzfassungen und alle 4 Folgeglieder im begrenzten Modus erkannt, kein Fehlalarm. Die Zahlen der Hauptmessung sind mit dem umgebauten Harness unverändert.
+- **Vier echte Läufe mit eingeschalteter Prüfung** (35A, 62A, 70B, 72): In 35A und 62A war die Kurzfassung zu lang und wurde auf höchstens vier Sätze gekürzt, Verdikt und VORLÄUFIG blieben stehen. 70B und 72 liefen ohne Folgeglied. Vier Läufe zeigen, dass der Weg funktioniert, nicht wie zuverlässig er ist.
+- **Offene Punkte gelöst:** Der Aufruf versucht `python3`, dann `python`, und endet ohne beides still. Den Modus liest das Skript aus dem Bericht, nicht aus der Sitzungsdatei.
+- **Nachrechnen im Harness ist nicht gebaut.** Alle 39 nachprüfbaren Gesamtwerte waren richtig, es gibt dafür keinen Anlass.
+- **Testfälle 57A und 73B2 berichtigt.** Das ändert die Messung vom 2026-12-19 nicht.
+- **Offen:** Nachtest (Schritt 4), 27 Varianten mit Fehlern aus Teil 1 und 2, je 3 Läufe, zusammen 81. Befehl in `pf/tests/harness/README.md`.
