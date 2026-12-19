@@ -81,8 +81,10 @@ Jedes `MODUL:MODUS` ist zulässig, solange `MODUL` aus der abgeschlossenen Liste
 | Modulwahl | automatisch durch Routing | explizit durch Nutzer |
 | Trace | `… → VFP-Dispatcher [Typ] → Modul → …` | `… → MODUL:DIRECT (Bypass) → …` |
 | Ausgabe-Modus | PLAIN + FULL | wie im Befehl angegeben |
-| Chaining | normal aktiv | aktiv, startet aber im gewählten Modul |
+| Chaining | normal aktiv | aktiv, startet aber im gewählten Modul; in begrenzten Modi keine Kette (siehe unten) |
 | Veto | aktiv | aktiv (unverändert) |
+
+**Begrenzte Modi führen keine Kette aus** *(Hauptmessung 2026-12-19, `DEC_2026-12-19_Duenne_Haertung_B.md`: PS:E6, PN:S und PV:J liefen je nach Lauf mit oder ohne Folgeglieder)*. Begrenzt sind `[X]:J`, `[X]:VFP`, `PV:MMM`, `PP:KANT`, `PN:S` und `PS:E1` bis `PS:E8`. Es läuft genau ein Glied. Ausgelöste Trigger stehen als Liste „nicht geprüft (begrenzter Modus)“ im Bericht. `FULL`, `LITE` und `PLAIN` sind nicht begrenzt, dort läuft die Kette wie bisher.
 
 **Faustregel:** Wer weiß, welches Modul passt, nutzt Direktmodus. Wer ein Audit „ergebnisoffen" routen lassen will, nutzt PF:AUTO.
 

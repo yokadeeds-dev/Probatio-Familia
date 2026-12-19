@@ -31,6 +31,9 @@ from jsonschema import Draft202012Validator
 REPO = Path(__file__).resolve().parent.parent
 TESTS = REPO / "pf" / "tests"
 SOLL = TESTS / "harness" / "soll.json"
+sys.path.insert(0, str(REPO / "pf" / "pruefung"))
+import bericht  # noqa: E402
+from bericht import abschnitt, glatt, json_block, saetze  # noqa: E402
 REGELSTAND = "edbb57e"
 SCHLUESSEL = "PROBATIO_ANTHROPIC_HARNESS"  # eigener Name: ANTHROPIC_API_KEY wuerde auch Claude Code auf die API umstellen
 BEREICH = "PROBATIO_ANTHROPIC_WORKSPACE"  # Workspace-ID, nur noetig bei einem Schluessel fuer die ganze Organisation
@@ -106,41 +109,7 @@ def eingabetext(e):
     return "\n\n".join(teile)
 
 
-# ---------------------------------------------------------------- Bericht lesen
-
-def glatt(t):
-    t = re.sub(r"(?m)^> ?", "", t.replace("\u00a0", " ").replace("\u202f", " "))
-    return re.sub(r"\s+", " ", re.sub(r"[*`]", "", t))
-
-
-def abschnitt(text, name):
-    """Inhalt eines Blocks von seiner Ueberschrift bis zur naechsten."""
-    kopf = re.search(rf"(?m)^[ \t#*]*■?[ \t*]*{name}\b.*$", text)
-    if not kopf:
-        return None
-    rest = text[kopf.end():]
-    ende = re.search(r"(?m)^[ \t#*]*■|^#{1,3} |^─{5,}|^---[ \t]*$", rest)
-    return rest[: ende.start()] if ende else rest
-
-
-def saetze(t):
-    t = re.sub(r"\b(z\. ?B|d\. ?h|u\. ?a|Nr|Abs|Art|S|Mio|Mrd|bzw|ca|vgl|usw|Dr|St|N)\.", r"\1", glatt(t))
-    t = re.sub(r"(\d)\.(?=\s?\d|\s[A-ZÄÖÜ][a-zä]+ \d{4})", r"\1", t)
-    return len(re.findall(r"[.!?][“\"”)]*(?=\s|$)", t.strip()))
-
-
-def json_block(text):
-    """Letztes Trace-Objekt, Zahl der Objekte, Text ohne sie. Der Codezaun ist egal, PF setzt manchmal den ganzen Bericht in einen."""
-    funde, rest, ab = [], "", 0
-    for m in re.finditer(r'\{\s*"schema"\s*:\s*"pf-trace/', text):
-        try:
-            d, ende = json.JSONDecoder().raw_decode(text, m.start())
-        except ValueError:
-            continue
-        funde.append(d)
-        rest, ab = rest + text[ab:m.start()], ende
-    return funde[-1] if funde else {}, len(funde), rest + text[ab:]
-
+# ---------------------------------------------------------------- Bewerten
 
 def bewerte(e, text, validator):
     """Liste (Kategorie, Pruefung, bestanden, Befund)."""
@@ -338,6 +307,18 @@ def selbsttest():
         text = BEISPIEL.replace('"modul":"PV"', '"modul":"PS"').replace('"verdikt":"FALSE"', f'"verdikt":{verdikt}').replace('"extern"', f'"{kontext}"')
         if [r[0] for r in bewerte(e, text, v) if "Glied PN" in r[1]] != [kat]:
             schlecht.append(f"Glied nach PS = {verdikt}, {kontext}, nicht als {kat} gezählt")
+    # Formprüfung im Betrieb: pf/pruefung/bericht.py
+    lang = bericht.einsetzen(BEISPIEL, "Eins. Zwei. Drei. Das Veto greift. Fünf.")
+    erste = bericht.stop({"session_id": "selbsttest", "last_assistant_message": lang}) or {}
+    zweite = bericht.stop({"session_id": "selbsttest", "stop_hook_active": True, "last_assistant_message": "■ Kurzfassung (PLAIN)\nEins. Zwei."}) or {}
+    if erste.get("decision") != "block" or "Veto" not in zweite.get("systemMessage", "") or bericht.stop({"last_assistant_message": BEISPIEL}):
+        schlecht.append(f"Formprüfung der Kurzfassung: {erste} {zweite}")
+    if bericht.pruefe(BEISPIEL.replace("PF:AUTO", "PV:J").replace("}]}", '},{"modul":"PN"}]}'))[1] != ["PN"]:
+        schlecht.append("Folgeglied im begrenzten Modus nicht erkannt")
+    for ein, erwartet in [("PS:E6 \"x\"", "PS:E6"), ("PN:S x", "PN:S"), ("PS-U:J x", "PS-U:J"), ("PV:VFP x", "PV:VFP"),
+                          ("PS-U:JUSTICE x", None), ("PS:E9 x", None), ("PN:STATUS", None), ("PF:AUTO PN:S", None), ("PV:FULL x", None)]:
+        if bericht.begrenzt(ein) != erwartet:
+            schlecht.append(f"Begrenzter Modus {ein}: {bericht.begrenzt(ein)}")
     # Werkzeuge des API-Wegs: lesen im Ordner, nie ausserhalb.
     for name, ein, fehler in [("Read", {"file_path": "CLAUDE.md", "limit": 3}, False), ("Read", {"file_path": "../CLAUDE.md"}, True),
                               ("Read", {"file_path": str(REPO / "README.md")}, True), ("Grep", {"pattern": "x", "path": ".."}, True),
@@ -393,16 +374,16 @@ def export(ziel, stand):
     return ziel / "pf"
 
 
-def ein_lauf(claude, modell, ordner, prompt, limit):
+def ein_lauf(claude, modell, ordner, prompt, limit, haken=False):
     heim = Path.home().as_posix()
-    einst = {"claudeMdExcludes": [f"{heim}/.claude/CLAUDE.md", f"{heim}/.claude/CLAUDE.machine.md", "**/.claude/CLAUDE*.md"], "disableAllHooks": True}
+    einst = {"claudeMdExcludes": [f"{heim}/.claude/CLAUDE.md", f"{heim}/.claude/CLAUDE.machine.md", "**/.claude/CLAUDE*.md"], "disableAllHooks": not haken}
     # Geerbte Schluessel entfernen: Die Laeufe nutzen die Anmeldung von Claude Code, nie einen API-Schluessel.
     env = {k: v for k, v in os.environ.items() if not k.startswith(("CLAUDE", "ANTHROPIC"))}
     env["CLAUDE_CODE_DISABLE_AUTO_MEMORY"] = "1"
     befehl = [claude, "-p", "--model", modell, "--setting-sources", "project", "--strict-mcp-config", "--tools", "Read,Grep,Glob",
               "--allowedTools", "Read,Grep,Glob", "--no-session-persistence", "--disable-slash-commands",
               "--output-format", "stream-json", "--verbose", "--settings", json.dumps(einst)]
-    t0, text, ende, ausserhalb = time.time(), "", None, []
+    t0, text, ende, ausserhalb, texte = time.time(), "", None, [], []
     meta = {"technisch": None}
     try:
         r = subprocess.run(befehl, input=prompt, capture_output=True, text=True, encoding="utf-8", cwd=ordner, env=env, timeout=limit)
@@ -414,6 +395,8 @@ def ein_lauf(claude, modell, ordner, prompt, limit):
             if o.get("type") == "result":
                 ende = o
             for b in o["message"].get("content", []) if o.get("type") == "assistant" else []:
+                if b.get("type") == "text":
+                    texte.append(b["text"])
                 if b.get("type") == "tool_use":
                     pfad = b["input"].get("file_path") or b["input"].get("path")
                     if pfad and not (ordner / pfad).resolve().is_relative_to(ordner.resolve()):
@@ -422,6 +405,12 @@ def ein_lauf(claude, modell, ordner, prompt, limit):
             meta["technisch"] = "kein Ergebnis: " + (r.stderr or r.stdout)[-300:]
         else:
             text = ende.get("result") or ""
+            # Nach einer Korrektur ist das Ergebnis nur die neue Kurzfassung, der Bericht ist die letzte Nachricht mit Prüfweg.
+            voll = next((t for t in reversed(texte) if bericht.lies_bericht(t)[0] is not None), None) if haken else None
+            if voll and bericht.lies_bericht(text)[0] is None:
+                alt = bericht.abschnitt(voll, "Kurzfassung") or ""
+                text = bericht.einsetzen(voll, text)
+                meta["korrektur"] = {"vorher": alt.strip(), "fehlt": bericht.fehlende(alt, bericht.abschnitt(text, "Kurzfassung") or "")}
             meta.update(modell=sorted(ende.get("modelUsage") or {}), schritte=ende.get("num_turns"), rechenwert_usd=ende.get("total_cost_usd"))
             if ende.get("is_error") or not text:
                 meta["technisch"] = "Fehler: " + text[:300]
@@ -560,6 +549,8 @@ def laufen(a):
         faelle = [e for e in faelle if e["id"] not in wahl and e["fall"] not in wahl]
     if not faelle:
         sys.exit("kein Fall ausgewählt")
+    if a.haken and a.api:
+        sys.exit("--haken gibt es nur mit Claude Code")
     aus, claude = Path(a.ordner), None if a.api else shutil.which("claude")
     client = api_client() if a.api else None
     if not a.api and not claude:
@@ -568,6 +559,8 @@ def laufen(a):
     stand = subprocess.run(["git", "-C", str(REPO), "rev-parse", a.stand], capture_output=True, text=True, check=True).stdout.strip()
     aus.mkdir(parents=True, exist_ok=True)
     kopf, angaben = aus / "lauf.json", {"regelstand": stand, "modell": modell}
+    if a.haken:
+        angaben["haken"] = True
     if a.api:
         angaben |= {"weg": "api", "aufwand": a.aufwand, "regeln_vorgeladen": a.regeln_vorladen}
     if kopf.exists() and json.loads(lies(kopf)) != angaben:
@@ -600,7 +593,7 @@ def laufen(a):
             if a.api:
                 text, meta = ein_lauf_api(client, modell, ordner, prompt, a.limit, system, a.aufwand)
             else:
-                text, meta = ein_lauf(claude, modell, ordner, prompt, a.limit)
+                text, meta = ein_lauf(claude, modell, ordner, prompt, a.limit, a.haken)
             meta["eingabe"] = kennung
             (aus / f"{e['id']}_r{k}.md").write_text(text, encoding="utf-8", newline="\n")
             (aus / f"{e['id']}_r{k}.json").write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8", newline="\n")
@@ -704,6 +697,7 @@ def main():
             s.add_argument("--ohne", help="diese Fälle oder Varianten auslassen, zum Aufteilen auf zwei Konten")
             s.add_argument("--parallel", type=int, default=4)
             s.add_argument("--modell", default="opus")
+            s.add_argument("--haken", action="store_true", help="Formprüfung aus pf/.claude/settings.json einschalten, nicht mit --api")
             s.add_argument("--stand", default=REGELSTAND)
             s.add_argument("--limit", type=int, default=1500, help="Sekunden je Lauf")
             s.add_argument("--api", action="store_true", help="Claude API statt Claude Code")

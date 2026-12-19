@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/pruefung/bericht.py\" eingabe 2>/dev/null || python \"$CLAUDE_PROJECT_DIR/pruefung/bericht.py\" eingabe 2>/dev/null || true",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/pruefung/bericht.py\" stop 2>/dev/null || python \"$CLAUDE_PROJECT_DIR/pruefung/bericht.py\" stop 2>/dev/null || true",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

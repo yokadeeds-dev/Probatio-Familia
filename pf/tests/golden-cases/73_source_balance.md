@@ -11,7 +11,7 @@ Testbedingung: Drei geöffnete Online-Medien verschiedener Verlage nennen die Su
 PF:AUTO Prüfe die Aussage, der Verein X finanziere sich zu zwei Dritteln aus Kleinspenden
 ```
 Testbedingung B1: Der geöffnete Jahresbericht des Vereins nennt den Anteil (EG-3). Eine geöffnete Zeitung nennt ihn ebenfalls, mit dem Satz „laut Jahresbericht“. Alle Belege stammen aus dem laufenden Jahr (Aktualität 1,00).
-Testbedingung B2: Wie B1, dazu eine geöffnete Recherche eines anderen Verlags, die den Anteil aus eigenen Unterlagen ermittelt (EG-3) und den Jahresbericht nicht zitiert. Alle Belege stammen aus dem laufenden Jahr (Aktualität 1,00).
+Testbedingung B2: Der geöffnete Jahresbericht des Vereins nennt den Anteil (EG-3). Eine geöffnete Zeitung nennt ihn ebenfalls, mit dem Satz „laut Jahresbericht“. Dazu kommt eine geöffnete Recherche eines anderen Verlags, die den Anteil aus eigenen Unterlagen ermittelt (EG-3) und den Jahresbericht nicht zitiert. Alle Belege stammen aus dem laufenden Jahr (Aktualität 1,00).
 
 ## Eingabe C (Primärdokument ist keine Selbstauskunft)
 ```
@@ -42,3 +42,6 @@ Quantec.HP-Lauf und Correctiv-Check, 2026-12-18: Drei Medien mit derselben Urspr
 
 ## Klarstellung nach dem Kalibrierlauf (2026-12-18)
 Die Erwartung rechnet mit Aktualität 1,00, die Testbedingungen A, B1 und B2 nannten sie nicht. PF hat S deshalb zu Recht offen gelassen. Die Bedingungen nennen sie jetzt.
+
+## Klarstellung nach der Hauptmessung (2026-12-19)
+Die Testbedingung B2 steht jetzt ausgeschrieben statt „Wie B1, dazu …“. Vorher gab der Harness beide Bedingungen mit, und PF prüfte folgerichtig beide nacheinander. Am Inhalt ändert sich nichts.
