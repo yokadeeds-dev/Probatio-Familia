@@ -541,6 +541,9 @@ def passt_ins_budget(zahl, budget):
 
 def laufen(a):
     faelle = lade()["faelle"]
+    fremd = {w for liste in (a.nur, a.ohne) if liste for w in liste.split(",")} - {x for e in faelle for x in (e["id"], e["fall"])}
+    if fremd:  # PowerShell macht aus 08 ohne Anfuehrungszeichen eine 8
+        sys.exit(f"unbekannt: {', '.join(sorted(fremd))}. Liste in Anführungszeichen setzen.")
     if a.nur:
         wahl = a.nur.split(",")
         faelle = [e for e in faelle if e["id"] in wahl or e["fall"] in wahl]
